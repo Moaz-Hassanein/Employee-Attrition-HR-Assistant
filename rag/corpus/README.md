@@ -4,7 +4,7 @@
 
 This repository contains a curated collection of 14 publicly linked documents related to employee attrition, turnover intention, employee retention, job satisfaction, engagement, work-life balance, talent management, and workplace well-being.
 
-The collection is intended to serve as the **source-document corpus** for an HR Attrition Assistant project. It is kept separate from the IBM HR Analytics Employee Attrition & Performance dataset used for machine-learning experiments.
+The collection serves as the source-document corpus for an HR Attrition Assistant project.
 
 ## Corpus Contents
 
@@ -39,17 +39,30 @@ corpus/
 │   │   └── 13_job_satisfaction_turnover_internet_sector.pdf
 │   └── reports/
 │       └── 14_oecd_workforce_insights.pdf
-├── sources.csv
+├── extracted_text/
+│   ├── 01_century_of_labour_turnover_research.txt
+│   ├── 02_organizational_incomes_and_outcomes.txt
+│   ├── 03_turnover_intention_antecedents.txt
+│   ├── ...
+│   └── 14_oecd_workforce_insights.txt
 ├── documents_metadata.json
+├── sources.xlsx
 └── README.md
 ```
 
-
 ## Source Index
 
-The `sources.csv` file provides a compact index of document titles, publication years, topics, document types, and source URLs.
+The `sources.xlsx` file provides a compact index of document titles, publication years, topics, document types, and source URLs.
 
-The `documents_metadata.json` file stores the same document-level information in a structured format that can be consumed by scripts later.
+The `documents_metadata.json` file stores document-level information in a structured format that can be consumed by scripts.
+
+## Extracted Text
+
+The `extracted_text/` directory contains plain-text versions of the original PDF documents.
+
+Text extraction was performed using PyMuPDF. The extracted files preserve the original document filenames with a `.txt` extension and include page markers to retain basic page-level structure.
+
+These text files are intended to facilitate subsequent text processing and retrieval workflows.
 
 ## Intended Use
 
@@ -60,8 +73,6 @@ This corpus is intended for:
 - Supporting future retrieval-augmented generation (RAG) experiments
 - Providing HR-related context alongside, but distinct from, ML-based attrition prediction
 
-
-
 ## Sources
 
-See `sources.csv` and `documents_metadata.json` for the document list and original links.
+See `sources.xlsx` and `documents_metadata.json` for the document list and original source links.
