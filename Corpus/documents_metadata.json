@@ -1,0 +1,134 @@
+{
+  "corpus_name": "HR Retention Knowledge Corpus",
+  "project": "Employee Attrition HR Assistant",
+  "document_count": 14,
+  "note": "Metadata drafted from titles and links supplied by the user. Verify any remaining bibliographic details against the original documents.",
+  "documents": [
+    {
+      "document_id": "01",
+      "suggested_filename": "01_century_of_labour_turnover_research.pdf",
+      "title": "A century of labour turnover research: A systematic literature review",
+      "publication_year": 2022,
+      "topic": "Labour turnover overview",
+      "document_type": "Systematic literature review",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ijmr.12294"
+    },
+    {
+      "document_id": "02",
+      "suggested_filename": "02_connecting_organizational_incomes_and_outcomes.pdf",
+      "title": "Connecting the organizational incomes and outcomes",
+      "publication_year": 2024,
+      "topic": "Talent management, engagement, turnover",
+      "document_type": "Research article",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11278817/"
+    },
+    {
+      "document_id": "03",
+      "suggested_filename": "03_turnover_intention_antecedents.pdf",
+      "title": "Turnover intention and its antecedents",
+      "publication_year": 2023,
+      "topic": "Turnover intention, work-life balance",
+      "document_type": "Research article",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10108846/"
+    },
+    {
+      "document_id": "04",
+      "suggested_filename": "04_learning_or_leaving.pdf",
+      "title": "Learning or Leaving? Individual and Environmental Factors Related to Job Satisfaction and Turnover Intention",
+      "publication_year": 2021,
+      "topic": "Job satisfaction, learning, turnover",
+      "document_type": "Research article",
+      "source_url": "https://link.springer.com/article/10.1007/s12186-021-09275-3"
+    },
+    {
+      "document_id": "05",
+      "suggested_filename": "05_work_life_balance_retention.pdf",
+      "title": "Work–life balance, retention of professionals and psychological empowerment",
+      "publication_year": 2021,
+      "topic": "Work-life balance, retention",
+      "document_type": "Research article",
+      "source_url": "https://doi.org/10.1108/EJMS-12-2020-0003"
+    },
+    {
+      "document_id": "06",
+      "suggested_filename": "06_multiple_commitment_targets.pdf",
+      "title": "Implications of multiple commitment targets for turnover intentions and actual turnover",
+      "publication_year": 2025,
+      "topic": "Organizational commitment",
+      "document_type": "Research article",
+      "source_url": "https://link.springer.com/article/10.1007/s11301-025-00500-0"
+    },
+    {
+      "document_id": "07",
+      "suggested_filename": "07_why_people_stay.pdf",
+      "title": "Why People Stay – A Systematic Literature Review",
+      "publication_year": 2025,
+      "topic": "Employee retention factors",
+      "document_type": "Systematic literature review",
+      "source_url": "https://papers.ssrn.com/sol3/Delivery.cfm/5278422.pdf?abstractid=5278422&mirid=1"
+    },
+    {
+      "document_id": "08",
+      "suggested_filename": "08_employee_retention_dynamics.pdf",
+      "title": "Employee Retention Dynamics: A Systematic Review",
+      "publication_year": 2025,
+      "topic": "Job embeddedness, retention",
+      "document_type": "Systematic review",
+      "source_url": "https://www.mdpi.com/2076-3387/15/12/499"
+    },
+    {
+      "document_id": "09",
+      "suggested_filename": "09_factors_influencing_employee_retention.pdf",
+      "title": "A Systematic Review on Various Factors Influencing Employee Retention",
+      "publication_year": 2022,
+      "topic": "HR retention factors",
+      "document_type": "Systematic review",
+      "source_url": "https://zenodo.org/records/7652856"
+    },
+    {
+      "document_id": "10",
+      "suggested_filename": "10_key_factors_talent_retention.pdf",
+      "title": "Key Factors in Talent Retention: An Integrated Approach Based on Bibliometric Analysis",
+      "publication_year": 2024,
+      "topic": "Organizational culture, work-life balance, rewards",
+      "document_type": "Bibliometric analysis",
+      "source_url": "https://stec.univ-ovidius.ro/html/anale/RO/2024i2/Section%204/13.pdf"
+    },
+    {
+      "document_id": "11",
+      "suggested_filename": "11_employee_retention_talent_management.pdf",
+      "title": "Employee Retention and Talent Management: A Systematic Literature Review",
+      "publication_year": 2024,
+      "topic": "Talent management, development",
+      "document_type": "Systematic literature review",
+      "source_url": "https://doi.org/10.35631/IJEMP.728009"
+    },
+    {
+      "document_id": "12",
+      "suggested_filename": "12_impact_hrm_practices_retention.pdf",
+      "title": "Impact of HRM Practices on Employee Retention: A Systematic Literature Review",
+      "publication_year": 2025,
+      "topic": "Training, compensation, engagement",
+      "document_type": "Systematic literature review",
+      "source_url": "https://eelet.org.uk/index.php/journal/article/view/2796"
+    },
+    {
+      "document_id": "13",
+      "suggested_filename": "13_job_satisfaction_turnover_internet_sector.pdf",
+      "title": "Job Satisfaction and Turnover Decision of Employees in the Internet Sector in the US",
+      "publication_year": 2022,
+      "topic": "Satisfaction, pay, career, management",
+      "document_type": "Research article",
+      "source_url": "https://doi.org/10.1080/17517575.2022.2130013"
+    },
+    {
+      "document_id": "14",
+      "suggested_filename": "14_oecd_workforce_insights.pdf",
+      "title": "OECD – Workforce Insights from Central Governments: Employee Engagement and Well-being",
+      "publication_year": null,
+      "topic": "Engagement, well-being, turnover",
+      "document_type": "Institutional report section",
+      "source_url": "https://www.oecd.org/en/publications/workforce-insights-from-central-governments_2f9080b1-en/full-report/employee-engagement-and-well-being_8779fa57.html"
+    }
+  ]
+}
