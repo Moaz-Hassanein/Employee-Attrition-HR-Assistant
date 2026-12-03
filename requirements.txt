@@ -13,3 +13,9 @@ tokenizers==0.22.1
 # Tokenization/model dependencies
 huggingface-hub
 safetensors
+
+# Embedding generation
+fastembed
+
+# Vector database
+chromadb
