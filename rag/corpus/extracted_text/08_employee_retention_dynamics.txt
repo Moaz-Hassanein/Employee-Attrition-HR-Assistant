@@ -1,0 +1,930 @@
+
+--- Page 1 ---
+Received: 21 October 2025
+Revised: 22 November 2025
+Accepted: 7 December 2025
+Published: 18 December 2025
+Citation: Sang, W. (2025). Employee
+Retention Dynamics: A Systematic
+Review Mapping the Knowledge
+Evolution of Embeddedness Theory
+in Human Resource Management
+(1995–2025). Administrative Sciences,
+15(12), 499. https://doi.org/
+10.3390/admsci15120499
+Copyright: © 2025 by the author.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license
+(https://creativecommons.org/
+licenses/by/4.0/).
+Review
+Employee Retention Dynamics: A Systematic Review Mapping
+the Knowledge Evolution of Embeddedness Theory in Human
+Resource Management (1995–2025)
+Wenyue Sang
+Graduate School of Integrated Sciences for Global Society, Kyushu University, Fukuoka 819-0395, Japan;
+sangwenyue66@gmail.com
+Abstract
+Employee retention remains a critical challenge in human resource management (HRM).
+Embeddedness theory offers a vital framework to understand retention dynamics, yet its
+development within HRM lacks systematic mapping. This study systematically examines
+the intellectual evolution, thematic clusters, and emerging trends of embeddedness theory
+in HRM from 1995 to 2025, addressing three research questions: (1) How has the theory
+developed over time? (2) What are the key research themes and conceptual structures?
+(3) Which emerging trends can inform future HRM practice? A bibliometric and science
+mapping analysis was conducted on 562 peer-reviewed articles from Web of Science using
+co-citation, co-word clustering, and keyword evolution techniques. Three distinct phases
+were identified: formative (1995–2005), expansion (2006–2015), and maturation (2016–2025).
+Findings reveal a dual focus on micro-level constructs, including job satisfaction and
+turnover intention, and macro-level themes, such as organizational commitment and per-
+formance. Recent trends highlight organizational and institutional contexts, cross-cultural
+perspectives, and post-pandemic dynamics. The study provides the first comprehensive
+longitudinal mapping of embeddedness theory in HRM, clarifying its intellectual struc-
+ture, key contributors, and evolving research frontiers. These insights offer actionable
+guidance for scholars and practitioners, emphasizing the integration of multi-level and
+contextual factors to enhance employee retention in increasingly complex and globalized
+work environments.
+Keywords: embeddedness theory; employee retention; human resource management;
+bibliometric analysis; research trends
+1. Introduction
+Employee retention has become one of the most pressing challenges for contemporary
+organizations, amplified by digital transformation, labor market fluidity, and escalating
+global competition for skilled talent (Hauer et al., 2021; Nguyen et al., 2022). As hybrid and
+remote work arrangements diffuse across industries, retention decisions increasingly reflect
+multi-level forces that extend beyond individual preferences, encompassing relational,
+organizational, and institutional determinants. This shift underscores the need for con-
+ceptual frameworks capable of explaining why employees remain or leave, not merely as
+psychological choices but as outcomes embedded in broader social and structural contexts.
+Recent managerial reports and workforce-retention studies highlight that rising
+turnover rates are reshaping organizational dynamics in profound ways (Fong et al., 2024).
+Adm. Sci. 2025, 15, 499
+https://doi.org/10.3390/admsci15120499
+
+
+--- Page 2 ---
+Adm. Sci. 2025, 15, 499
+2 of 18
+Voluntary turnover continues to impose substantial financial burdens on organizations,
+signaling that employee departures represent systemic risks rather than isolated events
+(Work Institute, 2024). 42% of voluntary leavers believe their exit could have been pre-
+vented through improved management or organizational practices, pointing to structural
+shortcomings in retention mechanisms(Tatel & Wigert, 2024).
+Embeddedness theory provides a foundational lens for understanding multi-level dy-
+namics in organizational behavior and HRM. Its intellectual roots lie in Polanyi’s (1944)
+proposition that economic actions are inseparable from social and institutional contexts,
+emphasizing that decision-making is shaped by cultural norms and collective expectations.
+Granovetter (1985) advanced this view by shifting attention to the micro–relational level,
+arguing that actors are embedded in social networks where trust, reciprocity, and network po-
+sition condition organizational behavior. Building on this foundation, subsequent scholarship
+has incorporated additional classical contributions that deepen the theoretical basis of embed-
+dedness. Coleman (1990) highlighted the role of social capital and institutionalized norms in
+coordinating collective action, foregrounding structural conditions that enable or constrain
+individual choices. Uzzi (1997) focused on relational embeddedness within organizational
+networks, demonstrating how strong and weak ties differentially influence knowledge flows,
+innovation, and economic performance. Boyer and Hollingsworth (1997) extended the per-
+spective to institutional embeddedness, showing how organizational practices are shaped by
+broader governance systems and institutional logics.
+These distinct perspectives collectively reveal that embeddedness is not a single con-
+struct but an evolving multilevel framework encompassing relational, structural, and
+institutional dimensions. This theoretical maturation set the stage for HRM-specific appli-
+cations, most notably job embeddedness (Mitchell et al., 2001), which reframed employee
+retention as a function of fit, links, and sacrifice. The framework has since been applied
+to expatriate adjustment (Lee et al., 2004), employee engagement (Aftab et al., 2024), and
+cross-cultural management contexts (Ho et al., 2022; Ramesh & Gelfand, 2010), illustrat-
+ing the theory’s adaptability across organizational settings and its capacity to integrate
+psychological, relational, and institutional mechanisms.
+Despite extensive empirical research, the field remains theoretically fragmented and
+empirically dispersed. Scholars continue to debate the roles of social structures, trust, and
+network strength in shaping retention outcomes, and prior reviews often focus on isolated
+constructs or limited time spans, leaving the conceptual evolution, thematic diversifica-
+tion, and emerging organizational implications of embeddedness in HRM insufficiently
+synthesized—particularly in the context of digital work, hybrid arrangements, and post-
+pandemic restructuring.
+To address these gaps, this study conducts the first comprehensive bibliometric and
+science-mapping analysis of embeddedness theory in HRM, synthesizing 562 peer-reviewed
+articles published between 1995 and 2025. In this study, “embeddedness” is defined in
+line with its classical foundations (Polanyi, 1944; Granovetter, 1985) and its HRM oper-
+ationalization as job embeddedness (Mitchell et al., 2001). Articles that use the term in
+a purely descriptive sense—without grounding in relational, structural, or institutional
+mechanisms—were excluded. This ensures that the bibliometric analysis captures literature
+that meaningfully engages with embeddedness as a multi-level explanatory framework for
+employee retention. By analyzing co-citation networks, co-word structures, and temporal
+keyword trends, we (1) trace the developmental trajectory of embeddedness research,
+(2) identify conceptual clusters and cross-level integration patterns, and (3) reveal emerging
+research frontiers relevant to digital transformation, knowledge ecosystems, and workforce
+volatility. Through this approach, the study clarifies theoretical ambiguities, maps long-
+term intellectual shifts, and advances an integrative understanding of embeddedness as
+
+
+--- Page 3 ---
+Adm. Sci. 2025, 15, 499
+3 of 18
+both a psychological mechanism and a structural condition underlying employee retention
+and organizational sustainability. These insights provide practical guidance for HRM
+interventions in hybrid, remote, and digitally mediated work environments.
+2. Methodology
+This study employs a systematic review and bibliometric analysis guided by the
+PRISMA 2020 framework (Page et al., 2021) to ensure transparency, replicability, and con-
+ceptual rigor. The detailed literature search and screening process is illustrated in Figure 1.
+The objectives are to map the developmental trajectory of embeddedness theory in HRM,
+identify key thematic clusters and influential contributors, and examine emerging trends
+and intellectual frontiers in the field from 1995 to 2025. Given that the term “embeddedness”
+has been applied across multiple disciplines—from sociology and organizational behavior
+to ecology and computer science—particular care was taken to establish clear theoretical
+boundaries. The focus is on research that engages directly with the theoretical lineage of em-
+beddedness, particularly the foundational perspectives of Polanyi (1944) and Granovetter
+(1985), while excluding incidental uses in unrelated contexts. The study period was selected
+to reflect the chronological diffusion of embeddedness theory into HRM scholarship, with
+the mid-1990s marking its initial adoption in turnover and broader HRM research, followed
+by progressive theoretical and empirical development in subsequent decades.
+Figure 1. Flow chart of the literature search and bibliometric analysis following the PRISMA 2020
+flow diagram.
+2.1. Data Source and Search Strategy
+Bibliographic data were retrieved from the Web of Science Core Collection (SCI-
+Expanded, SSCI, ESCI) on 1 June 2025, chosen for its comprehensive coverage of peer-
+
+
+--- Page 4 ---
+Adm. Sci. 2025, 15, 499
+4 of 18
+reviewed journals in management and social sciences and its high bibliographic quality
+required for network and citation analyses.
+A Boolean search targeting titles, abstracts, author keywords, and Keywords Plus was
+conducted as follows: TS = (“embeddedness” OR “job embeddedness”) AND (“human re-
+source management” OR HRM OR “employee retention” OR turnover OR “organizational
+behavior” OR “organizational commitment” OR “talent management”).
+This strategy was designed to capture studies grounded in embeddedness theory as
+applied to HRM outcomes, emphasizing conceptual relevance over mere term occurrence.
+The initial search yielded 971 records. To ensure consistency in citation-based metrics
+and maintain conceptual focus, only journal articles and review papers were retained,
+whereas conference proceedings, editorials, book chapters, and early-access documents
+were excluded.
+2.2. Screening and Eligibility Criteria
+Given the interdisciplinary use of “embeddedness,” a two-stage screening procedure
+was employed to ensure conceptual alignment with HRM scholarship.
+In the first stage, publications were filtered automatically using Web of Science subject
+categories to exclude works clearly outside organizational or HRM contexts, such as ecology,
+environmental sciences, materials engineering, and computer science, where embeddedness
+refers to biophysical or algorithmic phenomena unrelated to workplace behavior.
+In the second stage, titles, abstracts, and author keywords were manually examined to
+verify substantive engagement with embeddedness theory. Only studies explicitly engag-
+ing with the theoretical constructs of Polanyi (1944) or Granovetter (1985), or extending
+their embeddedness framework within HRM contexts, were retained. Eligible documents
+addressed HRM-relevant themes such as voluntary turnover, employee retention, socializa-
+tion, organizational commitment, work design, and relational or structural embeddedness.
+Following this procedure, 562 publications formed the final dataset.
+2.3. Metadata Quality Assessment and Analytical Tools
+High-quality metadata is essential for reliable bibliometric analysis, as incomplete or
+inaccurate information may bias metrics such as citation counts, co-authorship networks,
+and keyword co-occurrence patterns. Before conducting analyses, metadata completeness
+and accuracy were systematically assessed. As summarized in Table 1, all core bibliographic
+fields—including authorship, affiliations, cited references, document types, journal names,
+publication years, and corresponding author details—were complete. Minor gaps were
+observed in abstracts (0.53% missing), Keywords Plus (2.67%), DOIs (2.85%), and author
+keywords (8.36%). These missing fields were documented but did not lead to exclusion
+of records, as their proportion was minimal and did not compromise network or citation
+analyses. Overall, the metadata quality was deemed excellent and sufficient for robust
+bibliometric analyses.
+For the bibliometric analysis, we employed the Bibliometrix package (v4.3.0) in R,
+complemented by the Biblioshiny web interface, to systematically examine publication
+trends, citation dynamics, co-authorship networks, keyword co-occurrence structures, and
+related analyses. To enhance visualization and capture temporal patterns, OriginPro 2024b
+was used to generate detailed time-series plots of annual publication outputs and citation
+dynamics, while Python 3.10.5, with libraries such as Pandas, Matplotlib, and Seaborn,
+facilitated data preprocessing and the creation of customized visualizations. This multi-tool
+framework ensured a visually coherent representation of complex bibliometric data.
+
+
+--- Page 5 ---
+Adm. Sci. 2025, 15, 499
+5 of 18
+Table 1. Completeness of key metadata fields in the final dataset (n = 562 documents).
+Metadata Field
+Missing Count
+Missing %
+Data Quality Status
+Author (AU)
+0
+0.00%
+Excellent
+Affiliation (C1)
+0
+0.00%
+Excellent
+Cited References (CR)
+0
+0.00%
+Excellent
+Document Type (DT)
+0
+0.00%
+Excellent
+Journal (SO)
+0
+0.00%
+Excellent
+Publication Year (PY)
+0
+0.00%
+Excellent
+Corresponding Author (RP)
+0
+0.00%
+Excellent
+Abstract (AB)
+3
+0.53%
+Good
+Keywords Plus (ID)
+15
+2.67%
+Good
+DOI (DI)
+16
+2.85%
+Good
+Author Keywords (DE)
+47
+8.36%
+Good
+3. Results
+This section presents the results of the bibliometric analysis on embeddedness research
+in the field of human resource management. The findings are organized around five key
+dimensions: the developmental trajectory of the literature, conceptual structures revealed
+through co-word analysis, influential publication sources and contributors, and emerging
+research trends.
+3.1. Development Trajectory of Embeddedness Research
+3.1.1. Annual Publication Trends
+Figure 2 illustrates the annual distribution of publications over the 30-year period.
+During the formative stage (1995–2005), scholarly engagement with embeddedness in
+HRM was limited and sporadic. Annual publication output ranged from one to three
+articles, with several years (1997, 1998, 2002) reporting no publications. The total number
+of publications in this stage remained below 20, reflecting the conceptual infancy of the
+field. This low publication volume can be attributed to several factors: the integration of
+embeddedness theory, originally grounded in sociology and economic sociology (Polanyi,
+1944; Granovetter, 1985), into HRM was still nascent. Early studies focused largely on
+conceptual frameworks linking employee retention to social and organizational contexts,
+and empirical methods were limited by small sample sizes and narrow industry focus. This
+stage laid the theoretical groundwork for subsequent interdisciplinary exploration.
+In the expansion stage (2006–2015), research output increased steadily, rising from
+7 publications in 2006 to 24 in 2015, with a notable milestone of 11 publications in
+2010—over three times the average of the previous decade.
+The maturation stage (2016–2025) witnessed a dramatic surge in output, from 15 pub-
+lications in 2016 to a peak of 66 in 2024, with a slight decrease to 40 publications in 2025,
+likely due to incomplete data collection. This stage accounted for over half of the total
+publications in the dataset. The trajectory demonstrates not only the growing academic
+interest but also the gradual theoretical consolidation of embeddedness within HRM.
+
+
+--- Page 6 ---
+Adm. Sci. 2025, 15, 499
+6 of 18
+Figure 2. Annual publication output on embeddedness theory in HRM (1995–2025).
+3.1.2. Shifts in Research Focus
+As illustrated in Figure 3, the thematic evolution of embeddedness research in HRM
+reveals a clear three-stage trajectory from foundational HR outcomes to multidimensional
+expansion and subsequent theoretical refinement.
+Figure 3. Thematic evolution of embeddedness research in HRM (1995–2025). Notes: This figure
+illustrates the thematic evolution of embeddedness-related research topics in human resource man-
+agement from 1995 to 2025. The themes are grouped into three time periods (1995–2005, 2006–2015,
+and 2016–2025), indicated by color-coded boxes. Lines between themes represent continuity and
+conceptual progression, with thickness proportional to the Weighted Inclusion Index, reflecting the
+strength of thematic linkage over time.
+
+
+--- Page 7 ---
+Adm. Sci. 2025, 15, 499
+7 of 18
+The formative stage emphasized foundational HR outcomes such as “employee
+turnover,” “organization,” and “performance,” reflecting early attempts to link struc-
+tural and relational contexts with observable retention outcomes. Research was largely
+conceptual, with limited empirical validation.
+These early studies were instrumental in defining the core dimensions of embeddedness—fit,
+links, and sacrifice—providing a theoretical basis for understanding voluntary turnover.
+However, their narrow focus on individual-level outcomes and lack of empirical testing
+limited their immediate applicability across diverse organizational settings.
+During the expansion stage, research themes diversified, including “voluntary
+turnover,” “capabilities,” “knowledge,” “culture,” “organizational citizenship behavior,”
+“networks,” “competitive advantage,” “integration,” and “firm.” The thematic density
+increased, indicating interdisciplinary engagement and methodological pluralism. Em-
+beddedness began to be treated as a multidimensional phenomenon embedded in social,
+organizational, and cultural contexts. This stage illustrates how embeddedness theory
+bridged HRM and strategic management, emphasizing not only retention but also value
+creation through social networks, knowledge flow, and organizational culture. Studies
+increasingly considered contextual moderators such as national culture, industry type, and
+team structure, reflecting a growing recognition that embeddedness mechanisms operate
+differently across settings.
+In the maturation stage, research shifted toward mechanisms and boundary conditions,
+with emerging themes such as “mediating role,” “cross-cultural adjustment,” “networks.”
+Notably, “performance” re-emerged as a central node, reflecting its integration into com-
+plex, multi-path models of HRM outcomes. Thematic evolution across the three stages
+demonstrates progressive intellectual development—from early conceptual exploration,
+through interdisciplinary expansion, to theoretical refinement and contextual nuance.
+3.1.3. Influential Works
+Several publications shaped the intellectual trajectory of embeddedness in HRM
+(Figure 4). Mitchell et al. (2001, 423 local citations) operationalized job embeddedness,
+providing the first robust framework linking fit, links, and sacrifice to voluntary turnover.
+Crossley et al. (2007, 261 citations) developed a global measure and validated its predictive
+power across diverse contexts. Lee et al. (2004, 246 citations) extended the unfolding model
+of turnover, while Ramesh and Gelfand (2010, 105 citations) introduced cross-cultural
+perspectives by examining Indian workers. Felps et al. (2009, 101 citations)) explored
+meso-level diffusion through team networks. Jiang et al. (2012, 168 citations)) conducted a
+meta-analysis demonstrating that organizational embeddedness is a stronger predictor of
+turnover than community embeddedness. These works collectively illustrate the evolution
+of methodological rigor and theoretical breadth in the field. For example, early operational-
+ization enabled empirical testing of turnover mechanisms, while subsequent cross-cultural
+and network-based studies expanded the boundary conditions and generalizability of
+embeddedness theory.
+Citation dynamics show that 2012 had the highest total local citations (1945), reflecting
+theoretical convergence and high influence(Figure 5). Earlier, 2001 represented a founda-
+tional inflection point (1723 citations), highlighting Mitchell et al.’s seminal contribution.
+Other pivotal years include 2007, 2008, and 2014, each exceeding 1500 citations, indicative
+of the theory’s penetration into multiple HRM subfields. Collectively, these works form
+core nodes in the co-citation network, illustrating how embeddedness evolved from a
+novel construct into a central and versatile framework within HRM, adaptable to diverse
+organizational and cultural contexts.
+
+
+--- Page 8 ---
+Adm. Sci. 2025, 15, 499
+8 of 18
+Figure 4. Top 10 most locally cited publications on embeddedness research in HRM (1995–2025).
+Notes: “Local citations” refer to the number of times each document was cited within the analyzed
+corpus. These highly cited works represent the theoretical and empirical foundations of the field
+(Mallol et al., 2007; Allen, 2006; Ng & Feldman, 2007; Zhang et al., 2012; Felps et al., 2009; Ramesh &
+Gelfand, 2010; Jiang et al., 2012; Lee et al., 2004; Crossley et al., 2007; Mitchell et al., 2001).
+Figure 5. Reference Publication Year Spectroscopy (RPYS) of embeddedness research in HRM
+(1995–2025). Notes: The black line represents the total number of cited references by publication year,
+while the red line indicates deviations from the 5-year median, identifying historical citation peaks.
+3.2. Leading Contributors and Publication Outlets
+The analysis of institutional and national contributions provides insight into the global
+landscape of embeddedness research in HRM. Table 2 presents the most productive institu-
+tions, with Eastern Mediterranean University leading the list with 41 articles, followed by
+the University of Washington (25) and Georgetown University (24). Universities in China,
+including Renmin University of China (20) and Peking University (11), also contributed
+significantly, highlighting the increasing role of emerging research hubs in shaping the
+
+
+--- Page 9 ---
+Adm. Sci. 2025, 15, 499
+9 of 18
+international discourse. Other notable institutions, such as Edith Cowan University, the Uni-
+versity of Hong Kong, and Arizona State University, further demonstrate the geographic
+and disciplinary diversity of contributors to the field.
+Table 2. Top 20 Affiliations by Scientific Contribution (Number of Articles).
+Affiliation
+Articles
+Eastern Mediterranean University
+41
+University of Washington
+25
+Georgetown University
+24
+Renmin University of China
+20
+Edith Cowan University
+18
+The University of Hong Kong
+18
+Arizona State University
+15
+Chulalongkorn University
+14
+Monash University
+14
+University of South Africa
+14
+Texas A&M University
+13
+Kwame Nkrumah University of Science and Technology
+12
+University of Wisconsin–Madison
+12
+Peking University
+11
+University of Memphis
+11
+Erasmus University Rotterdam
+10
+Hiroshima University
+10
+Illinois State University
+10
+University of Warwick
+10
+Hue University
+9
+At the national level (Figure 6), the United States dominates with 531 publications,
+reflecting its long-standing research infrastructure, funding availability, and established
+scholarly networks in HRM and organizational studies. China ranks second with 379 publi-
+cations, indicative of its growing influence in the global HRM research landscape and its
+engagement with emerging-market contexts. Australia (118) and the United Kingdom (93)
+also represent important contributors, while countries such as Norway, Switzerland, Ghana,
+South Africa, India, and Germany illustrate a broader and more distributed engagement
+with embeddedness theory across diverse institutional and cultural settings.
+The distribution of publications across journals (Figure 7) underscores the interdis-
+ciplinary nature of the field. Leading outlets include the International Journal of Human
+Resource Management (18 articles), Frontiers in Psychology (15 articles), and the Journal of
+Applied Psychology (13 articles). Other prominent journals, such as Human Resource Man-
+agement, International Journal of Contemporary Hospitality Management, and Journal of
+Vocational Behavior, each contributed approximately 10 articles. This broad spread across
+disciplinary venues reflects both the theoretical integration of embeddedness with orga-
+nizational behavior, social capital, and strategic HRM, and the methodological diversity
+employed to examine its impact on employee retention and organizational outcomes.
+Collectively, the patterns of institutional, national, and journal-level contributions
+not only reveal the scale and scope of research activity but also provide insight into
+the evolution of scholarly influence. The prominence of U.S. and Chinese institutions
+indicates the interplay between established and emerging research environments, while
+the diverse journal outlets highlight the cross-disciplinary appeal of embeddedness theory.
+These findings suggest that the field has developed a complex, internationally connected
+knowledge network, in which influential institutions, countries, and journals serve as
+
+
+--- Page 10 ---
+Adm. Sci. 2025, 15, 499
+10 of 18
+key nodes facilitating the dissemination, integration, and advancement of embeddedness
+research in HRM.
+Figure 6. Country-wise scientific output on embeddedness research in HRM (1995–2025).
+Figure 7. Top publication sources for embeddedness research in HRM (1995–2025).
+
+
+--- Page 11 ---
+Adm. Sci. 2025, 15, 499
+11 of 18
+3.3. Conceptual Clusters via Co-Word Analysis
+A co-word analysis of author keyword co-occurrence was conducted to systematically
+identify the thematic architecture of embeddedness research. The results reveal a bifur-
+cated intellectual structure (Figure 8), with one cluster rooted in micro-level psychological
+mechanisms and the other in macro-level organizational outcomes.
+Figure 8. Co-occurrence Network (1995–2025). Keyword Co-occurrence Network within Embedded-
+ness Research in HRM (1995–2025). Notes: Each node represents a keyword extracted from the corpus,
+with node size indicating frequency of occurrence. Edges denote co-occurrence strength between
+keywords. Colors reflect modularity-based thematic clusters, distinguishing distinct research fronts.
+Cluster 1 is anchored in constructs such as job embeddedness, performance, and
+turnover, forming a tightly interconnected framework centered on individual behavioral
+outcomes. As shown in Table 3, keywords in this cluster exhibit high centrality values(e.g.,
+job embeddedness with betweenness centrality = 52.249, PageRank = 0.083), highlighting
+their pivotal role in shaping the field’s intellectual core. Theoretical associations within
+this cluster—such as turnover intention, job satisfaction, work engagement, and perceived
+organizational support—align with prominent psychological frameworks including social
+exchange theory, leader–member exchange, and conservation of resources theory. This
+cluster reflects a micro-foundational research stream focused on motivational drivers
+of employee retention but also shows limitations: most studies emphasize individual
+outcomes while underexploring how organizational policies or cultural contexts modulate
+these effects.
+Cluster 2, in contrast, aligns with a macro-organizational orientation, comprising terms
+such as organizational commitment, human resource management, and meta-analysis.
+While centrality metrics are lower, the inclusion of organizational citizenship behavior,
+person–organization fit, and strategic HR outcomes illustrates the integration of embed-
+dedness theory into broader institutional frameworks. Notably, cluster 2 provides a com-
+plementary lens to cluster 1, suggesting that micro-level embeddedness mechanisms may
+aggregate or interact to produce macro-level organizational outcomes.
+
+
+--- Page 12 ---
+Adm. Sci. 2025, 15, 499
+12 of 18
+Table 3. Top 30 Keywords Ranked by Betweenness Centrality in the Co-word Network.
+Keyword
+Cluster
+Betweenness
+Closeness
+PageRank
+job embeddedness
+1
+52.249
+0.020
+0.083
+performance
+1
+33.774
+0.020
+0.063
+turnover
+1
+25.857
+0.020
+0.055
+satisfaction
+1
+9.847
+0.020
+0.040
+embeddedness
+2
+9.175
+0.020
+0.037
+model
+1
+7.825
+0.020
+0.035
+voluntary turnover
+2
+6.381
+0.020
+0.033
+commitment
+2
+4.787
+0.020
+0.028
+turnover intention
+1
+4.107
+0.020
+0.024
+work
+2
+3.860
+0.019
+0.027
+antecedents
+2
+3.852
+0.02
+0.028
+impact
+1
+2.509
+0.02
+0.02
+job
+2
+2.092
+0.02
+0.02
+resources
+1
+2.031
+0.019
+0.021
+mediating role
+1
+2.027
+0.02
+0.019
+employee turnover
+2
+1.805
+0.019
+0.021
+meta-analysis
+2
+1.746
+0.019
+0.018
+organizational commitment
+2
+1.574
+0.019
+0.018
+conservation
+1
+1.537
+0.019
+0.019
+turnover intentions
+1
+1.512
+0.019
+0.017
+outcomes
+1
+1.298
+0.019
+0.018
+behavior
+2
+1.291
+0.019
+0.017
+employees
+1
+1.226
+0.018
+0.015
+management
+1
+1.03
+0.018
+0.015
+retention
+2
+0.937
+0.018
+0.017
+organizational embeddedness
+1
+0.899
+0.018
+0.015
+engagement
+1
+0.786
+0.018
+0.015
+social exchange
+1
+0.731
+0.018
+0.012
+job satisfaction
+2
+0.707
+0.017
+0.015
+support
+1
+0.68
+0.018
+0.013
+Notes: Betweenness centrality measures a keyword’s role as a bridge between clusters. Closeness centrality
+indicates how close a keyword is to all others, reflecting its overall network accessibility. PageRank reflects the
+importance of a keyword based on its connections to other influential keywords.
+In sum, the co-word analysis delineates two conceptual clusters—one emphasizing
+individual-level motivational mechanisms and the other focused on organizational struc-
+tures and strategic outcomes—illustrating the multilevel and multidisciplinary nature of
+embeddedness research in human resource management. These clusters highlight both
+the theoretical richness of the field and the need for integrative approaches that connect
+micro-level behavioral insights with macro-level organizational strategies. The identified
+clusters provide the foundation for exploring the temporal evolution of embeddedness
+research keywords, as detailed in the following section.
+3.4. Keyword Frequency and Thematic Evolution
+Building upon the conceptual clusters identified in Section 3.3, we further examine
+the temporal dynamics of keyword usage in embeddedness research within HRM from
+1995 to 2025. Two complementary bibliometric visualizations—Figures 9 and 10—were
+employed to capture both the frequency trends and the temporal distribution of key terms,
+allowing for a nuanced understanding of thematic evolution and intellectual consolidation
+in the field.
+
+
+--- Page 13 ---
+Adm. Sci. 2025, 15, 499
+13 of 18
+Figure 9. Temporal Trends of High-Frequency Keywords in Embeddedness Research within HRM
+(1995–2025). Notes: The y-axis indicates cumulative keyword frequency per year, reflecting the rising
+scholarly interest over time.
+Figure 9 presents the longitudinal frequency trends of selected high-impact keywords,
+including job embeddedness, turnover, performance, satisfaction, and voluntary turnover.
+The data indicate a clear acceleration of interest in job embeddedness and embeddedness
+from the early 2010s, with peak frequencies occurring around 2023, reflecting the increasing
+centrality of these constructs in contemporary HRM research. Traditional HR constructs,
+such as turnover and job satisfaction, maintain relatively stable usage across the three-
+decade period, highlighting their enduring theoretical and practical relevance. The co-
+existence of emerging and foundational terms suggests that the field is simultaneously
+consolidating established HRM knowledge while integrating novel constructs that respond
+to evolving organizational and technological contexts.
+Figure 10 provides a complementary perspective by depicting the temporal span of
+term usage through interquartile ranges (Q1–Q3) and median usage years. This visualiza-
+tion elucidates the adoption patterns of both classical and contemporary keywords. For
+instance, person-organization fit and organizational citizenship exhibit a broad temporal
+span from the late 2000s to 2023, signaling sustained scholarly attention. In contrast, key-
+words associated with contemporary work modalities, including employee engagement,
+remote work, and digital tools, emerge primarily post-2016, corresponding to technolog-
+ical transformations and the increasing prevalence of hybrid work arrangements. These
+patterns underscore the field’s responsiveness to contextual shifts and the integration of
+emergent phenomena alongside foundational constructs.
+Overall, the temporal analyses of keyword frequency and distribution reveal a dual
+trajectory in embeddedness research: (1) the continued relevance of core HRM constructs
+such as turnover and satisfaction, and (2) the rise in context-specific, technologically
+informed constructs such as employee engagement and digital tools. This duality reflects a
+dynamic research landscape in which embeddedness theory serves both as a consolidating
+framework and as a lens for investigating novel organizational phenomena.
+
+
+--- Page 14 ---
+Adm. Sci. 2025, 15, 499
+14 of 18
+Figure 10. Temporal Dynamics of Trending Topics in Embeddedness Research (1989–2025). Notes:
+Each term’s usage is represented from the first quartile (Q1) to the third quartile (Q3). The blue dot
+indicates the first year of significant usage (Q1), the red dot represents the peak usage period (Q3),
+and the black dashed line shows the median year. Gray bars indicate the interquartile span.
+
+
+--- Page 15 ---
+Adm. Sci. 2025, 15, 499
+15 of 18
+4. Discussion
+4.1. Evolutionary Trajectory and Theoretical Maturation
+Bibliometric mapping reveals that embeddedness theory in HRM has evolved from
+initial conceptual foundations to a sophisticated, multilevel paradigm over the past
+three decades.
+This evolution mirrors broader trends in HRM scholarship, where individual-centric
+models gradually give way to integrative approaches that consider social networks, cul-
+tural contexts, and institutional embeddedness. Emerging research clusters—spanning
+organizational culture, leadership, and network theory—highlight the interdisciplinary
+synthesis and practical relevance of embeddedness as a lens for understanding multilevel
+retention dynamics.
+Despite the apparent reduction in the number of distinct thematic clusters in the
+maturation stage, this pattern does not indicate a decline in research diversity. Rather, it
+reflects increasing theoretical consolidation and conceptual integration within the field.
+Many previously dispersed sub-themes have been absorbed into higher-order, more ex-
+planatory constructs—such as network–performance pathways, mediating mechanisms,
+and cross-cultural adjustment—signaling a shift from thematic proliferation to concep-
+tual refinement. This consolidation aligns with the broader maturation of embeddedness
+research, where scholars increasingly converge on unified explanatory frameworks that
+integrate psychological, organizational, and institutional dimensions.
+Notably, the theoretical evolution is not linear; debates persist regarding the role of
+social capital, institutional embeddedness, and network effects, reflecting the multidis-
+ciplinary maturation of embeddedness theory in HRM. Methodological sophistication
+has advanced alongside theoretical maturation, with mixed-methods, longitudinal, and
+computational approaches increasingly applied to capture multilevel dynamics.
+4.2. Micro–Macro Linkages: From Individual Mechanisms to Organizational Practices
+A key insight from the co-word and thematic analyses is the multilevel nature of em-
+beddedness, showing how micro-level mechanisms map onto macro-level HRM practices.
+At the individual level, job embeddedness comprises fit, links, and sacrifice, shaping
+motivation, engagement, and turnover intention. These mechanisms aggregate through
+team and departmental networks, influencing organizational outcomes such as knowledge
+retention, collaboration, and performance. Moreover, the effectiveness of embeddedness
+mechanisms is moderated by contextual factors such as national culture, industry norms,
+and organizational policies, highlighting that micro-level drivers may manifest differently
+across settings.
+For example, structured onboarding programs that strengthen social links can improve
+individual engagement while reducing team-level knowledge loss (Cable et al., 2013). Simi-
+larly, value alignment initiatives and mentorship programs translate personal commitment
+into organizational cohesion, impacting overall productivity and retention metrics (Tsegaye
+et al., 2018). The linkage can be conceptualized as a mechanism chain: micro embeddedness
+→behavioral outcomes →team/network integration →organizational performance and
+strategic HR outcomes. This framework clarifies how individual retention drivers generate
+systemic effects, providing a coherent explanation for the observed interplay between
+psychological and structural dimensions.
+4.3. Implications for Employee Retention
+The thematic evolution demonstrates a shift from reactive turnover management to
+proactive strategies (Qiu, 2009) that emphasize engagement, well-being, and adaptation
+to digital work environments (Meske & Junglas, 2021). Effective HR interventions should
+
+
+--- Page 16 ---
+Adm. Sci. 2025, 15, 499
+16 of 18
+integrate micro–macro linkages by fostering meaningful social ties, value alignment, and
+institutional support. In hybrid or remote contexts, initiatives such as digital mentorship
+(Darioly & Germanier, 2025; Roussel, 2022), virtual socialization (Yarbrough & Ramos
+Salazar, 2023), and community-building programs help maintain employee fit, strengthen
+relational links, and reinforce perceived sacrifice, thereby supporting both individual com-
+mitment and collective organizational resilience. Recent literature (Meirun et al., 2022;
+Harindranath et al., 2025; Wang et al., 2025) further emphasizes adaptation under disrup-
+tion, highlighting mechanisms that promote psychological safety, sustain organizational
+embeddedness, and buffer against crises such as COVID-19.
+Despite these insights, the practical application of embeddedness mechanisms faces
+significant challenges. Digital tools and hybrid arrangements, while facilitating broader
+network formation, may inadvertently reduce spontaneous social interactions, weaken
+trust, or introduce surveillance pressures. Furthermore, reliance on algorithmic HR systems
+and virtual collaboration platforms can reshape embeddedness in ways that are not yet
+fully understood, potentially producing disparities in retention outcomes. These issues
+highlight the need for cautious interpretation of conceptual models and underscore the
+importance of empirical validation in diverse organizational contexts. Without such valida-
+tion, the assumptions regarding micro–macro linkages and embeddedness mechanisms
+remain provisional.
+Beyond immediate responses to disruption, broader post-pandemic work trends are
+reshaping how embeddedness operates. Hybrid and digitally mediated work systems alter
+the formation of relational links by limiting spontaneous interactions while expanding
+cross-boundary networks (Chumg et al., 2022). Fit increasingly depends on digital culture,
+communication norms, and technology-enabled autonomy, while perceived sacrifice is
+influenced by flexibility trade-offs and virtual workload demands (Fuchs & Lopez-Jurado,
+2025). These shifts suggest that embeddedness mechanisms are being reconfigured by algo-
+rithmic HR tools (Liang et al., 2025), virtual collaboration platforms, and emerging forms
+of workplace community. Consequently, HRM must rethink strategies for sustaining social
+cohesion and retention in technology-driven environments. Overall, these developments
+indicate that the theoretical and practical application of embeddedness requires continuous
+adaptation to the evolving digital and hybrid work landscape, ensuring alignment between
+employee experience and organizational objectives.
+5. Conclusions
+This study provides a comprehensive bibliometric and science-mapping analysis of
+embeddedness research in HRM from 1995 to 2025. The analysis reveals a clear evolution-
+ary trajectory: formative (1995–2005) →expansion (2006–2015) →maturation (2016–2025),
+reflecting increasing theoretical consolidation and conceptual integration. Publication
+trends indicate the field’s growth from sporadic early studies to a well-established research
+domain. Research focus shifted from foundational HR outcomes, such as turnover and
+performance, to multidimensional, multilevel themes encompassing psychological, organi-
+zational, and contextual factors, demonstrating the integration of embeddedness theory
+across HRM and strategic management.
+Conceptual structure analysis identifies two dominant clusters: micro-level mech-
+anisms and macro-level organizational outcomes, highlighting the multilevel and inter-
+disciplinary nature of embeddedness research. Global contributions reveal increasing
+internationalization and cross-disciplinary collaboration, while emerging trends show
+responsiveness to contemporary organizational and technological changes.
+From a practical standpoint, the findings offer actionable guidance for HRM. Retention
+strategies should integrate individual, relational, and institutional dimensions, leveraging
+
+
+--- Page 17 ---
+Adm. Sci. 2025, 15, 499
+17 of 18
+social and professional networks, aligning values, and fostering resilience in hybrid and
+digitally mediated work contexts. Interventions promoting psychological safety, transpar-
+ent communication, and adaptive organizational structures can enhance embeddedness,
+particularly under external disruptions such as pandemics or labor-market volatility.
+Methodologically, this study demonstrates the value of bibliometric and science-
+mapping approaches for systematically synthesizing complex literature, revealing latent
+structures, and identifying emerging research frontiers. Future studies should extend this
+work by incorporating qualitative meta-syntheses, expanding cultural and linguistic cover-
+age, and examining how digital transformation and AI-driven work modalities reshape
+embeddedness mechanisms and retention outcomes.
+In sum, this study advances both conceptual understanding and practical application
+of embeddedness in HRM, providing a robust platform for future research and strategic
+workforce interventions in an era of globalized, digitally mediated labor markets.
+Funding: This work was supported by JST SPRING, Japan Grant Number JPMJSP2136.
+Institutional Review Board Statement: Not applicable.
+Informed Consent Statement: Not applicable.
+Data Availability Statement: The bibliometric data analyzed in this study were obtained from the
+Web of Science Core Collection. The dataset used for analysis is available from the corresponding
+author upon reasonable request.
+Conflicts of Interest: The author declares no conflicts of interest.
+References
+Aftab, M., Bokhari, S. A. A., & Ali, M. (2024). An empirical study on individual performance and turnover intention among university
+employees: A multiple mediation model. Asia-Pacific Journal of Business Administration, 16(2), 441–453. [CrossRef]
+Allen, D. G. (2006). Do organizational socialization tactics influence newcomer embeddedness and turnover? Journal of Management,
+32(2), 237–256. [CrossRef]
+Boyer, R., & Hollingsworth, J. R. (Eds.). (1997). Contemporary capitalism: The embeddedness of institutions. Cambridge University Press.
+Cable, D. M., Gino, F., & Staats, B. R. (2013). Reinventing employee onboarding. MIT Sloan Management Review, 54(3), 23.
+Chumg, H.-F., Shin, J.-W., Chiang, H.-Y., & Ho, M. T. (2022). What drives working habits for sharing knowledge in virtual teams? An
+organizational embeddedness perspective. SAGE Open, 12(1), 21582440221079924. [CrossRef]
+Coleman, J. S. (1990). Foundations of social theory. Harvard University Press.
+Crossley, C. D., Bennett, R. J., Jex, S. M., & Burnfield, J. L. (2007). Development of a global measure of job embeddedness and integration
+into a traditional model of voluntary turnover. Journal of Applied Psychology, 92(4), 1031–1042. [CrossRef]
+Darioly, A., & Germanier, R. (2025). From challenges to solutions: A roadmap for hospitality and tourism practitioners. Worldwide
+Hospitality and Tourism Themes, 17(6), 865–869. [CrossRef]
+Felps, W., Mitchell, T. R., Hekman, D. R., Lee, T. W., Holtom, B. C., & Harman, W. S. (2009). Turnover contagion: How coworkers’ job
+embeddedness and job search behaviors influence quitting. Academy of Management Journal, 52(3), 545–561. [CrossRef]
+Fong, W. Y., Hoo, W. C., & Madhavedi, S. (2024). Relationship between job satisfaction and voluntary turnover intention in the
+manufacturing industry for sustainable growth: A systematic review. International Journal of Advanced and Applied Sciences, 11(7),
+192–198. [CrossRef]
+Fuchs, R. M., & Lopez-Jurado, R. (2025). Telework, job autonomy and work-life equation: A model for understanding job embeddedness.
+Contemporary Economics, 19(3), 290–311. [CrossRef]
+Granovetter, M. (1985). Economic action and social structure: The problem of embeddedness. American Journal of Sociology, 91(3),
+481–510. [CrossRef]
+Harindranath, R. M., Johan, G. A., & Chavali, K. (2025). Unpacking curvilinear relationship of COVID-19 fear on job satisfaction and
+mental well-being: Moderation of on-the-job embeddedness. Evidence-Based HRM: A Global Forum for Empirical Scholarship, 13(4),
+730–747. [CrossRef]
+Hauer, G., Quan, T. A. J., & Liang, Y. K. (2021). Leadership as an influencing factor in employee retention—A case study analysis in
+East Asian multinational corporations in the digital age. Revista Română de Informatică S, i Automatică, 31(1), 89–100. [CrossRef]
+
+
+--- Page 18 ---
+Adm. Sci. 2025, 15, 499
+18 of 18
+Ho, N. T. T., Hoang, H. T., Seet, P.-S., Jones, J., & Pham, N. T. (2022). Career satisfaction antecedents of professional accounting returnees
+in international workplaces: An employee experience perspective. Employee Relations: The International Journal, 44(5), 1014–1029.
+[CrossRef]
+Jiang, K., Liu, D., McKay, P. F., Lee, T. W., & Mitchell, T. R. (2012). When and how is job embeddedness predictive of turnover? A
+meta-analytic investigation. Journal of Applied Psychology, 97(5), 1077–1096. [CrossRef]
+Lee, T. W., Mitchell, T. R., Sablynski, C. J., Burton, J. P., & Holtom, B. C. (2004). The effects of job embeddedness on organizational
+citizenship, job performance, volitional absences, and voluntary turnover. Academy of Management Journal, 47(5), 711–722.
+[CrossRef]
+Liang, B., Wang, Y., Huo, W., Song, M., & Shi, Y. (2025). Algorithmic control as a double-edged sword: Its relationship with service
+performance and work well-being. Journal of Business Research, 189, 115199. [CrossRef]
+Mallol, C. M., Holtom, B. C., & Lee, T. W. (2007). Job embeddedness in a culturally diverse environment. Journal of Business and
+Psychology, 22(1), 35–44. [CrossRef]
+Meirun, T., Lockey, S., Blenkinsopp, J., Yueyong, H., & Ling, L. (2022). The impact of COVID-19 pandemic on corporate social
+responsibility and job embeddedness in China. Frontiers in Psychology, 13, 848902. [CrossRef] [PubMed]
+Meske, C., & Junglas, I. (2021). Investigating the elicitation of employees’ support towards digital workplace transformation. Behaviour
+& Information Technology, 40(11), 1120–1136. [CrossRef]
+Mitchell, T. R., Holtom, B. C., Lee, T. W., Sablynski, C. J., & Erez, M. (2001). Why people stay: Using job embeddedness to predict
+voluntary turnover. Academy of Management Journal, 44(6), 1102–1121. [CrossRef]
+Ng, T. W. H., & Feldman, D. C. (2007). Organizational embeddedness and occupational embeddedness across career stages. Journal of
+Vocational Behavior, 70(2), 336–351. [CrossRef]
+Nguyen, D., Homolka, L., Hoang, S., & Nguyen, H. (2022). Employee retention and the moderating role of psychological ownership in
+retail. Operations and Supply Chain Management: An International Journal, 15(3), 313–327. [CrossRef]
+Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulrow, C. D., Shamseer, L., Tetzlaff, J. M., Akl, E. A., Brennan,
+S. E., Chou, R., Glanville, J., Grimshaw, J. M., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E. W., Mayo-Wilson, E., McDonald, S., . . .
+Moher, D. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ, 372, n71. [CrossRef]
+Polanyi, K. (1944). The great transformation: The political and economic origins of our time. Beacon Press.
+Qiu, Z. X. (2009). Strategic turnover management of core human resources in enterprises. In S. F. Zhang, H. Zhang, & L. Song (Eds.),
+Human resources management in the knowledge economy era, Vols I and II (pp. 1290–1294). International Forum of Human Resource
+Strategy and Development.
+Ramesh, A., & Gelfand, M. J. (2010). Will they stay or will they go? The role of job embeddedness in predicting turnover in
+individualistic and collectivistic cultures. Journal of Applied Psychology, 95(5), 807–823. [CrossRef] [PubMed]
+Roussel, L. A. (2022). On-the-go strategies to enhance resilience and self-care. Nursing Clinics of North America, 57(4), 501–512. [CrossRef]
+[PubMed]
+Tatel, C., & Wigert, B. (2024, July 9).
+42% of employee turnover is preventable but often ignored.
+Gallup.
+Available online:
+https://www.gallup.com/workplace/646538/employee-turnover-preventable-often-ignored.aspx (accessed on 1 March 2025).
+Tsegaye, W. K., Su, Q., & Ouyang, Z. (2018). Expatriates’ success in Ethiopia: Empirical evidence on the overlooked impact of cultural
+value alignment. Journal of Psychology in Africa, 28(6), 444–448. [CrossRef]
+Uzzi, B. (1997). Social structure and competition in interfirm networks: The paradox of embeddedness. Administrative Science Quarterly,
+42(1), 35–67. [CrossRef]
+Wang, H., Xu, X., Yang, Y., & Li, L. (2025). The effects of organization and community embeddedness on public health professionals’
+intention to stay during the COVID-19 pandemic: A cross-sectional study. Human Resources for Health, 23(1), 12. [CrossRef]
+Work Institute.
+(2024).
+2024 retention report: Employee turnover insights and trends in 2023.
+Work Institute.
+Available online:
+https://info.workinstitute.com/hubfs/2024%20Retention%20Report/Work%20Institute%202024%20Retention%20Report.pdf
+(accessed on 1 March 2025).
+Yarbrough, J. W., & Ramos Salazar, L. (2023). Virtual onboarding and socialization: An exploration of employee discussions and
+experiences. Corporate Communications: An International Journal, 28(5), 707–723. [CrossRef]
+Zhang, M., Fried, D. D., & Griffeth, R. W. (2012). A review of job embeddedness: Conceptual, measurement issues, and directions for
+future research. Human Resource Management Review, 22(3), 220–231. [CrossRef]
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to
+people or property resulting from any ideas, methods, instructions or products referred to in the content.

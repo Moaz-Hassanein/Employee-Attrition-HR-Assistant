@@ -1,0 +1,1955 @@
+
+--- Page 1 ---
+TYPE Systematic Review
+PUBLISHED 10 July 2024
+DOI 10.3389/fpsyg.2024.1439127
+OPEN ACCESS
+EDITED BY
+Jolita Vveinhardt,
+Lithuanian Sports University, Lithuania
+REVIEWED BY
+Silvia Lopes,
+Universidade de Lisboa, Portugal
+Mahmut Akin,
+Kırıkkale University, Türkiye
+*CORRESPONDENCE
+Luna Sinisterra
+lsiniste@uji.es
+RECEIVED 27 May 2024
+ACCEPTED 25 June 2024
+PUBLISHED 10 July 2024
+CITATION
+Sinisterra L, Pe˜nalver J and Salanova M (2024)
+Connecting the organizational incomes and
+outcomes: a systematic review of the
+relationship between talent management,
+employee engagement, and turnover
+intention. Front. Psychol. 15:1439127.
+doi: 10.3389/fpsyg.2024.1439127
+COPYRIGHT
+© 2024 Sinisterra, Pe˜nalver and Salanova. This
+is an open-access article distributed under the
+terms of the Creative Commons Attribution
+License (CC BY). The use, distribution or
+reproduction in other forums is permitted,
+provided the original author(s) and the
+copyright owner(s) are credited and that the
+original publication in this journal is cited, in
+accordance with accepted academic practice.
+No use, distribution or reproduction is
+permitted which does not comply with these
+terms.
+Connecting the organizational
+incomes and outcomes: a
+systematic review of the
+relationship between talent
+management, employee
+engagement, and turnover
+intention
+Luna Sinisterra1*, Jonathan Pe˜nalver2 and Marisa Salanova1
+1Equipo de investigación WANT, Universitat Jaume I, Castelló de la Plana, Spain, 2Universidad
+Internacional de Valencia, Valencia, Spain
+Introduction: In a post-pandemic environment, characterized by volatility and
+uncertainty, organizations need to adapt to it for their survival.
+Methods: Following a systematic review method, the aim of this study is to assess
+the relationship between talent management practices, employee engagement,
+and turnover intention. Carried out using PRISMA guidelines, this systematic
+review includes 43 studies.
+Results:
+Results showed a lack of consensus on the talent management
+concept, deﬁnition, and measurement. Also, talent management practices
+seem to increase employee engagement and decrease turnover intentions.
+That is, when organizations provide eﬀective talent management practices
+to employees, they become more engaged and less likely to abandon the
+company. It is important to highlight the mediating role of engagement in
+the relation between talent management and turnover intention. Furthermore,
+the most studied talent management practices for promoting engagement
+and reducing turnover intention were identiﬁed. Regarding control variables,
+data highlighted the importance of age and organizational tenure in the
+aforementioned relationships.
+Discussion:
+This review draws attention to the need of designing and
+implementing talent management practices in an eﬀective way in order to
+generate a healthy and engaged workforce that is willing to remain in an
+organization.
+KEYWORDS
+talent management, employee engagement, turnover intention, systematic review, work
+engagement (WE), organization engagement
+Introduction
+The economic and work environment of the 21st century is highly dynamic and
+uncertain. In order to survive and succeed, organizations need to eﬀectively adapt to
+changes in this environment (Luna-Arocas and Danvila-del-Valle, 2022). From 2020,
+two new phenomena have been added to this BANI (Brittle, Anxious, Nonlinear,
+and Incomprehensible) context: the COVID-19 pandemic and the subsequent “Great
+Resignation”, which stands for the situation in which a great number of employees
+Frontiers in Psychology
+01
+frontiersin.org
+
+
+--- Page 2 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+voluntarily quit their jobs (Serenko, 2023). Working during the
+pandemic aﬀected people’s aﬀective, cognitive, and behavioral
+processes, and their life and work priorities changed (e.g., working
+remotely, prioritize the psychological contract, live and work close
+to their family and friends, importance to work-life balance, etc.)
+(Malmendier, 2021; Serenko, 2023). This resulted in a shortage
+of talent that hampered organizations’ strategies and operations
+(Formica and Sfodera, 2022; Tessema et al., 2022). Although in 2023
+the Great Resignation ended and the quits slowed, it is logical for
+organizations to be afraid that a similar phenomenon may happen
+again, especially in the changing and uncertain environment we
+currently live in. Therefore, they want to be prepared to face
+upcoming similar situations.
+In this context, the importance of Talent Management (TM)
+for organizations worldwide becomes evident. The ability not
+only to attract and develop talent, but also to retain it, is a
+challenge that all organizations are currently facing (Luna-Arocas
+and Danvila-del-Valle, 2022). However, despite its relevance in the
+organizational context, there is no consensus on the deﬁnition of
+talent management and the activities that comprise it (Dalal and
+Akdere, 2023).
+In the uncertain environment that organizations face, TM
+practices are eﬀective in reducing employees’ turnover intention,
+and one of the mechanisms through which this relationship works
+is the mediating role of employee engagement (Fahmi et al., 2020;
+Kossyva et al., 2021; Alhajaj and Ahmad, 2023). Literature has
+studied the relationships among these variables for years, and there
+are various theoretical models explaining them, such as the HERO
+model (Salanova et al., 2012). However, ﬁve literature gaps have
+been identiﬁed.
+First, although there are systematic reviews covering the
+concept of talent management itself or talent management with
+work engagement or turnover intention, there are no reviews
+integrating these three concepts along with the approach to
+their relationship. Second, even though the strong correlation
+between TM, employee engagement, and turnover intention
+has
+been
+demonstrated,
+together
+with
+the
+importance
+its
+eﬀective management has in present times for the success of
+organizations and the wellbeing of workers, there are no systematic
+reviews that encompass the relationship between the three of
+them. Third, although some authors refer to engagement as
+a multidimensional concept formed of work engagement and
+organizational engagement—that is, as employee engagement
+(Saks, 2006),—reviews have only considered the work engagement
+approach, and not the organizational engagement one, which
+becomes highly relevant within the scope of this study. Fourth,
+as previously stated, there is no consensus on what talent
+management is and which activities it includes. Finally, the use
+of control variables results crucial in organizational research
+due to diﬃculties in the implementation of experimental and
+quasi-experimental design within this discipline (Bernerth and
+Aguinis, 2016). However, since there are no systematic reviews
+that link TM practices, engagement, and intention to quit, there
+is no consensual knowledge about which control variables are the
+most adequate to use when studying relationships between these
+three variables.
+Therefore, the objective of this study is to address these
+gaps in literature by conducting a systematic review about talent
+management and its relationship with work and organizational
+engagement, as well as with employee turnover intention. It is
+our hope that the ﬁndings will not only guide future talent
+management and turnover intention research, but also show
+organizations how talent management practices and interventions
+can boost both work and organizational engagement, as well as
+retention of employees; and to broaden research in the ﬁeld of
+organizational psychology.
+Theoretical background
+Talent management conceptualization
+The concept of talent management has been gaining relevance
+and awareness since the early 2000s, and is becoming a process in
+continuous evolution (Gallardo-Gallardo et al., 2019; Sandeepanie
+et al., 2024). Despite this growth in its popularity, there is a lack
+of consensus on its deﬁnition (Dalal and Akdere, 2023). Although
+TM deﬁnitions may seem similar, currently, a huge number of
+deﬁnitions and frameworks coexist in research. Whereas, there are
+authors that defend talent management is a new and innovative
+concept, others expose talent management to be another way to
+refer to Human Resource Management (HRM), both including
+similar activities. In addition, there is a group of authors that
+defend TM covers the same activities as HRM but focusing on
+“talented people” rather than people in general (Sandeepanie et al.,
+2024). Despite this lack of consensus, there is one statement that is
+broadly accepted, namely that talent management is not a linear
+process but rather a cyclical one, composed of six stages: talent
+planning, talent identiﬁcation, talent attraction, talent acquisition,
+talent development, talent deployment and talent retention (Yildiz
+and Esmer, 2023), which covers issues like selection, training,
+compensation, performance management, etc. (Pandita and Ray,
+2018; Cajander and Reiman, 2024).
+Impact of talent management on employee
+engagement and turnover intention
+Talent management has an important inﬂuence in the success
+and the ﬁnancial results of an organization, since it improves
+productivity, job satisfaction, motivation, and organizational
+commitment; and reduces turnover intention (Chaudhuri, 2020;
+Kumar, 2022). TM strategies are eﬀective in developing positive
+attitudes and, consequently, increase the desire of employees to stay
+in an organization and—accordingly—not to quit (Aburumman
+et al., 2020; Dayeh and Farmanesh, 2021).
+Turnover intention is the degree in which an employee
+demonstrates willingness to ﬁnish his or her employment with the
+present employer (Triningsih and Darma, 2024). Previous studies
+identiﬁed variables such as talent management and human resource
+management practices (e.g., career development, performance
+management, rewards and recognition) as antecedents of employee
+turnover intention (Juhdi et al., 2013; Plessis et al., 2015).
+Additionally, an important concept in predicting and reducing
+employees’ intention to quit is employee engagement (Bailey
+et al., 2017). According to previous studies, employees with low
+engagement levels result in higher turnover rates, while engaged
+employees show lower turnover rates (Vermooten et al., 2019).
+Frontiers in Psychology
+02
+frontiersin.org
+
+
+--- Page 3 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+FIGURE 1
+HERO model.
+Work engagement (WE) can be deﬁned as “a positive,
+fulﬁlling, work-related state of mind that is characterized by
+vigor, dedication, and absorption” (Schaufeli et al., 2002, p. 74).
+Researchers have mainly focused on employee engagement as
+work engagement, being the previous deﬁnition the most accepted
+worldwide (Saks et al., 2022). However, Saks (2006) considers
+employee engagement (EE) as a multidimensional concept,
+formed by work engagement and organizational engagement (OE).
+Organizational engagement is deﬁned as being highly positive
+about the organization, ﬁrmly connected to it, and willing to
+contribute to its success (Saks, 2006; Farndale et al., 2014). From
+now on, this study will refer to employee engagement when talking
+about both work engagement and organizational engagement; and
+will refer to them individually when studies only refer to one
+of them. Antecedents of employee engagement include job and
+personal resources (Saks, 2019). Moreover, research has shown
+that, in order to enhance work engagement, it is preferable
+to increase resources rather than reduce demands (Salanova
+et al., 2019). TM practices can be considered as job resources,
+thus, as antecedents of work engagement (Memon et al., 2021).
+Additionally, diﬀerent studies show that talent management has a
+positive impact toward employee engagement (Alias et al., 2014;
+Aljunaibi, 2014; Abdullahi et al., 2022; Ekhsan et al., 2023). Among
+the consequences of employee engagement, positive attitudes such
+as higher job satisfaction, organizational commitment, and lower
+turnover intention stand out (Bakker and Demerouti, 2017; Saks,
+2019). Research has demonstrated the positive inﬂuence that
+employee engagement exerts on employees’ intention to stay (Shah
+and Beh, 2016; BowenXue et al., 2024). Therefore, in order to retain
+talent, companies should focus on how to engage their employees
+(Aktar and Pangil, 2018; Sheikh et al., 2020).
+The HERO model: a framework to explain
+these relationships
+One theoretical framework that illustrates the aforementioned
+relationships is the HERO model developed by the WANT
+Research Team. The HERO model conforms a heuristic and
+theoretical framework of healthy and resilient organizations.
+According to this model, a healthy organization is comprised
+of
+three
+interrelated
+elements:
+(1)
+Healthy
+Organizational
+Resources and Practices, (2) Healthy Employees, and (3) Healthy
+Organizational Results (Salanova et al., 2012). For the purpose of
+this study, talent management practices are considered within the
+ﬁrst dimension (Healthy Organizational Resources and Practices),
+employee engagement is part of the Healthy Employees dimension,
+and turnover intention belongs to the third dimension of the model
+(Healthy Organizational Results). Consequently, a clear interplay
+between variables can be observed, being employee engagement in
+the middle, as a mediator (Figure 1).
+As stated in the model, these three concepts are interrelated.
+Retention of employees is becoming crucial in recent times.
+Moreover, talent management is decisive for promoting employee
+engagement which, at the same time, is determining for employee
+retention. During and after the COVID-19 pandemic, people
+experienced low levels of employee engagement and great levels
+of turnover intention (Shukla et al., 2022; Lee et al., 2023). In
+addition, although the “Great Resignation” is over, employees
+still aspire to get better jobs with better conditions or in more
+desirable industries (Morgan, 2023). Therefore, it is crucial for
+organizations to understand how to increase employee engagement
+and reduce their desire to abandon the organization. From a
+positive perspective, the COVID-19 pandemic and the “Great
+Resignation” can be seen as an opportunity for organizations to
+reform their talent management strategies and prepare for future
+events (Hu et al., 2023).
+Given the objective of this study, the identiﬁed literature
+gaps and the existing research on talent management, employee
+engagement and turnover intention, this systematic review will
+address the following research questions:
+Research Question 1: What is talent management? How is
+talent management measured? What theories do researchers
+use in order to address the eﬀect of talent management on
+engagement and turnover intention?
+Research Question 2: Which talent management activities are
+studied most recurrently in research regarding their relation
+with employee engagement and turnover intention?
+Research Question 3: How is the relation between talent
+management
+practices,
+employee
+engagement,
+and
+turnover intention?
+Research Question 4: Which control variables are taken
+into account in the relationship between talent management
+practices, employee engagement, and turnover intention?
+Method
+Search strategy
+The study was carried out following PRISMA guidelines
+(Moher et al., 2009). A search string that matched the inclusion
+criteria was constructed (see Table 1). The search was performed
+in February 2023 in four commonly used databases (Scopus, Web
+of Science, Business Source Premier, and ProQuest) to get good
+search coverage when conducting literature reviews (Lam and
+Frontiers in Psychology
+03
+frontiersin.org
+
+
+--- Page 4 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+TABLE 1 Search string.
+Search criteria
+Search string
+Complete search string
+(engagement OR “work engagement” OR “job
+engagement” OR “organizational engagement” OR
+“organisational engagement” OR “employee
+engagement” OR “task engagement”) AND (“talent
+management” OR “talent management practice∗” OR
+“talent management intervention∗” OR “human
+resource management” OR “human resource
+management practice∗” OR HRM OR “human resource
+practice∗” OR “human resource system” OR “human
+resource management system”) AND (“intention to
+quit” OR “turnover intention” OR abandon∗OR
+“intention to abandon” OR “intention to leave” OR
+rotation)
+a. Engagement
+(engagement OR “work engagement” OR “job
+engagement” OR “organizational engagement” OR
+“organisational engagement” OR “employee
+engagement” OR “task engagement”)
+b. Talent management
+(“talent management” OR “talent management
+practice∗” OR “talent management intervention∗” OR
+“human resource management” OR “human resource
+management practice∗” OR HRM OR “human resource
+practice∗” OR “human resource system” OR “human
+resource management system”)
+c. Intention to quit
+(“intention to quit” OR “turnover intention” OR
+abandon∗OR “intention to abandon” OR “intention to
+leave” OR rotation)
+McDiarmid, 2016). These databases were selected because they
+include multiple disciplines and contexts (Scopus, Web of Science,
+and ProQuest) and cover aspects and constructs of the business and
+management ﬁeld (Business Source Premier). An “Only abstract”
+ﬁlter was used in the database Business Source Premier, and an
+“All except whole text” ﬁlter was used in ProQuest since, if not,
+results would have been countless and irrelevant. In the remaining
+databases, no ﬁlters were used. In the databases that allowed it
+(Business Source Premier and ProQuest), research was limited
+to peer-reviewed articles. There were no limitations regarding
+publication year. In May 2024, a new search was conducted to
+update the systematic review with the studies published during
+2023 and 2024. The search string and procedure were the same as
+in the initial search, but the publication years were limited to 2023
+and 2024.
+Inclusion criteria
+The inclusion criteria were:
+1. The article describes an original empirical quantitative
+research study. Qualitative studies and case studies were
+not considered. This review only includes quantitative
+studies since quantitative data facilitates the comparison and
+synthesis of results across studies and help to reduce biases
+from research, providing a better consistency and accuracy
+when analyzing relationships between variables.
+2. The article is written and published in English or Spanish
+(corresponding to language proﬁciencies among authors).
+3. The study was conducted in an organizational environment,
+either public or private.
+4. The study addresses talent management issues and practices.
+Concretely, only the following ﬁve practices will be taken into
+consideration as TM practices, since (1) the number of TM
+activities can be countless and, therefore, the development
+of this review would be struggling and non-concise; and,
+more importantly, (2) according to research, these ﬁve
+activities are the most broadly accepted as TM activities
+in relation to employee engagement and turnover intention
+(Pandita and Ray, 2018): selection and recruitment, training
+and development, performance management, rewards and
+recognition, and career development. The selection of these
+ﬁve practices has been done according to existing frameworks
+of talent management in the literature, which point out
+these ﬁve activities as being the most representative of the
+talent management function (Bolander et al., 2017; van Zyl
+et al., 2017). Hence, this study narrows the scope of TM
+down to ﬁve activities in order to get a better and more
+concise understanding of their relationship with employee
+engagement and turnover intention. Additionally, in order
+make sure this review covers every perspective and approach
+of TM, there have been included studies addressing Human
+Resource Management, High-Performance Human Resource
+Systems and other terms that include at least one of the
+ﬁve TM practices considered in this review. As previously
+mentioned, there are authors who consider TM to be the same
+as these other terms. Moreover, in both academic and business
+contexts these terms are often used interchangeably, and
+TM activities are often integrated into the human resource
+function. Therefore, in order to oﬀer a comprehensive and
+representative literature review in this ﬁeld, papers studying
+TM activities included under these terms will be included.
+5. The article presents data about the relationship between talent
+management practices, engagement, and turnover intention.
+Study selection and data extraction
+After the initial search of records and the removal of
+duplicates, one author screened the titles, abstracts, and keywords
+to identify potentially relevant studies. Studies were included or
+rejected based on language, type of study, topics addressed, and
+measures included. Studies that might meet the inclusion criteria
+were included.
+The following phase included a full article review to identify
+articles that met all the inclusion criteria. Two authors analyzed
+the full text of records that were assessed as eligible, based on
+their abstracts. Finally, articles that met the inclusion criteria were
+included in the review. A PRISMA (Preferred Reporting Items for
+Systematic Review and Meta-Analyses) ﬂow-chart is included for
+reference (Figure 2).
+After identifying the studies to be included, data extraction
+was conducted. Authors extracted demographic and outcome
+data (location, research design, sample, sector, main variables,
+deﬁnitions, and results) from the studies included. Discussions
+concerning the data extraction were held between authors to ensure
+consistency. Authors reviewed all data extractions for completeness
+and accuracy.
+Frontiers in Psychology
+04
+frontiersin.org
+
+
+--- Page 5 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+FIGURE 2
+PRISMA ﬂow-chart.
+Results
+The search strategy resulted in retrieving 1,065 articles in
+February 2023. Additionally, the search strategy conducted in
+May 2024 to update the systematic review resulted in 97 studies.
+Moreover, one article was identiﬁed through other sources.
+Therefore, the search yielded a total of 1.163 studies. Yielded articles
+were published from the inception of the data up to 20th May 2024.
+After duplicates were removed (n = 225), 938 articles remained
+for the screening of titles and abstracts. The complete review of
+articles was conducted for 135 papers, of which 92 were discarded
+because they did not meet the inclusion criteria for the following
+reasons: they were not quantitative empirical studies (n = 7); they
+were in a diﬀerent language than English or Spanish (n = 8);
+the content was not about talent management practices (n = 48);
+they did not analyze the relationship between talent management
+practices, employee engagement, and turnover intention (n = 21);
+or it was not possible to access the paper (n = 8). Regarding
+talent management practices, as pointed out in the introduction,
+only studies covering the following practices have been included in
+this review: selection and recruitment, training and development,
+performance management, rewards and recognition, and career
+development. Papers studying support for participating in these
+activities were not included in this research, since they did not study
+the practice itself or the perception of the practice, but rather the
+support received to participate in these activities. Eventually, 43
+articles met the inclusion criteria and were included in the review.
+It is important to note that relevant missing information has been
+requested to authors through email or the ResearchGate website.
+Study characteristics
+Studies were conducted in 25 countries on all ﬁve continents.
+Among these countries, Malaysia and India stand out, with 18.6%
+(n = 8) and 9.3% (n = 4) of the studies conducted in each,
+respectively. For more information about where the studies were
+conducted, see Supplementary Table S1.
+Frontiers in Psychology
+05
+frontiersin.org
+
+
+--- Page 6 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+In regard to the sector were the participants of the study
+worked, 35% (n = 15) of the studies included were conducted
+in multiple sectors; 14% (n = 6) were conducted in the services
+sector; 11.6% (n = 5) of the studies were conducted in the
+health sector; and 11.6% (n = 5) in the industrial sector. For
+information about the sectors covered in the remaining studies, see
+Supplementary Table S1.
+Finally, regarding research design and methodology, all
+articles (n = 43) were empirical and used a quantitative
+methodology (e.g., survey method). Among them, 93% (n = 40)
+were cross-sectional studies and 7% (n = 3) were longitudinal time-
+lagged studies. In addition, 11.6% (n = 5) of the articles adopted a
+multilevel approach.
+Research Question 1: What is talent management? How is
+talent management measured? What theories do researchers use in
+order to address the eﬀect of talent management on engagement
+and turnover intention?
+As mentioned previously, the studies included addressed at
+least one of the following TM practices: selecting and recruiting,
+training and development, performance management, rewards and
+recognition, and career development (Pandita and Ray, 2018).
+However, it has been found that each study gives a diﬀerent
+name or deﬁnition to this bundle of practices. First, results
+will address the issue about the concept of talent management.
+Names and terms of TM practices of each article are available
+in Supplementary Table S2. One of the most used terms, rather
+than talent management, was High-Performance Work Systems
+(HPWS) (n = 10), in which both high-performance work systems
+and high-performance human resource practices were included.
+Deﬁnitions of this concept vary between articles and studies.
+The study of Kloutsiniotis and Mihail (2017, p. 35) deﬁned it
+as “a speciﬁc combination of HR practices, work structures, and
+processes that maximizes employee knowledge, skill, commitment,
+and ﬂexibility”. de Oliveira and da Silva (2015, p. 1023) deﬁned
+HPWS as “a bundle of human resource management (HRM)
+policies and practices designed to create a more productive
+workforce, therefore adding value to the organization and its
+internal customers”. A study from Finland deﬁned them as a bundle
+of interrelated practices implemented toward employees in order to
+achieve superior organizational outcomes (Ehrnrooth et al., 2021).
+Another broadly used concept to refer to this set of practices
+is Human Resource Management Practices (n = 10), which are
+deﬁned by Memon et al. (2021) as a group of individual but
+internally consistent practices aimed to promote an organization’s
+human capital in accordance to its organizational employees.
+On the other hand, Juhdi et al. (2013) deﬁne them as the
+ways an organization uses to shape employee’s behaviors and
+attitudes. Kossyva et al. (2024) deﬁne them as a formal and
+structured process of an organization in order to attract,
+develop and retain talent that helps the organization to gain a
+competitive advantage.
+Continuing with naming and nomenclature, four studies (n
+= 4) talk about talent management or TM practices. One study
+deﬁnes it as “the systematic attraction, identiﬁcation, development,
+engagement/retention, and deployment of those individuals with
+high potential who are of particular value to an organization”
+(Bui and Chang, 2018, p. 3). This deﬁnition is aligned with
+the one provided by Fahmi et al. (2020) who conceptualized
+it as a process that focuses only on those individuals who
+can provide competitive advantage to a company by managing
+these people in an eﬀective and eﬃcient way. On the other
+hand, Rumawas (2021) considers talent management as a group
+of long-term organizational strategies to achieve a competitive
+advantage by placing the right people in the right place at the
+right time.
+The remaining studies conceptualize the object of this review
+as job resources (n = 2), antecedents of engagement (n = 1),
+human resource development (n = 2), high-involvement human
+resource practices (n = 1), green human resource management
+(n = 1), age-diversity practices (n = 1), employee-friendly
+company (n = 1), and psychological contract (n = 1). Twenty-
+two percentage (n = 9) of the studies did not conceptualize
+the object of the study in any way, since they examined
+isolated practices.
+Second, there is no consensus regarding the way in which talent
+management and TM practices are measured, since each study used
+a diﬀerent scale. The majority of the TM practices questionnaires
+are self-constructed, using information from diﬀerent authors.
+Further information about scales used to measure study variables
+is presented in Supplementary Table S3.
+Third, in regard to psychological theories used to address
+the relationships among TM practices, engagement, and turnover
+intention, 60% of the studies (n = 26) rely on the Social Exchange
+Theory (SET) (Homans, 1961; Blau, 2017) to explain these
+relationships. According to Saks (2006), employees decide how
+much they engage in their job and organization derived from the
+resources they perceive from them. The SET defends that positive
+work outcomes (such as employee engagement and intention to
+stay) are ways of reciprocation by employees to organizations’
+practices and systems. Organizational practices and policies show
+employees that the organization is committed to their personal
+and professional wellbeing, which creates a moral obligation in
+employees to respond to these eﬀorts of the organization by
+enhancing their work eﬀorts and performance (Alfes et al., 2013;
+Kakkar et al., 2020). Otoo (2022), using SET, defends that each party
+in a relationship has a mutual duty toward the other, and that the
+assessment of beneﬁts and costs impact on how people interact with
+each other.
+Moreover, 23% of the studies (n = 10) based their hypothesis
+on the JD-R model. The JD-R model (Schaufeli and Bakker,
+2004) presents two psychological processes in the relation between
+demands, resources, and wellbeing: (1) the energetic process that
+links job demands with burnout and—consequently—with health
+problems, and on which job resources have a negative relationship
+with burnout and illness; and (2) the motivational process that links
+job resources with work engagement and organizational outcomes,
+and on which job resources have a positive relationship with work
+engagement and—consequently—with health and performance
+(Schaufeli and Bakker, 2004). Talent management practices can lead
+to an increase in job and personal resources, thus promoting work
+engagement and reducing turnover intentions (Lee et al., 2019;
+Kakkar et al., 2020).
+Frontiers in Psychology
+06
+frontiersin.org
+
+
+--- Page 7 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+FIGURE 3
+Eﬀects analyzed in the model.
+Other theories such as the equity theory, the leader-member
+exchange theory, or the AMO framework are also mentioned in
+diﬀerent articles.
+Research Question 2: Which talent management practices are
+studied most recurrently in research regarding their relation with
+employee engagement and turnover intention?
+This question addresses the matter of ﬁnding which are the
+most studied TM activities in research regarding their inﬂuence
+on employee engagement and turnover intention. As mentioned
+earlier, in this study, only ﬁve talent management practices have
+been considered for being the most popular ones in research.
+In general, all ﬁve practices were broadly studied in the articles
+included in this review. More concisely, the most studied practice
+for its relation with engagement and turnover intention was
+Rewards and recognition. Rewards and recognition refers to the
+distribution of tangibles and intangibles to employees in exchange
+for good performance (Babakus et al., 2017). As defended by Saks
+(2006) and Alferaih et al. (2018), among others, employees will
+be more likely to engage at work and stay in an organization if
+they perceive a satisfactory number of rewards and recognition
+for their performance. This practice is followed by Performance
+management, Training and development, Career development
+and, ﬁnally, Selection and recruitment. Performance management
+refers to the system for establishing goals, providing feedback,
+giving appraisal, and supplying recognition to employees based
+on their performance (Kakkar et al., 2020). According to the
+Social Exchange Theory, employees are likely to identify an
+eﬀective performance management system as an indicator of
+the organization’s commitment toward their development, and
+respond by making reﬁnements to their behavior, thus increasing
+engagement and reducing turnover intentions (Kakkar et al., 2020).
+Training and development refers to a set of planned activities in
+order to promote job knowledge and skills, or to alter attitudes
+and social behavior of workers aligned with organizational goals
+and job requirements (Memon et al., 2016). Based on the Social
+Exchange Theory, research has found evidence that training and
+development promotes engagement (Kloutsiniotis and Mihail,
+2017) and reduces turnover intention (Memon et al., 2016). Career
+development refers to “the planning, guiding and developing
+employees’ careers in the organization” (Marescaux et al., 2012, p.
+8). Its objective is to aid employees in their career development,
+growth, and learning in a way that beneﬁts both the employee
+and the organization (van der Merwe et al., 2020). Therefore,
+when employees feel their organization cares about their career
+growth and development, they will feel their organization cares for
+them and values their development, promoting engagement and
+reducing the intention to quit (Sheehan et al., 2019; van der Merwe
+et al., 2020). To sum up, selection and recruitment refers to “the
+process of attracting, selecting and retaining competent individuals
+to achieve organizational goals” (Anjum and Din, 2022, p. 3). An
+eﬀective selection process will result in higher engagement and
+lower turnover intentions, since employees’ abilities will match the
+job requirements (Juhdi et al., 2013; Gadi and Kee, 2020).
+Research
+Question
+3:
+How
+is
+the
+relation
+between
+talent
+management
+practices,
+employee
+engagement,
+and
+turnover intention?
+In order to answer this question, data has been classiﬁed into
+four categories: (1) direct eﬀect of TM practices on employee
+engagement; (2) direct eﬀect of TM practices on turnover
+intention; (3) mediation eﬀects; and (4) moderating eﬀects (see
+Supplementary Table S4 for more details). Figure 3 shows the
+proposed model for studying these relationships, each number
+corresponding to one of the section categories.
+1. Direct eﬀect of TM practices on work or organizational
+engagement (E1): 89% (n = 35) of the studies that
+measured this relationship (n = 39) reported a signiﬁcant
+positive eﬀect of TM practices on work or organizational
+engagement. Nevertheless, some of these studies showed
+practices that do not report a signiﬁcant association with
+work or organizational engagement. For example, some
+authors found a non-signiﬁcant relation between rewards and
+recognition and work engagement, while this relationship was
+signiﬁcant with performance appraisal and training (Memon
+et al., 2021), as well as with career development (van der
+Merwe et al., 2020). Moreover, Bui and Chang (2018) found
+Frontiers in Psychology
+07
+frontiersin.org
+
+
+--- Page 8 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+soft TM practices (training and development) to exert a
+non-signiﬁcant eﬀect on employee engagement, while this
+eﬀect was signiﬁcant for hard TM practices (selection and
+recruitment, career development, rewards and recognition,
+performance management). On the other hand, a study
+from Malaysia found career development to be the strongest
+predictor of organizational engagement (Juhdi et al., 2013).
+There is one article (Ang et al., 2013) that yielded diﬀerent
+results for diﬀerent sample groups. On the contrary, three
+articles showed non-signiﬁcant relations between all TM
+practices and work engagement (Babakus et al., 2017; Sheehan
+et al., 2019; Islam et al., 2023), and one article reported a
+non-signiﬁcant relation between TM practices and employee
+engagement (Saks, 2006). Furthermore, four articles did
+not measure this relationship (Shah and Beh, 2016; Katou,
+2017; Alferaih et al., 2018; Rezwan and Takahashi, 2022).
+It is also important to highlight that only 23% (n = 10)
+of the studies considered the organizational approach of
+engagement. The remaining studies (n = 33) only took into
+account work engagement.
+2. Direct eﬀect of TM practices on turnover intention (E2): 89%
+(n = 25) of the studies that measured this relationship (n =
+28) reported a signiﬁcant negative eﬀect of TM practices on
+turnover intention, supporting the hypotheses of the studies.
+However, some of these articles showed practices that do
+not report signiﬁcant association with turnover intention.
+For instance, two studies found rewards and recognition
+do not inﬂuence turnover intention, while they found
+a signiﬁcant negative eﬀect of selection and recruitment,
+training and development, performance appraisal and career
+development, on turnover intention (van der Merwe et al.,
+2020; Ramaprasad et al., 2021). Otherwise, Babakus et al.
+(2017) reported a negative signiﬁcant relationship between
+rewards and turnover intention, but a non-signiﬁcant
+relationship between training and development and turnover
+intention. On the other hand, Juhdi et al. (2013) found
+that career development had a non-signiﬁcant eﬀect on
+turnover intention, whereas rewards and recognition, as well
+as performance appraisal, had a signiﬁcant negative eﬀect on
+turnover intention. Finally, a study from Vietnam reported
+signiﬁcant negative eﬀects of hard TM practices (selection and
+recruitment, career development, rewards and recognition,
+performance management) on turnover intention, but a non-
+signiﬁcant relation between soft TM practices (training and
+development) and turnover intention (Bui and Chang, 2018).
+Following this category of results, three studies (Sheehan et al.,
+2019; Sousa et al., 2021; Winarno et al., 2022) did not ﬁnd
+the relation between any of the TM practices and turnover
+intention to be signiﬁcant. The remaining ﬁfteen studies did
+not measure this relationship.
+3. Mediating eﬀects (E3): this section includes those articles
+that consider work or organizational engagement as a
+mediating variable between TM practices and turnover
+intention (n = 38; 88%). Speciﬁcally, 31 studies (81%)
+conﬁrmed a signiﬁcant mediation eﬀect. However, in some
+of these studies, with regard to engagement as a mediating
+variable, data reported diﬀerent results, since signiﬁcant
+and non-signiﬁcant relations were found, depending on
+which independent and dependent variables were tested.
+For instance, in some studies, engagement mediates the
+relationship between some TM practices and turnover
+intention, but when it comes to the practice “Rewards
+and recognition”, work engagement does not mediate this
+relationship (van der Merwe et al., 2020; Wen et al., 2022).
+Mismatched eﬀects have been found in the studies of Shah and
+Beh (2016), where organizational engagement mediates the
+relationship between TM practices and intention to quit, but
+work engagement does not; and Bui and Chang (2018), where
+employee engagement mediates the relation between hard
+TM practices (selection and recruitment, career development,
+rewards and recognition, performance management) and
+turnover intention, but it does not mediate the relation
+between soft TM practices (training and development) and
+turnover intention. On the other hand, in two study (Sheehan
+et al., 2019; Islam et al., 2023), work engagement does not
+mediate the relationship of any of the TM practices and
+turnover intention. Finally, there are ﬁve articles (13%) that
+situate engagement in a mediating position, but the authors
+did not test this relation through appropriate analyses (Baron
+and Kenny, 1986; MacKinnon et al., 2002).
+4. Moderating eﬀects (E4): Considering only those studies that
+examined the eﬀect of diﬀerent moderating variables in the
+relationship between TM practices, work or organizational
+engagement and turnover intention (n = 11); results vary.
+Moderating variables have been classiﬁed for the purpose
+of this section as: (1) personal-level variables, (2) leader-
+level variables, (3) organizational-level variables, and (4)
+socio-demographic variables. With regard to (1) personal
+variables, work centrality moderates the relation between
+age-diversity practices and work engagement (Sousa et al.,
+2021). In addition, customer orientation moderates the
+relationship between TM practices and work engagement,
+and TM practices and turnover intention (Babakus et al.,
+2017). Therefore, customer orientation strengthens the
+positive relation of TM practices and work engagement,
+and the negative relation of TM practices and turnover
+intention. Moreover, functional competence is found to
+moderate the relationship between rewards and recognition
+and work engagement, but not the relationship training
+and development and work engagement (Islam et al., 2023).
+Finally, self-eﬃcacy does not moderate the relationship
+between work engagement and turnover intention (Alhajaj
+and Ahmad, 2023). Regarding (2) leader-level variables,
+leader-member exchange quality was found not to moderate
+the relationship between employee engagement and turnover
+intention (Alfes et al., 2013). With regard to (3) organizational
+variables, a study from India revealed organizational culture
+not to moderate the relationship between TM practices
+and work engagement nor turnover intention (Dalal and
+Akdere, 2023). Moreover, perceived organizational support
+was found to moderate the relationship between employee
+engagement and turnover intention (Alfes et al., 2013;
+Yusliza et al., 2021). That is, the negative relationship
+between employee engagement and turnover intention
+Frontiers in Psychology
+08
+frontiersin.org
+
+
+--- Page 9 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+was lower when perceived organizational support was low
+than when it was high (Yusliza et al., 2021). Furthermore,
+high-performance human resource practices were found
+not to moderate neither the relationship between proactive
+personality and work engagement or turnover intention
+(Rezwan and Takahashi, 2022), nor the relationship between
+transformational
+leadership
+and
+work
+engagement
+or
+turnover intention (Ehrnrooth et al., 2021). Finally, (4)
+socio-demographic variables such as position level and
+ﬁnancial insecurity were taken into consideration. On the
+one hand, Wen et al. (2022) demonstrated that position
+level does not moderate the relation between TM practices
+and turnover intention. On the other hand, ﬁnancial
+uncertainty
+was
+found
+to
+moderate
+the
+relationship
+between
+work
+engagement
+and
+turnover
+intention
+(Anjum and Din, 2022).
+Research Question 4: Which control variables are taken into
+account in the relationship between talent management practices,
+employee engagement, and turnover intention?
+As stated in the review of Bernerth and Aguinis (2016);
+gender, age, and tenure are the most used control variables in
+organizational research. Therefore, the same controls are expected
+to be the ones most used in the studies addressing these study’s
+control variables.
+In order to answer this question, it has been divided into two
+sections. First, control variables used in studies and the reason
+to include them will be identiﬁed. Among the articles included
+in the review, only 39% of the studies (n = 17) have analyzed
+control variables. Among them, the most used control variables
+were gender (n = 12), age (n = 13), and organization tenure (n
+= 7). Other control variables used in studies were sector (n = 5),
+position (n = 5), organization size (n = 4), work experience (n
+= 2), number of job oﬀers (n = 1), education (n = 4), supervisor
+sex (n = 1), perceived organizational support (n = 1), permanent
+job or not (n = 2), full-time or part-time job (n = 1), trust
+in supervisor (n = 1), working hours (n = 2), tenure under
+the same supervisor (n = 1), setting of employment (n = 1),
+marital status (n = 1), and white or blue collar occupation (n =
+1). The majority of the studies used these control variables only
+based on previous research (e.g., Marescaux et al., 2012; Lam and
+McDiarmid, 2016).
+Second, the impact of control variables on the relationship
+between TM practices, employee engagement, and turnover
+intention will be analyzed. After examining correlations of the most
+commonly used control variables, it could be concluded that gender
+did not show a signiﬁcant correlation with the study variables
+(TM practices, engagement, and turnover intention)—since it only
+correlates signiﬁcantly with 15% of the articles in which gender
+is treated as a control variable—while age and organizational
+tenure appear to correlate signiﬁcantly with study variables—they
+correlate signiﬁcantly with 62 and 63% of the articles in which they
+appear, respectively. It is important to note that some articles did
+not contain information about correlations, which is why it has not
+been included. Therefore, if all information had been available, the
+results might have been diﬀerent. See Supplementary Table S5 for
+more information.
+Discussion
+The aim of this systematic review was to oﬀer an integrated
+overview of the literature about talent management and its
+relation with work or organizational engagement and turnover
+intention. This was done with the objective of understanding how
+organizations can promote the desire to stay of their employees, an
+issue of special interest in today’s world characterized by uncertain
+events, such as the COVID-19 pandemic. Therefore, 43 studies
+addressing these issues were found and analyzed in this systematic
+review. In an attempt to logically summarize the purpose, four
+research questions were proposed. Results and discussion have
+been summarized following these research questions. After all the
+obtained articles were reviewed, among other results, the most
+relevant ones show: a clear need to reach a consensus on talent
+management deﬁnition; the importance of eﬀectively designing
+and implementing TM practices and strategies in order to retain
+employees; and the relevance of enhancing employee engagement
+in order to retain employees through TM practices. In this section,
+results are discussed following the research questions set out for
+the review. Moreover, theoretical and practical implications, study
+limitations, avenues for further research, and a future research
+agenda are identiﬁed.
+Research Question 1: What is talent management? How is
+talent management measured? What theories do researchers use in
+order to address the eﬀect of talent management on engagement
+and turnover intention?
+First, literature builds on diverse conceptualizations and
+deﬁnitions of talent management. Results indicate a lack of
+consensus, not only on the deﬁnition of talent management, but
+also on its naming and categorization. Regarding the deﬁnition of
+talent management, we ﬁnd two diﬀerent categorizations of the
+concept. On the one hand, there are authors who deﬁne TM as a
+process that needs to be directed toward the whole organization
+in order to increase performance and positive employee outcomes
+(e.g., Marescaux et al., 2012; Oliveira and da Rocha, 2017). On the
+other hand, there is a tendency that considers TM practices need
+to be addressed only to those employees who stand out from the
+others and have the potential to drive the company toward success
+(e.g., Bui and Chang, 2018; Fahmi et al., 2020). This controversy
+yields to diﬀerent studies addressing diﬀerent topics but using the
+same terminology.
+Second, in regard to the naming aspect, results have shown a
+huge number of names that are given to the same activities (see
+Supplementary Table S2). These concepts have slight diﬀerences
+in their deﬁnitions but, in the end, they all include the same
+ﬁve activities considered in this review, among others. This
+number of names and nomenclature is the reason why research—
+despite studying the same practices—is divided into diﬀerent
+categories. Therefore, it is necessary to reach a consensus and
+aggregate practices under the same term to facilitate research and
+organizational actions. In this review, it is proposed to link the
+deﬁnition that considers focusing only on high-potential employees
+with the nomenclature “Talent Management” (Bui and Chang,
+2018; Fahmi et al., 2020; Dalal and Akdere, 2023), and the tendency
+that considers focusing on every employee to fall under the
+name of “High-Performance Work Systems” or “Human Resource
+Frontiers in Psychology
+09
+frontiersin.org
+
+
+--- Page 10 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+Management” (de Oliveira and da Silva, 2015; Shah and Beh, 2016;
+Katou, 2017; Gadi and Kee, 2020; Ehrnrooth et al., 2021; Kossyva
+et al., 2021). In that way, name and deﬁnition will be in line with
+research and literature, as this review’s results show.
+Third, there is also a lack of consensus on the measurement
+of TM. TM practices are mostly measured using self-constructed
+questionnaires from many diﬀerent authors and references. There
+is no scale that measures TM practices overall and is broadly used
+in research (see Supplementary Table S3 for more information).
+Fourth,
+concerning
+theories,
+the
+social-exchange
+theory
+(Homans, 1961; Blau, 2017) and the JD-R model (Schaufeli and
+Bakker, 2004) are the most used theories explaining relations
+among study variables (e.g., Memon et al., 2016; Kakkar et al.,
+2020). Both theories explain behaviors and relationships within the
+organizational context. The social exchange theory (SET) defends
+that employees will be inclined to stay in an organization if they
+perceive that this organization makes eﬀorts toward them (Kumar,
+2022). Therefore, if organizations invest in TM practices in order to
+develop employees and make them feel better, they will perceive this
+as important eﬀorts toward them and will be engaged and willing to
+stay in the organization (Saks, 2006; Kloutsiniotis and Mihail, 2017;
+Memon et al., 2020). On the other hand, the JD-R theory explains
+that demands and resources act as antecedents to work engagement.
+In this case, TM practices act as job resources and are functional in
+developing personal resources, which act as positive antecedents of
+employee engagement (Kakkar et al., 2020; Memon et al., 2021).
+Research Question 2: Which talent management activities are
+studied most recurrently in research regarding their relation with
+employee engagement and turnover intention?
+Results showed that the ﬁve TM activities are frequently studied
+in relation to work or organizational engagement and intention
+to quit: selection and recruitment, training and development,
+rewards and recognition, performance management, and career
+development. Speciﬁcally, Rewards and Recognition is the most
+studied one. This can be explained by the fact that, traditionally,
+rewards have been the most popular motivator for people to stay
+in an organization and perform well (Kahn, 1990; Maslach et al.,
+2001); therefore, it seems only logical that researchers consider
+this practice when deﬁning their hypotheses. However, literature in
+human resource management is growing, and activities other than
+rewards—such as performance management, career development,
+training and development, selection and recruitment—appear as
+promoters of employee engagement and intent to stay within an
+organization, broadening TM practices studied in research. Finally,
+Selection and Recruitment seems to be the one least studied. As
+proposed by Gladka et al. (2022), this activity is more usually related
+to the initial stages of the employee’s life cycle, while employee
+retention may be more linked with middle and advanced stages of
+the employee life cycle; therefore, it seems logical that it is the one
+least studied.
+Research
+Question
+3:
+How
+is
+the
+relation
+between
+talent
+management
+practices,
+employee
+engagement,
+and
+turnover intention?
+Concerning relations between study variables we could
+conclude that—broadly speaking—talent management practices
+have an inﬂuence on work and organizational engagement and
+turnover intention. Hence, they have a positive impact on work
+and organizational engagement, and a negative impact on turnover
+intention (e.g., van den Heuvel et al., 2017; Anjum and Din,
+2022; Otoo, 2022). Although rewards and recognition resulted
+to be the most studied TM practice, some studies ﬁnd a non-
+signiﬁcant relationship with work or organizational engagement, or
+turnover intention (van der Merwe et al., 2020; Memon et al., 2021;
+Ramaprasad et al., 2021). This aligns with the growing relevance
+of the psychological contract for employees, which covers HRM
+topics beyond just rewards and money. In regard to mediating
+eﬀects, it can be stated that the relationship between TM practices
+and turnover intention is mediated by work or organizational
+engagement (e.g., Kossyva et al., 2021; Rumawas, 2021; Sharma
+et al., 2022). Therefore, organizations should focus on developing
+and implementing TM practices that promote engagement of
+employees in order to reduce their employees’ turnover intention.
+With regard to moderating variables, personal variables (work
+centrality and customer orientation) were found to moderate the
+relationship between study variables. This seems to be consistent
+with previous research, since these variables have a signiﬁcant eﬀect
+on engagement and turnover intention (Wu et al., 2017; Burawat,
+2023).
+Research Question 4: Which control variables are taken into
+account in the relationship between talent management practices,
+employee engagement, and turnover intention?
+Gender, age, and organization tenure were the most used
+control
+variables,
+which
+is
+in
+line
+with
+previous
+results
+from
+literature
+(Bernerth
+and
+Aguinis,
+2016).
+However,
+results
+show
+that
+gender
+does
+not
+correlate
+signiﬁcantly
+with
+TM
+practices,
+work
+or
+organizational
+engagement,
+and turnover intention, while age and organizational tenure
+do (with exceptions) (see Supplementary Table S5 for more
+information). It is important to highlight that, in most of
+the studies, male participation was considerably higher than
+female
+participation
+(see
+Supplementary Table S1
+for
+more
+information). Therefore, this might be the reason why gender
+has not been found to correlate signiﬁcantly with study variables.
+Additionally, it has not been possible to explain the way in
+which control variables aﬀect TM practices, engagement, and
+turnover intention, since age and tenure may not follow a
+normal distribution or include all kind of categories in the
+studies included.
+Additionally, it is important to highlight that out of the
+43
+included
+studies,
+24 have
+been
+published in
+the last
+4
+years.
+That
+is,
+once
+the
+COVID-19
+pandemic
+hit
+the
+health, economic and organizational context worldwide. In
+other
+words,
+more
+studies
+addressing
+employee
+retention,
+engagement
+and
+talent
+management
+have
+been
+published
+in the past 4 years than in all the years prior to the
+pandemic. This shows a growing interest in understanding
+how organizations can promote employee engagement and
+retention
+in
+the
+post-pandemic
+world,
+characterized
+by
+a
+workforce
+looking
+for
+jobs
+that
+prioritize
+their
+wellbeing
+and happiness. Furthermore, it also highlights the collective
+eﬀort
+both
+researchers
+and
+practitioners
+are
+making
+in
+order to understand how talent management needs to be
+done to retain their human capital in a constantly evolving
+organizational environment.
+Frontiers in Psychology
+10
+frontiersin.org
+
+
+--- Page 11 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+Practical and theoretical implications
+This study has grouped existing literature to conﬁrm that
+talent management practices are functional in promoting work
+and organizational engagement, as well as in reducing turnover
+intention. Therefore, the main contribution of this study is
+conﬁrming the relevance that talent management practices
+currently have for companies to adapt and survive to current
+changes in the environment, such as the talent shortage companies
+faced from 2021 to mid-2023 (Luna-Arocas and Danvila-del-
+Valle, 2022). Additionally, employee engagement is portrayed
+as a crucial factor for making employees want to stay in
+a company, that can be promoted through eﬀective talent
+management practices adapted to diﬀerent age groups and
+company tenures within the organization. Further, intention to
+stay of employees has always been related to organizational
+commitment (Humayra and Mahendra, 2019). This review deﬁnes
+employee engagement as a decisive variable—next to organizational
+commitment—in order to retain employees in a healthy and
+happy way.
+These contributions have several implications for practitioners.
+First, they help them to understand the importance of putting eﬀort
+in the design and implementation of TM practices in order to
+survive and succeed as a company, removing from their minds
+the thought that this is a waste of time. On the contrary, it has
+been demonstrated the positive eﬀect of these practices in the
+retention and engagement of employees. Second, they become
+aware of the importance of all ﬁve TM practices considered in
+this review, since, despite some exceptions, they all aﬀect turnover
+intention negatively, and employee engagement positively. Hence,
+it is important to focus on the whole TM process. Third, they realize
+they should not address everyone in the same way. Instead, they
+should focus on age and tenure diﬀerences when designing their
+TM practices and politics, addressing diﬀerent groups in diﬀerent
+ways. Finally, it provides practitioners with guidelines on how to
+address talent management issues in order to survive and succeed
+in the post-pandemic world.
+The study also has implications for academics. First, this review
+oﬀers a comprehensive analysis of which are the current trends
+in the talent management and organizational outcomes literature,
+oﬀering an updated perspective on the most eﬀective TM practices
+for retaining and engaging employees in a continuous evolving
+workplace environment. As it has been shown, TM literature
+has been addressed under diﬀerent terms and perspectives,
+leading to a fragmentation of knowledge. This review aspires
+to unify all these names and perspectives to present a global
+understanding of the current state of TM literature, especially
+in relation with engagement and turnover intention. Second,
+this review has conﬁrmed the lack of consensus on talent
+management names and deﬁnitions. However, a classiﬁcation
+breakdown was made of all the names and deﬁnitions used to
+address these activities that can serve as a starting point for
+reaching a consensus on the deﬁnition and categorization of talent
+management. Third, this review can also serve as a starting point
+for focusing on organizational engagement as a mediating variable
+between employee outcomes and its antecedents since, in the
+studies where it is mentioned, it aﬀects study variables in the
+expected direction.
+Limitations and future research
+In spite of the relevant contributions of this research, it is also
+important to highlight its limitations. First, it should be considered
+that interesting articles may exist in other languages besides English
+or Spanish, given that the huge majority of articles studying this
+topic are published in Asia and Africa. Therefore, as detected in
+other systematic reviews (Kim et al., 2018; Cortés-Denia et al.,
+2023), it will be interesting for future research to work with
+reviewers who are ﬂuent in other languages.
+Second, this review has only included ﬁve TM practices,
+since they were the most relevant TM activities according to
+literature. The inclusion of more practices would have made this
+review less accurate and concise. However, more TM practices
+could be considered in the future for a wider review. For
+example, Oehley (2007) consider work-life balance, building and
+maintaining relationships, and providing meaningful work as
+important activities of TM. On the other hand, communication
+(Tash et al., 2016) and employee participation in decision-making
+(Takeuchi et al., 2009) may also be important TM activities.
+In the future, it will be also interesting to study the perceived
+organizational support for participating in talent management
+practices and activities, which has not been included in this review
+(Els et al., 2018; Kumar et al., 2018).
+Third, this review has only analyzed the relationship between
+TM practices, engagement, and turnover intention in terms
+of how frequently they appear in research and the direction
+and signiﬁcance of the proposed eﬀects. Therefore, it may be
+interesting to conduct a meta-analysis in order to study the size of
+these relationships.
+Finally, an interesting article (Ghosh et al., 2013) was excluded
+from the review since it did not fully meet the inclusion criteria,
+and its content and methodology diﬀered too much from the other
+articles. However, it would be interesting to include it in future
+research, since it could yield compelling results.
+Future research agenda
+As a result of the present review, below four topics are discussed
+since they seem highly relevant to further progress in TM, employee
+engagement, and turnover intention:
+Longitudinal multilevel design
+In
+regard
+to
+study
+design,
+despite
+working
+with
+an
+organizational-level variable like talent management practices
+and individual-level variables like employee engagement and
+turnover intention, only ﬁve studies adopted a multilevel approach.
+Future research should focus on addressing a multilevel approach
+when studying these relationships, in order to get a closer and
+more accurate vision of the organizational context. Moreover, the
+majority of the studies used cross-sectional analysis, which has
+two limitations: (1) it increases the possibility of common method
+bias (CMB), since data is collected from a single source at a single
+point in time; and (2) causal relationships cannot be validated
+using this type of analysis. Both limitations can be solved by using
+Frontiers in Psychology
+11
+frontiersin.org
+
+
+--- Page 12 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+longitudinal rather than cross-sectional analysis (Rindﬂeisch et al.,
+2008; González-Romá and Hernández, 2017).
+Organizational engagement
+Organizational engagement is an antecedent of diﬀerent
+positive organizational outcomes (Saks et al., 2022). However,
+according to the results of this review, studies examining it are
+scarce. Therefore, further research should focus on the concept of
+organizational engagement, since it shows itself as an important
+variable in retaining employees that has not been suﬃciently
+studied so far (Saks et al., 2022).
+Universal talent management scale
+As stated in RQ1, there is no accepted TM scale that measures
+the ﬁve TM activities considered in this review together. Instead,
+each author uses diﬀerent scales to measure each of the studied
+practices (e.g., Juhdi et al., 2013; Shah and Beh, 2016; Dalal
+and Akdere, 2023). Therefore, a future line of research may be
+to develop a universal TM practices scale that meets reliability
+and validity criteria and integrates all main TM activities in one
+measurement scale, in order to provide more consistent results.
+Positive psychological interventions
+Positive Organizational Psychology is gaining relevance as
+it helps to generate positive organizations, with high levels of
+employee engagement and retention intention (Salanova, 2021).
+The HERO model—developed by the WANT Research Team—
+encompasses the three elements of a positive organization, among
+which we can ﬁnd: (1) positive organizational practices (TM
+practices), (2) healthy employees (e.g., engaged employees) and (3)
+healthy organizational outcomes (e.g., intention to stay). Following
+the HERO model, these three elements can be enhanced by positive
+psychological interventions (Salanova et al., 2012). Therefore, a
+future research line should be to develop positive psychological
+interventions in order to promote eﬀective and healthy TM
+practices, engagement, and intention to stay.
+Conclusion
+Studying the relation between talent management practices,
+employee engagement and turnover intention is crucial for
+practitioners to develop TM strategies for retaining engaged
+employees who, consequently, will be healthy, happy, and
+productive employees. This review has shed light to the numerous
+antecedents contributing to employee turnover, highlighting the
+relevant role that TM practices play in this phenomenon.
+This results especially important in the current organizational
+environment since, although the Great Resignation has ended,
+organizations need to be prepared to face similar situations and
+crisis that may occur in the future. COVID-19 pandemic has
+made people to change their attitudes and expectations toward
+work, reconsidering their priorities in life (e.g., work-life balance).
+Retaining employees who have interiorized organization’s values
+and have acquired valuable job knowledge is more eﬃcient and
+cost-eﬀective than constantly recruiting new employees. Also,
+organizations that retain this type of employees position themselves
+as excellent employers, attracting top talent in the current
+competitive organizational environment. Therefore, companies
+must adapt to these changes if they want to, not only retain
+employees, but also do it in a healthy and eﬃcient way. A
+proactive approach to retaining and engaging employees serves as a
+preemptive measure, strengthening the organization against future
+challenges and crisis and contributing to its resilience.
+In this context, it is essential to understand the underlying
+mechanisms that contribute to employee engagement and turnover
+intention. This review shows that, when addressed in an eﬀective
+way, talent management practices can reduce the negative eﬀects
+of turnover intention. A successful organization is an organization
+that adapts to the challenges of the environment. This review shows
+that investing eﬀorts in TM activities is a proactive way to adapt
+to them.
+In conclusion, this review presents solid conclusions that
+practitioners can use in order to engage and retain their
+employees.
+By
+investing
+in
+TM
+strategies,
+organizations
+will not only face a potential shortage of talent, but will
+also
+cultivate
+a
+healthy
+and
+engaged
+workforce,
+enabling
+them
+to
+emerge
+stronger
+and
+more
+resilient
+to
+the
+upcoming crisis.
+Data availability statement
+The original contributions presented in the study are included
+in the article/Supplementary material, further inquiries can be
+directed to the corresponding author.
+Author contributions
+LS: Conceptualization, Investigation, Methodology, Writing –
+original draft, Writing – review & editing. JP: Conceptualization,
+Methodology, Supervision, Validation, Writing – review &
+editing. MS: Conceptualization, Funding acquisition, Project
+administration,
+Supervision,
+Validation,
+Writing
+–
+review
+& editing.
+Funding
+The author(s) declare ﬁnancial support was received for
+the research, authorship, and/or publication of this article.
+This research has been funded by Ministerio de Ciencia
+e Innovación from Spain MCIN/AEI/10.13039/501100011033,
+project #PID2020-119993RB-I00 and by the Department of
+Innovation, Universities, Science, and Digital Society, and by the
+European Social Fund: “The European Social Fund invests in your
+future (PREDOCDI/2023/01)”.
+Frontiers in Psychology
+12
+frontiersin.org
+
+
+--- Page 13 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+Conﬂict of interest
+The authors declare that the research was conducted in the
+absence of any commercial or ﬁnancial relationships that could be
+construed as a potential conﬂict of interest.
+Publisher’s note
+All claims expressed in this article are solely those of the
+authors and do not necessarily represent those of their aﬃliated
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+claim that may be made by its manufacturer, is not guaranteed or
+endorsed by the publisher.
+Supplementary material
+The Supplementary Material for this article can be found
+online at: https://www.frontiersin.org/articles/10.3389/fpsyg.2024.
+1439127/full#supplementary-material
+References
+Abdullahi, M. S., Adeiza, A., Abdelfattah, F., Fatma, M., Fawehinmi, O., and
+Aigbogun, O. (2022). Talent management practices on employee performance: a
+mediating role of employee engagement in institution of higher learning: quantitative
+analysis. Ind. Commer. Train. 54, 589–612. doi: 10.1108/ICT-10-2021-0075
+Aburumman, O., Salleh, A., Omar, K., and Abadi, M. (2020). The impact of
+human resource management practices and career satisfaction on employee’s turnover
+intention, Manag. Sci. Lett. 10, 641–652. doi: 10.5267/j.msl.2019.9.015
+Aktar, A., and Pangil, F. (2018). Mediating role of organizational commitment
+in the relationship between human resource management practices and employee
+engagement: does black box stage exist? Int. J. Sociol. Soc. Policy 38, 606–36.
+doi: 10.1108/IJSSP-08-2017-0097
+∗Alferaih, A., Sarwar, S., and Eid, A. (2018). Talent turnover and retention research:
+the case of tourism sector organisations in Saudi Arabia. Evid. Based HRM Glob. For.
+Emp. Scholar. 6, 166–186. doi: 10.1108/EBHRM-06-2017-0035
+∗Alfes, K., Shantz, A. D., Truss, C., and Soane, E. C. (2013). The link
+between perceived human resource management practices, engagement and employee
+behaviour: a moderated mediation model. Int. J. Hum. Resour. Manag. 24, 330–351.
+doi: 10.1080/09585192.2012.679950
+∗Alhajaj, W. E., and Ahmad, S. Z. (2023). The eﬀectiveness of human resource
+management practices, work engagement and self-eﬃcacy in minimizing talent
+turnover intention. Int. J. Prod. Perf. Manag. doi: 10.1108/IJPPM-02-2023-0090. [Epub
+ahead of print].
+Alias, N. E., Noor, N. A. M., and Hassan, R. (2014). Examining the mediating eﬀect
+of employee engagement on the relationship between talent management practices and
+employee retention in the Information and Technology (IT) organizations in Malaysia.
+J. Hum. Resour. Manag. Labor Stud. 2, 227–242.
+Aljunaibi, M. M. (2014). Talent Management and Employee Engagement
+(Online doctoral dissertation). The British University in Dubai, BUiD. Available
+online at: https://bspace.buid.ac.ae/buid_server/api/core/bitstreams/422950e9-52fc-
+4f61-bc1d-d78da7600639/content (accessed December 2014).
+∗Ang, S. H., Bartram, T., McNeil, N., Leggat, S. G., and Stanton, P. (2013). The
+eﬀects of high-performance work systems on hospital employees’ work attitudes and
+intention to leave: a multi-level and occupational group analysis. Int. J. Hum. Resour.
+Manag. 24, 3086–3114. doi: 10.1080/09585192.2013.775029
+∗Anjum, K., and Din, B. B. H. (2022). The role of HRM practices, work
+engagement, and turnover intention: the moderating eﬀect of ﬁnancial insecurity
+during COVID-19. J. Adv. Res. Dyn. Cont. Syst. 19, 6768–6781. Available
+online at: https://www.webology.org/data-cms/articles/20220328072332pmwebology
+%2019%20(2)%20-%20494%20pdf.pdf
+∗Babakus, E., Yavas, U., and Karatepe, O. M. (2017). Work engagement and
+turnover intentions: correlates and customer orientation as a moderator. Int. J.
+Contemp. Hosp. Manag. 29, 1580–1598. doi: 10.1108/IJCHM-11-2015-0649
+Bailey, C., Madden, A., Alfes, K., and Fletcher, L. (2017). The meaning, antecedents
+and outcomes of employee engagement: a narrative synthesis: employee engagement.
+Int. J. Manag. Rev. 19, 31–53. doi: 10.1111/ijmr.12077
+Bakker, A. B., and Demerouti, E. (2017). Job demands–resources theory:
+taking stock and looking forward. J.
+Occup.
+Health
+Psychol. 22, 273–285.
+doi: 10.1037/ocp0000056
+Baron, R. M., and Kenny, D. A. (1986). The moderator-mediator variable distinction
+in social psychological research: conceptual, strategic, and statistical considerations. J.
+Pers. Soc. Psychol. 51:1173. doi: 10.1037/0022-3514.51.6.1173
+Bernerth, J. B., and Aguinis, H. (2016). A critical review and best-practice
+recommendations for control variable usage: Bernerth and Aguinis. Pers. Psychol. 69,
+229–283. doi: 10.1111/peps.12103
+Blau, P. M. (2017). Exchange and Power in Social Life, 2nd Edn. New York, NY:
+Routledge. doi: 10.4324/9780203792643
+Bolander, P., Werr, A., and Asplund, K. (2017). The practice of talent management:
+a framework and typology. Person. Rev. 46, 1523–1551. doi: 10.1108/PR-02-2016-0037
+BowenXue, Feng, Y., Zhao, Y., Li, X., Yang, Y., Zhang, J., et al. (2024). Decent work,
+work engagement, and turnover intention among registered nurses: a cross-sectional
+study. BMC Nurs. 23:31. doi: 10.1186/s12912-023-01662-6
+∗Bui, L. T. T., and Chang, Y. (2018). Talent management and turnover intention:
+focus on Danang city government in Vietnam. Int. Rev. Public Administr. 23, 219–236.
+doi: 10.1080/12294659.2018.1552403
+Burawat, P. (2023). Examining generational diﬀerences in the workplace:
+narcissism, work centrality, and the impact on employee engagement and discretionary
+eﬀort. Ind. Commerc. Train. 55, 509–543. doi: 10.1108/ICT-05-2022-0035
+Cajander, N., and Reiman, A. (2024). Exploring talent management practices
+and corporate social responsibility in ﬁnnish companies. Emp. Responsibil. Rights J.
+doi: 10.1007/s10672-024-09502-8
+Chaudhuri, K. (2020). Employee relationship and its eﬀect on organisational
+commitment: a critical look at a Japanese subsidiary of India. Int. J. Hum. Resour. Dev.
+Manag. 20:140. doi: 10.1504/IJHRDM.2020.106252
+Cortés-Denia, D., Lopez-Zafra, E., and Pulido-Martos, M. (2023). Physical and
+psychological health relations to engagement and vigor at work: a PRISMA-compliant
+systematic review. Curr. Psychol. 42, 765–780. doi: 10.1007/s12144-021-01450-y
+∗Dalal, R., and Akdere, M. (2023). Examining the relationship between talent
+management and employee job-related outcomes: the case of the Indian manufacturing
+industry. Hum. Resour. Dev. Q. 34, 201–226. doi: 10.1002/hrdq.21467
+Dayeh, K., and Farmanesh, P. (2021). The link between talent management,
+organizational commitment and turnover intention: a moderated mediation model.
+Manag. Sci. Lett. 11, 2011–2020. doi: 10.5267/j.msl.2021.3.008
+∗de Oliveira, L. B., and da Silva, F. F. R. A. (2015). The eﬀects of high-performance
+work systems and leader-member exchange quality on employee engagement:
+evidence from a Brazilian non-proﬁt organization. Proc. Comput. Sci. 55, 1023–1030.
+doi: 10.1016/j.procs.2015.07.092
+∗Ehrnrooth, M., Barner-Rasmussen, W., Koveshnikov, A., and Törnroos, M. (2021).
+A new look at the relationships between transformational leadership and employee
+attitudes—Does a high-performance work system substitute and/or enhance these
+relationships? Hum. Resour. Manage. 60, 377–398. doi: 10.1002/hrm.22024
+Ekhsan, M., Daspar, Parashakti, R. D., and Perkasa, D. H. (2023). The impact of
+talent management on employee performance mediated by employee engagement. East
+Asian J. Multidiscipl. Res. 2, 1821–1834. doi: 10.55927/eajmr.v2i4.3913
+Els, C., Mostert, K., and Van Woerkom, M. (2018). Investigating the impact
+of a combined approach of perceived organizational support for strengths use
+and deﬁcit correction on employee outcomes. SA J. Hum. Resour. Manag. 16:11.
+doi: 10.4102/sajhrm.v16i0.882
+∗Fahmi, T. M., Abdel, H., and Mohamed, S. (2020). Examining the relationship
+between talent management practices, work engagement, and intention to quit of
+academic staﬀ: insights from Egyptian faculties of tourism and hotels. Int. J. Hosp. Tour.
+Syst. 13, 1–12.
+Farndale, E., Beijer, S. E., Van Veldhoven, J. P. M., Kelliher, C., and Hope-Hailey,
+V. (2014). Work and organization engagement: aligning research and practice. J. Org.
+Eﬀect. 1, 157–176. doi: 10.1108/JOEPP-03-2014-0015
+Formica, S., and Sfodera, F. (2022). The Great Resignation and Quiet Quitting
+paradigm shifts: An overview of current situation and future research directions. J.
+Hosp. Market. Manag. 31, 899–907. doi: 10.1080/19368623.2022.2136601
+Frontiers in Psychology
+13
+frontiersin.org
+
+
+--- Page 14 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+∗Gadi, P. D., and Kee, D. M. H. (2020). Workplace bullying, human
+resource
+management
+practices,
+and
+turnover
+intention:
+the
+mediating
+eﬀect
+of
+work
+engagement:
+Evidence
+of
+Nigeria.
+Am.
+J.
+Bus.
+36,
+62–83.
+doi: 10.1108/AJB-08-2020-0135
+Gallardo-Gallardo,
+E.,
+Thunnissen,
+M.,
+and
+Scullion,
+H.
+(2019).
+Talent
+management:
+context
+matters.
+Int.
+J.
+Hum.
+Resour.
+Manag.
+31,
+457–473.
+doi: 10.1080/09585192.2019.1642645
+Ghosh, P., Satyawadi, R., Prasad Joshi, J., and Shadman, M. (2013). Who stays with
+you? Factors predicting employees’ intention to stay. Int. J. Org. Anal. 21, 288–312.
+doi: 10.1108/IJOA-Sep-2011-0511
+Gladka, O., Fedorova, V., and Dohadailo, Y. (2022). Development of conceptual
+bases of the employee life cycle within an organization. Bus. Pract. 23, 39–52.
+doi: 10.3846/btp.2022.13510
+González-Romá, V., and Hernández, A. (2017). Multilevel modeling: research-
+based lessons for substantive researchers. Annu. Rev. Organ. Psychol. Organ. Behav.
+4, 183–210. doi: 10.1146/annurev-orgpsych-041015-062407
+Homans, G. C. (1961). Social Behavior: Its Elementary Forms. London: Routledge
+and Kegan.
+Hu, D., Salinas, M., Lee, D. W., Bisbee, S. K., Odedina, F. T., and Liu, H. (2023).
+“What happened after the great resignation?,” in 16th International Conference on Social
+Computing, Behavioral-Cultural Modeling and Prediction and Behavior Representation
+in Modeling and Simulation (Pittsburgh, PA).
+Humayra, I., and Mahendra, J. P. (2019). “The inﬂuence of organization
+commitment towards turnover intention: a literature review,” in Proceedings of the 4th
+ASEAN Conference on Psychology, Counselling, and Humanities (ACPCH 2018) (Paris:
+Atlantis Press), 53–56.
+∗Islam, M. S., Amin, M., Feranita, F., and Karatepe, O. M. (2023). High-involvement
+work practices, work engagement and their eﬀects on bank employees’ turnover
+intentions: the moderating role of functional competence. Int. J. Bank Market. 41,
+1360–1388. doi: 10.1108/IJBM-04-2022-0157
+∗Juhdi, N., Pa’wan, F., and Hansaram, R. M. K. (2013). HR practices and turnover
+intention: the mediating roles of organizational commitment and organizational
+engagement in a selected region in Malaysia. Int. J. Hum. Resour. Manag. 24,
+3002–3019. doi: 10.1080/09585192.2013.763841
+Kahn, W. A. (1990). Psychological conditions of personal engagement and
+disengagement at work. Acad. Manag. J. 33, 692–724. doi: 10.2307/256287
+∗Kakkar, S., Dash, S., Vohra, N., and Saha, S. (2020). Engaging employees through
+eﬀective performance management: an empirical examination. Benchmarking 27,
+1843–1860. doi: 10.1108/BIJ-10-2019-0440
+∗Katou, A. A. (2017). How does human resource management inﬂuence
+organizational performance? An integrative approach-based analysis. Int. J. Prod.
+Perform. Manag. 66, 797–821. doi: 10.1108/IJPPM-01-2016-0004
+Kim, H., Doiron, K., Warren, M. A., and Donaldson, S. I. (2018). The international
+landscape of positive psychology research: a systematic review. Int. J. Wellbeing 8,
+50–70. doi: 10.5502/ijw.v8i1.651
+∗Kloutsiniotis, P. V., and Mihail, D. M. (2017). Linking innovative human resource
+practices, employee attitudes, and intention to leave in healthcare services. Employee
+Relat. 39, 34–53. doi: 10.1108/ER-11-2015-0205
+∗Kossyva, D., Theriou, G., Aggelidis, V., and Sarigiannidis, L. (2024). Retaining
+talent in knowledge-intensive services: enhancing employee engagement through
+human resource, knowledge and change management. J. Knowl. Manag. 28, 409–439.
+doi: 10.1108/JKM-03-2022-0174
+∗Kossyva, D., Theriou, G., Aggelidis, V., Sarigiannidis, L., and Chatzoudes, D.
+(2021). Retention of Generation Y employees through high-performance work systems,
+change management, and employee engagement. Eur. Res. Stud. J. XXIV, 66–86.
+doi: 10.35808/ersj/2632
+Kumar, M., Jauhari, H., Rastogi, A., and Sivakumar, S. (2018). Managerial
+support for development and turnover intention: roles of organizational support,
+work engagement, and job satisfaction. J. Org. Change Manag. 31, 135–153.
+doi: 10.1108/JOCM-06-2017-0232
+Kumar, S. (2022). The impact of talent management practices on employee
+turnover and retention intentions. Glob. Bus. Org. Excell. 41, 21–34. doi: 10.1002/joe.
+22130
+Lam, M. T., and McDiarmid, M. (2016). Increasing number of databases searched
+in systematic reviews and meta-analyses between 1994 and 2014. J. Med. Libr. Assoc.
+104, 284–289. doi: 10.3163/1536-5050.104.4.006
+Lee, C. C., Acharya, K., Blair, R., and Tyrrell, A. M. (2023). Predicting employee
+engagement during the COVID-19 pandemic: does employee generation matter? J.
+Contemp. Iss. Bus. Govern. 29, 360–373. Available online at: https://cibgp.com/au/
+index.php/1323-6903/article/view/2493
+∗Lee, M. C. C., Idris, M. A., and Tuckey, M. (2019). Supervisory coaching and
+performance feedback as mediators of the relationships between leadership styles,
+work engagement, and turnover intention. Hum. Resour. Dev. Int. 22, 257–282.
+doi: 10.1080/13678868.2018.1530170
+Luna-Arocas, R., and Danvila-del-Valle, I. (2022). The impact of talent management
+on ethical behavior and intention to stay in the organization. J. Manag. Org. 1–16.
+doi: 10.1017/jmo.2022.64
+MacKinnon, D. P., Lockwood, C. M., Hoﬀman, J. M., West, S. G., and Sheets, V.
+(2002). A comparison of methods to test mediation and other intervening variable
+eﬀects. Psychol. Methods 7, 83–104. doi: 10.1037/1082-989X.7.1.83
+Malmendier, U. (2021). FBBVA lecture 2020 exposure, experience, and expertise:
+why personal histories matter in economics. J. Eur. Econ. Assoc. 19, 2857–2894.
+doi: 10.1093/jeea/jvab045
+∗Marescaux,
+E.,
+De
+Winne,
+S.,
+and
+Sels,
+L.
+(2012).
+HR
+practices
+and
+HRM outcomes: the role of basic need satisfaction. Person. Rev. 42, 4–27.
+doi: 10.1108/00483481311285200
+Maslach, C., Schaufeli, W. B., and Leiter, M. P. (2001). Job burnout. Annu. Rev.
+Psychol. 52, 397–422. doi: 10.1146/annurev.psych.52.1.397
+∗Memon, M. A., Salleh, R., and Baharom, M. N. R. (2016). The link between training
+satisfaction, work engagement, and turnover intention. Eur. J. Train. Dev. 40, 407–429.
+doi: 10.1108/EJTD-10-2015-0077
+∗Memon, M. A., Salleh, R., Mirza, M. Z., Cheah, J.-H., Ting, H., and Ahmad, M. S.
+(2020). Performance appraisal satisfaction and turnover intention: The mediating role
+of work engagement. Manag. Decis. 58, 1053–1066. doi: 10.1108/MD-06-2018-0685
+∗Memon, M. A., Salleh, R., Mirza, M. Z., Cheah, J.-H., Ting, H., Ahmad,
+M.
+S.,
+et
+al.
+(2021).
+Satisfaction
+matters:
+the
+relationships
+between
+HRM
+practices, work engagement and turnover intention. Int. J. Manpow. 42, 21–50.
+doi: 10.1108/IJM-04-2018-0127
+Moher, D., Liberati, A., Tetzlaﬀ, J., Altman, D. G., and The PRISMA Group (2009).
+Preferred reporting items for systematic reviews and meta-analyses: The PRISMA
+statement. PLoS Med. 6:e1000097. doi: 10.1371/journal.pmed.1000097
+Morgan, K. (2023). The Great Resignation is Over. What Does it Mean?.
+BBC. Available online at: https://www.bbc.com/worklife/article/20230731-the-great-
+resignation-is-over-what-does-that-mean (accessed August 2, 2023).
+Oehley, A. M. (2007). The Development and Evaluation of a Partial Talent
+Management Competency Model (Doctoral dissertation). University of Stellenbosch:
+Faculty of Economics and Business Science. Available online at: https://scholar.sun.ac.
+za/items/f892eaeb-839a-480e-ae7f-d997ecb53634 (accessed December, 2007).
+∗Oliveira, L. B., and da Rocha, J. (2017). Work engagement: Individual
+and situational antecedents and its relationship with turnover intention. Rev.
+Administração 19, 415–431. doi: 10.7819/rbgn.v19i64.3373
+∗Otoo, F. N. K. (2022). Human resource development and employee turnover
+intentions: the mediating role of employee engagement. Int. J. Bus. Ecosyst. Strat. 4,
+1–12. doi: 10.36096/ijbes.v4i4.360
+Pandita,
+D.,
+and
+Ray,
+S.
+(2018).
+Talent
+management
+and
+employee
+engagement
+–
+a
+meta-analysis
+of
+their
+impact
+on
+talent
+retention.
+Ind.
+Commer.
+Train.
+50,
+185–199.
+doi:
+10.1108/ICT-09-2017-
+0073
+Plessis, L. D., Barkhuizen, N., Stanz, K., and Schutte, N. (2015). The management
+side of talent: causal implications for the retention of generation Y employees. J. Appl.
+Bus. Res. 31, 1767. doi: 10.19030/jabr.v31i5.9390
+∗Ramaprasad, B. S., Lakshminarayanan, S., and Pai, Y. P. (2021). Exploring the
+mediating role of employee attitudes in the relationship between high-performance
+work systems and turnover intention among IT professionals in India: a serial
+mediation approach. Glob. Bus. Rev. 22, 197–218. doi: 10.1177/0972150918795354
+∗Rezwan, R. B., and Takahashi, Y. (2022). Retention intention: does having a
+proactive personality matter? Person. Rev. 51, 528–542. doi: 10.1108/PR-02-2020-0073
+Rindﬂeisch, A., Malter, A. J., Ganesan, S., and Moorman, C. (2008). Cross-sectional
+versus longitudinal survey research: concepts, ﬁndings, and guidelines. J. Market. Res.
+45, 261–279. doi: 10.1509/jmkr.45.3.261
+∗Rumawas, W. (2021). Talent management practices on employee turnover
+intention. J. Theoret. Appl. Manag. 14, 248–263. doi: 10.20473/jmtt.v14i3.29433
+∗Saks, A. M. (2006). Antecedents and consequences of employee engagement. J.
+Manag. Psychol. 21, 600–619. doi: 10.1108/02683940610690169
+Saks, A. M. (2019). Antecedents and consequences of employee engagement
+revisited. J. Org. Eﬀect. 6, 19–38. doi: 10.1108/JOEPP-06-2018-0034
+Saks, A. M., Gruman, J. A., and Zhang, Q. (2022). Organization engagement:
+a
+review
+and
+comparison
+to
+job
+engagement.
+J.
+Org.
+Eﬀect.
+9,
+20–49.
+doi: 10.1108/JOEPP-12-2020-0253
+Salanova, M. (2021). “Work engagement: a key to HEROs – healthy and
+resilient
+organizations,”
+in
+A
+Research
+Agenda
+for
+Employee
+Engagement
+in
+a
+Changing
+World
+of
+Work,
+eds.
+J.
+P.
+Meyer,
+and
+B.
+Schneider
+(Cheltenham:
+Edward
+Elgar
+Publishing),
+53–65.
+doi:
+10.4337/9781789907858.
+00011
+Salanova, M., Llorens, S., Cifre, E., and Martínez, I. M. (2012). We need a hero!
+Toward a validation of the healthy and Resilient Organization (HERO) Model. Group
+Org. Manag. 37, 785–822. doi: 10.1177/1059601112470405
+Frontiers in Psychology
+14
+frontiersin.org
+
+
+--- Page 15 ---
+Sinisterra et al.
+10.3389/fpsyg.2024.1439127
+Salanova, M., Llorens, S., and Martínez, I. M. (2019). Organizaciones saludables. Una
+mirada desde la psicología positiva. España: Aranzadi.
+Sandeepanie, M. H. R., Gamage, P., Perera, G. D. N., and Sajeewani, T. L. (2024).
+Towards the conceptualization and the operationalization of the construct of talent
+management. Manag. Res. Rev. 47, 1052–1076. doi: 10.1108/MRR-03-2023-0164
+Schaufeli, W. B., and Bakker, A. B. (2004). Job demands, job resources, and their
+relationship with burnout and engagement: a multi-sample study. J. Organ. Behav. 25,
+293–315. doi: 10.1002/job.248
+Schaufeli, W. B., Salanova, M., González-Romá, V., and Bakker, A. B. (2002). The
+measurement of engagement and burnout: a two sample conﬁrmatory factor analytic
+approach. J. Happ. Stud. 3, 71–92. doi: 10.1023/A:1015630930326
+Serenko, A. (2023). The great resignation: the great knowledge exodus or
+the onset of the great knowledge revolution? J. Knowl. Manag. 27, 1042–1055.
+doi: 10.1108/JKM-12-2021-0920
+∗Shah, S. H. A., and Beh, L.-S. (2016). Impact of motivation-enhancing practices and
+mediating role of talent engagement on turnover intentions: Evidence from Malaysia.
+Int. Rev. Manag. Market. 6, 823–835.
+∗Sharma, N. P., Sharma, T., and Nanda Agarwal, M. (2022). Relationship between
+perceived performance management system (PMS) eﬀectiveness, work engagement,
+and turnover intention: mediation by psychological contract fulﬁllment. Benchmarking
+29, 2985–3007. doi: 10.1108/BIJ-01-2021-0008
+∗Sheehan, C., Tham, T. L., Holland, P., and Cooper, B. (2019). Psychological
+contract fulﬁllment, engagement, and nurse professional turnover intention. Int. J.
+Manpow. 40, 2–16. doi: 10.1108/IJM-08-2017-0211
+Sheikh, M. H. S. K., Christina, T. L. C., and Sharina, O. (2020). The mediating
+eﬀects of job satisfaction on the relationship between competency mapping, employee
+engagement, and talent retention: an examination of talent generation Y in Malaysian
+TELCOs. Talent Dev. Excell. 12, 2357–2371.
+Shukla, V., Pandiya, B., Gupta, S., and Prashar, S. (2022). The Great Resignation:
+An Empirical Study on Employee Mass Resignation and its Associated Factors.
+Research Square.
+∗Sousa,
+I. C., Ramos, S.,
+and Carvalho,
+H. (2021). Retaining an age-
+diverse
+workforce
+through
+HRM:
+the
+mediation
+of
+work
+engagement
+and
+aﬀective
+commitment.
+Germ.
+J.
+Hum.
+Resour.
+Manag.
+35,
+409–435.
+doi: 10.1177/2397002220979797
+Takeuchi, R., Chen, G., and Lepak, D. P. (2009). Through the looking glass of a social
+system: cross-level eﬀects of high-performance work systems on employees’ attitudes.
+Pers. Psychol. 62, 1–29. doi: 10.1111/j.1744-6570.2008.01127.x
+∗References marked with an asterisk indicate studies included in the review.
+Tash, M. S., Ali, E. N. C., and Ahmadzadeh, M. (2016). The eﬀects of
+talent management on employees’ performance in Oil Jam Petrochemical Complex
+(Oil JPC): the mediating role of job satisfaction. Int. J. Econ. Finan. 8:226.
+doi: 10.5539/ijef.v8n6p226
+Tessema, M. T., Tesfom, G., Faircloth, M. A., Tesfagiorgis, M., and Teckle, P. (2022).
+The “great resignation”: causes, consequences, and creative HR management strategies.
+J. Hum. Resour. Sustain. Stud. 10, 161–178. doi: 10.4236/jhrss.2022.101011
+Triningsih, N. N., and Darma, G. S. (2024). Compensation, worklife balance,
+employee engagement, and turnover intention. Quant. Econ. Manag. Stud. 5, 10–21.
+doi: 10.35877/454RI.qems2158
+∗van den Heuvel, S., Freese, C., Schalk, R., and Van Assen, M. (2017). How change
+information inﬂuences attitudes toward change and turnover intention: the role of
+engagement, psychological contract fulﬁllment, and trust. Leadersh. Org. Dev. J. 38,
+398–418. doi: 10.1108/LODJ-03-2015-0052
+∗van der Merwe, B., Malan, J., and Bruwer, R. (2020). Intention to quit in the
+ﬁnancial services industry: antecedents and managerial implications. South Afr. J. Econ.
+Manag. Sci. 23:3710. doi: 10.4102/sajems.v23i1.3710
+van Zyl, E. S., Mathafena, R. B., and Ras, J. (2017). The development of a talent
+management framework for the private sector. SA J. Hum. Resour. Manag. 15, 1–19.
+doi: 10.4102/sajhrm.v15i0.820
+Vermooten, N., Boonzaier, B., and Kidd, M. (2019). Job crafting, proactive
+personality
+and
+meaningful
+work:
+implications
+for
+employee
+engagement
+and turnover intention. SA J. Ind. Psychol. 45, 1–13. doi: 10.4102/sajip.v45i0.
+1567
+∗Wen, D., Yan, D., and Sun, X. (2022). Employee satisfaction, employee
+engagement, and turnover intention: the moderating role of position level. Hum. Syst.
+Manag. 41, 407–422. doi: 10.3233/HSM-211505
+∗Winarno, A., Prasetio, A. P., Luturlean, B. S., and Wardhani, S. K. (2022). The link
+between perceived human resource practices, perceived organizational support, and
+employee engagement: a mediation model for turnover intention. South Afr. J. Hum.
+Resour. Manag. 20:7. doi: 10.4102/sajhrm.v20i0.1802
+Wu, X., Shie, A.-J., and Gordon, D. (2017). Impact of customer orientation on
+turnover intention: mediating role of emotional labour. Int. J. Org. Anal. 25, 909–927.
+doi: 10.1108/IJOA-06-2017-1184
+Yildiz, R. O., and Esmer, S. (2023). Talent management strategies and functions:
+a systematic review. Ind. Commerc. Train. 55, 93–111. doi: 10.1108/ICT-01-2022-
+0007
+∗Yusliza, M.-Y., Tanveer, M. I., Ramayah, T., Kumar, S. C., Saputra, J.,
+and Noor Faezah, J. (2021). Perceived green human resource management
+among employees in manufacturing ﬁrms. Polish J. Manag. Stud. 23, 470–486.
+doi: 10.17512/pjms.2021.23.1.29
+Frontiers in Psychology
+15
+frontiersin.org

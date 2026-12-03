@@ -1,0 +1,2063 @@
+
+--- Page 1 ---
+Why people stay - a systematic literature review of
+the employee retention literature
+Christina Guenther, Sebastian Lehnen∗
+June 2, 2025
+Abstract
+Employee retention and the partial lack of perspectives on why people stay in
+organizations has been repeatedly addressed in the literature. This paper presents a
+systematic literature review of the employee retention literature to identify the factors
+why people stay. We are providing an analysis of 1,164 studies of the employee
+retention literature. With this review we complement the preliminary reviews of the
+turnover literature by one with a specific focus on employee retention, show that
+employee retention is influenced by many factors, and aim to provide practitioners an
+overview of how employee retention can be influenced. Our review presents a dedicated
+focus on the evolution of the employee retention literature and an overview of the
+relevant retention factors with the goal of creating more awareness in the literature and
+motivating further research.
+∗All authors are affiliated with the WHU-Otto Beisheim School of Management, Economics Group,
+Burgplatz 2, 56179 Vallendar, Germany. The authors declare that they have no conflict of interest. We
+thank Nicole Gottschalk, Yulia Litvinova, Dana Suelberg and Rainer Rilke for helpful comments and
+suggestions on earlier versions of the manuscript. Ethics approval: This study has received no approval
+of an institutional ethics committee. The reason is that at the time of the study, the authors institutions
+had no ethics committee or something similar. Our study still complies with the highest ethical as laid
+down in the 1964 Declaration of Helsinki and its later amendments.
+1
+
+
+--- Page 2 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+2
+Introduction
+Many organizations spend lots of time and money on attracting the best talents
+and the concept of employee turnover including its essential factors have been reviewed in
+various ways in the literature. This is because there is a lot of literature including recent
+literature reviews on the topic of employee turnover, especially on the reasons why people
+leave companies, but for decades the literature has repeatedly addressed the partial lack
+of perspective on why people stay in organizations (Bolt, Winterton, & Cafferkey, 2022;
+Griffeth, Hom, & Gaertner, 2000; Maertz & Campion, 1998; Mitchell, Holtom, & Lee,
+2001; Steel, Griffeth, & Hom, 2002). Replacing employees entails manifold costs to an
+organization. The costs relating to an employee´s departure and therefore onboarding a
+new employee often exceed up to 150 percent of the annual salary for the position being
+stuffed (Allen, Bryant, & Vardaman, 2010; Bliss, 2001; Dwyer, 2014; Firth, Mellor, Moore,
+& Loquet, 2007; Skelton, Nattress, & Dwyer, 2019). So, it is not surprising that there are
+thousands of articles on the subject of turnover (Holtom, Mitchell, Lee, & Eberly, 2008;
+T. Lee, Hom, Eberly, Li, & Mitchell, 2017). This research describes in many theoretical
+and empirical perspectives an employee´s turnover decision, e.g., due to alternative job
+offers, dissatisfaction, social pressures (Hom, Lee, Shaw, & Hausknecht, 2017).
+Given the consequences of employees leaving an organization, especially in times
+of competition for skilled workers and labor market shortages, it is therefore surprising,
+that so little attention is paid to the literature stream focusing on employee retention and
+especially the factors why people stay in an organization. On a chronological timeline
+created by Bolt et al. (2022) the literature on employee retention is only sporadically
+available and appeared for the first time relevantly from 2001 onwards.
+It becomes
+even clearer when you search for the words “turnover” and “employee retention” in the
+electronic databases SCOPUS, Business Source Complete without any restrictions. The
+search results that refer to “employee retention” are only 1/2 of those to “employee
+turnover” . 1 To focus on the retention issue, it is important to understand that retention
+and turnover are two separate processes, because different psychological and emotional
+1employee retention: 1,750,504 results, turnover: 2,121,972 search results (07.12.2022)
+
+
+--- Page 3 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+3
+processes are involved (Bolt et al., 2022; Huang, Lin, & Chuang, 2006; Mitchell, Holtom,
+Lee, Sablynski, & Erez, 2001; Waldman & Arora, 2004).
+Employee retention describes efforts and processes of an organization which en-
+courages employees to stay long-term, in other words the maximum period of time, within
+an organization (Aldamoe, Yazam, & Ahmid, 2012; Chaminade, 2015; Gurumani, 2010;
+James & Mathew, 2012). In this context, retention decisions are more strongly linked to
+company-related factors (e.g., ensuring harmonious working relations between employees
+and managers; maintaining a safe, healthy work environment) than to individual-related
+factors (Cascio, 2003; Huang et al., 2006). For this review, employee retention refers to
+retention and voluntary turnover: Referring to the definitions of Gurumani (2010), Al-
+damoe et al. (2012), James and Mathew (2012), Wells, Peachey, and Walker (2014), and
+Chaminade (2015) employee retention is defined as “initiatives and processes taken by the
+organization to enhance the retention of employees and to prevent voluntary turnover”.
+The relevance of employee retention became apparent early on with the first overarch-
+ing models around the 1940s when Barnard (1983) published his discussion about the
+determinants that lead people to join "collaborative organizations". The next relevant
+models were then those of the “Hierarchy of Needs” from Maslow (1943) and the “Two-
+Factor Motivation-Hygiene Theory” from Herzberg (1987), which identified initial ideas
+for work-related factors that could encourage employees to stay in organizations. In addi-
+tion, other theories shape the beginning of employee Homans (1961) or later on the “Job
+Embeddedness Model” from Mitchell and Lee (2001) and Mitchell, Holtom, Lee, Sablyn-
+ski, and Erez (2001). In addition to these theoretical models, process-oriented models
+have also been developed. For example, based on March and Simon (1958)), the “Met
+Expectations Model” was developed by Porter, Steers, Mowday, and Boulian (1974) and
+the “Turnover Decision Process Model” by Mobley (1982).
+In reviewing the last two decades of employee retention, almost all authors have strate-
+gically focused more on specific aspects of turnover than on employee retention, creating
+conceptual models and literature reviews.
+Most of the theoretical work relies on the
+development of conceptual models: Starting with the “Unfolding Model of Voluntary
+
+
+--- Page 4 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+4
+Turnover” by T. Lee and Mitchell (1994), as one of the first reviews assumes that em-
+ployees follow one of five cognitive pathways when making the decision when deciding
+to leave a job. Following by the work of G. Lee (2001) who presented a model to cre-
+ate a fit between organizations and key staff, when work situations change and what
+paradigms it triggers in the employee-employee relationship.
+They suggested that in
+global fast moving work environments the psychological contract between employees and
+organizations moves away from the relationship level to a more short-term, work-content
+based relationship. Ramlall (2004) proposed a review of employee motivation theories
+and their implications for employee retention and emphasized the importance of goal
+planning by leaders to maintain talents and productivity. Winterton (2004) conceptual
+“Model of Labour Turnover and Retention” suggests three reasons why employees leave
+their employer: retirement, dismissal or voluntary resignation and developed a concep-
+tual model of labor turnover and retention. This model distinguishes four stages in the
+retention and turnover process and provided areas for retention activities: promote job
+satisfaction, build organizational commitment, change workers’ perceptions of alternative
+employment, and reduce ease of leaving. Steel and Lounsbury (2009) added a literature
+review of turnover process models and Allen and Griffeth (2001), Bauer, Bodner, Erdo-
+gan, Truxillo, and Tucker (2007), Graham, Murray, and Amuso (2002), Hom and Griffeth
+(1995) and Rubenstein, Eberly, Lee, and Mitchell (2017) used meta-analyses to reveal
+antecedents of employee turnover and quitting decisions. Hom et al. (2017) added the
+development of turnover over time and showed to what extent a shift in the antecedents
+examined has occurred. Holtom et al. (2008) conducted the first comprehensive and nar-
+rative review of literature to understand why people leave and acknowledged that the
+number of turnover predictors increased to more than 50 and pointed out new trends for
+turnover research for the next decade like social networks or differences across cultures.
+However, all authors provided little information on the factors that prevent turnover,
+rarely provided information for included literature or included only a limited number of
+journals (Bolt et al., 2022; Rubenstein et al., 2017). However, it should be emphasized
+that Bolt et al. (2022) were the first to build the evolution of turnover research summary
+
+
+--- Page 5 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+5
+on the timeline and offered the most comprehensive review. They focused on comparing
+studies of actual turnover and turnover intention.
+The contribution of this paper is that, first, using a systematic approach, we
+provide a comprehensive overview of the state of knowledge of employee retention. Com-
+pared to the literature reviews from Holtom et al. (2008) and Bolt et al. (2022), we had a
+very high search volume. This is because we want to look at the subject comprehensively,
+also with the knowledge that the concepts of employee turnover and employee retention
+are so closely related in the literature of the last decades and there have been multiple
+conceptual overlaps (Belbin, Erwee, & Wiesner, 2012; Huang et al., 2006). While Bolt et
+al. (2022) refer exclusively to "turnover" in the superordinate search term and we have no
+references to the search structure in all the other literature reviews mentioned, we start
+a new approach with our database searching from the perspective of the employee. Since
+Boxall, Macky, and Rasmussen (2003) and Bolt et al. (2022) did not gave any guidance
+how to deal with employee retention but pointed out that there is a stream from literature
+that deals with the employee’s desire to stay including a large range of factors influenc-
+ing quit or stay decisions, we will fill this gap and provide a comprehensive overview
+of relevant factors of why people stay and offer the first literature review on this topic.
+We start by explaining the methodology used in this review, then an overview of the
+identified retention factors and their literary origins is given. Afterwards, we summarise
+the main findings, make suggestions for the further development of theory and research
+methodology, and present implications for practice.
+Methodology
+Literature reviews are a recognised methodology of obtaining a comprehensive
+summary of the content of a particular topic, identifying research themes, gaps, and
+weaknesses or puzzles (McPherson, 1976; Rousseau, Manning, & Denyer, 2008). The
+systematic view of the literature as we use it, conducts a systematic examination of
+the current literature within the topic of employee retention. Our aim is to provide a
+comprehensive, streamlined view that contextualises existing literature and stimulates
+cumulative future research (Macpherson & Jones, 2010; Rousseau et al., 2008).
+
+
+--- Page 6 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+6
+For the systematic procedure we orientated on the 15 steps method developed
+by Pickering and Byrne (2013) and the methodology of systematic review in the man-
+agement field by Denyer and Tranfield (2009), because these methods have already been
+used several times in a modified form by authors, e.g., Rashman, Withers, and Hartley
+(2009) and Bolt et al. (2022). From Pickering and Byrne (2013) we used the structured
+superordinate approach and supplemented it in terms of content with the structural ap-
+proach to searching itself and study selection by Denyer and Tranfield (2009), Figure 1.
+Step 1 -2. Referring to Denyer and Tranfield (2009), Pickering and Byrne (2013)
+and Bolt et al. (2022), we conducted preliminary searches within bibliographic databases
+to identify key articles in the field. In this iterative trial-and-error-process, keywords are
+tried out and updated to generate the most relevant keywords. The primary keywords
+were assembled to ‘employees’, ‘staff’ and ‘labor’. 2 Without any restrictions to title and
+available limiters in Business Source Complete: 8,282,957 references.
+Step 3-4. Step 3 identified records through Business Source Complete database
+on the single title primary keywords ‘employees’, ‘staff’ and ‘labor’. We limited the search
+to peer-reviewed to ensure that the paper is primary source, and “the publication is an
+original research paper” (Pickering & Byrne, 2013, p.5). Moreover, we limited the search
+to English language. We did not limit the search to any journals or categories. This
+search resulted in 352,909 records.
+This step, where the first articles were sighted, helped to find the right keywords and
+synonyms, and took again some trial and error (Denyer & Tranfield, 2009; Pickering
+& Byrne, 2013). To approach the topic, referring to Denyer and Tranfield (2009), we
+then systematically added a supplementary keyword to each primary keyword, using
+Boolean Logic. We added to each primary keyword by ‘retention’, ‘staying’, ‘turnover’ and
+‘leaving’, e.g., employee AND retention OR employee AND leaving, staff AND retention
+OR staff AND leaving. At this stage, 6,195 records were put forward to the next stage in
+the process. To make the topic even more precise and not to make it unwieldy, analogous
+to the hints of Denyer and Tranfield (2009) and Rashman et al. (2009), we added further
+2We reference the American spellings, but in the search engine, the British spelling was also auto-
+matically included.
+
+
+--- Page 7 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+7
+keywords based on the articles already identified (see Appendix A for a comprehensive
+list of the search strings). This is similar with Pickering and Byrne (2013) approach,
+which is to look at 10 percent of the paper in the process and add to and improve the
+existing keywords if necessary. This limited the results to 3,348 records. This has shown
+us that we have already narrowed down the literature precisely with both the keywords
+and the supplementary keywords. Since we did not want to succumb to the widespread
+misconception that systematic literature reviews only comprise one database, we carried
+out various searches with the keywords on Google Scholar and in the WorldWideWeb
+and were able to add 85 more records Denyer and Tranfield (2009).
+Step 5-9. Step 5 involved reading titles and abstracts of all the 3,433 records,
+identifying which studies need to be sorted out because they do not refer to the right types
+of turnover or retention. This step identified 1,164 studies and then helped identifying the
+studies focussing on reasons why people stay in an organization. All studies were stored
+in Step 6 in an Excel sheet to store and extract information Rashman et al. (2009).The 15
+questions from Solesbury (2001) and Wallace and Wray (2021) helped to collect the data
+in a structured way (Denyer & Tranfield, 2009, p.685). Due to the challenge, mentioned
+at the beginning, that turnover and retention were imprecisely used, we screened the
+full text of all studies and then assigned them to retention or turnover. At the end 119
+studies clearly refer to retention.
+Step 10 -15. In the end, we sorted the articles by content, to be precise, and
+examined the factors relating to why people stay in organisations. This 119 articles put
+us exactly in the ideal range, because a systematic literature review should include more
+than 15 studies but not hundreds in the final review Pickering and Byrne (2013).
+Findings
+In this section we present the results of our literature review. A total of 1,164
+studies are included, of which 119 focus on employee retention.
+Figure 2 shows the
+number of articles published in each year. As you can see in Bolt’s work on the timeline,
+the work on retention starts so important only from the 1970s, which we hereby also
+found out (Bolt et al., 2022, p.4).
+
+
+--- Page 8 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+8
+Employee retention as such is only sporadically covered, only slightly more
+between 2012 and 2016. In the meantime, however, it seems that the topic is flattening out
+again. The articles we found are spread across many different journal categories. In total,
+there were over 600 journals. Looking at the 1,049 studies and covering 498 journals from
+the Business Source Complete database, the journals with the most entries: International
+Journal of Human Resource Management (15), Journal of Business Research (13), Journal
+of Organizational Behavior (10). Looking at the final 101 studies the journals with the
+most entries are: International Journal of Human Resource Management (2), Journal of
+Organizational Behavior (2), Journal of Management (2). The subject terms assigned
+to the articles varied a lot, we found over 250 different subject terms related to the 101
+studies. The most frequently used was “employee retention”, mentioned as a subject
+term at 51 studies, followed by “labor turnover” at 32 studies and “job satisfaction” at
+29 studies.
+Employee retention as such is only sporadically covered, only slightly more
+between 2012 and 2016. In the meantime, however, it seems that the topic is flattening out
+again. The articles we found are spread across many different journal categories. In total,
+there were over 600 journals. Looking at the 1,049 studies and covering 498 journals from
+the Business Source Complete database, the journals with the most entries: International
+Journal of Human Resource Management (15), Journal of Business Research (13), Journal
+of Organizational Behavior (10). Looking at the final 101 studies the journals with the
+most entries are: International Journal of Human Resource Management (2), Journal of
+Organizational Behavior (2), Journal of Management (2). The subject terms assigned
+to the articles varied a lot, we found over 250 different subject terms related to the 101
+studies. The most frequently used was “employee retention”, mentioned as a subject
+term at 51 studies, followed by “labor turnover” at 32 studies and “job satisfaction” at
+29 studies.
+Of the 119 studies reviewed for this literature review, 68 studies used a quan-
+titative research methodology, 38 studies are literature reviews explaining concepts and
+theories, or are general reviews of aspects of employee retention. 5 Studies used a mixed
+
+
+--- Page 9 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+9
+methods research methodology, and the remaining studies are divided into 4 meta-analyis
+and 4 qualitative studies. What we observed is, that the quantitative studies mostly use
+survey approaches to collect data, in the mixed methods there are surveys and in-depth
+interviews combined and in the qualitative studies always in-dept interviews. The reviews,
+on the other hand, are secondary research and refer to existing theoretical constructs or
+existing data sets. The geographical distribution of the 119 studies covers 5 continents.
+As you can see in 3, the majority of the studies is coming from the US (54) and Asia
+(43), followed by Europe (9), Australia (8) and Africa (5).
+Most quantitative studies come from Asia (31) to US (24). Most of the reviews of lit-
+erature are from the USA (25) and Asia (8). Meta-analysis are only from US (4). The
+qualitative studies are divided into US, Asia, Europe, and Australia (one per country).
+Related to the content of the articles, we have received references to various factors re-
+lated to employee retention. Table 1 shows an overview of the authors referenced in the
+studies or who themselves mentioned these factors in their studies. Figure 4 is developed
+out of our review and should help to better categorize the individual factors mentioned
+in the studies.
+Table 1
+Overview studies employee retention factors
+Title
+Authors
+Age, marital status, family, and job tenure
+Organizational, work, and personal fac-
+tors in employee turnover and absenteeism
+Porter et al. (1974)
+A unified model of turnover from organi-
+sations
+Bluedorn (1982)
+Professional turnover: The case of nurses
+Price and Mueller (1958)
+Employee Turnover: a meta-analysis and
+review with implications for researchs
+Cotton and Tuttle (1986)
+
+
+--- Page 10 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+10
+Organizational and psychological determi-
+nants of employee turnover in Kuwait
+Al-Rafaei and Omran (1992)
+The measurement of kinship responsibility
+for organizational research
+Blegen, Mueller, and Price (1988)
+Family responsive policies and employee
+retention following childhood
+Glass and Riley (1998)
+The effects of family structure on orga-
+nizational commitment, intention to leave
+and voluntary turnover
+T. Lee and Maurer (1999)
+A meta-analysis of antecedents and corre-
+lates of employee turnover
+Griffeth et al. (2000)
+How to keep your best employees: Devel-
+oping an effective retention policy
+Mitchell, Holtom, and Lee (2001)
+Constructing factors related to worker re-
+tention
+Huang et al. (2006)
+Turnover process models:
+Review and
+synthesis of a conceptual literature
+Steel and Lounsbury (2009)
+Job satisfaction,
+gender,
+tenure,
+and
+turnover Intentions among civil servants
+in Benue State
+Ucho, Mkavga, and Onyishi (2012)
+Gender
+Turnover: Some psychological and demo-
+graphic correlates
+Mangione and Quinn (1973)
+Predicting voluntary and involuntary em-
+ployee turnover using absenteeism and
+performance indices
+Stumpf and Dawley (1981)
+Employee Turnover: a meta-analysis and
+review with implications for research
+Cotton and Tuttle (1986)
+
+
+--- Page 11 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+11
+Employee Turnover
+Hom and Griffeth (1995)
+Gender differences in departures from a
+large firm
+Sicherman (1996)
+Turnover: Some psychological and demo-
+graphic correlates
+Mangione and Quinn (1973)
+Family responsive policies and employee
+retention following childhood
+Glass and Riley (1998)
+Job-to-job
+and
+job-to-nonemployment
+turnover by gender and education level
+Royalty (1998)
+Constructing factors related to worker re-
+tention
+Huang et al. (2006)
+Job Satisfaction,
+gender,
+tenure,
+and
+turnover intentions among civil servants
+in Benue State
+Ucho et al. (2012)
+Communication
+Managing by communication: An organi-
+zational approach
+Mayers and Myers (1982)
+Career centered: How do you keep great
+employees?
+Salopek (2000)
+Skills shortages create bumps in road for
+logistics
+Dwyer (2014)
+Investigating the influence of work envi-
+ronment factors on employees’ job satis-
+faction and determining the most impor-
+tant
+Shah, Ghaffari, and Tourani (2012)
+Job security
+One more time: How do you motivate em-
+ployees?
+Herzberg (1987)
+
+
+--- Page 12 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+12
+Job security in Canada
+Meltz (1989)
+A causal model of behavioral commit-
+ment:
+Evidence from a study of Aus-
+tralian blue-collar employees
+Iverson and Roy (1994)
+Content causes and consequences of job
+insecurity:
+a theory-based measure and
+substantive test
+Ashford, Lee, and Bobko (1989)
+Employee retention strategies: IT indus-
+try
+James and Mathew (2012)
+A Study on Retention Strategy’s followed
+by Education Institutions in Retaining
+Qualified Employees
+Balakrishnan and Vijayalakshmi (2014)
+Job location
+A multidisciplinary model of voluntary
+employee turnover
+Muchinsky and Morrow (1980)
+Gender differences in absenteeism
+Scott and McClellan (1990)
+Why people stay: Using job embedded-
+ness to predict voluntary turnover
+Mitchell, Holtom, Lee, Sablynski, and
+Erez (2001)
+Targeted
+employee
+retention:
+Performance-based
+and
+job-related
+differences in reported reasons for staying
+Hausknecht, Rodda, and Howard (2009)
+Mentorship and person-organization-fit
+Toward a theory of organizational social-
+ization
+van Maanen (1979)
+The availability and helpfulness of social-
+ization practices
+Louis, Posner, and POWELL (1983)
+
+
+--- Page 13 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+13
+Matching people and organizations: Selec-
+tion and socialization in public accounting
+firms
+Chatman (1991)
+Improving employee retention in a South
+Korean high growth organization:
+Do
+western strategies apply
+Shore (2013)
+Salary and benefits
+Organizational, work, and personal fac-
+tors in employee turnover and absenteeism
+Porter et al. (1974)
+Gift exchange and efficiency – wage the-
+ory: four views
+Akerlof (1984)
+One more time: How do you motivate em-
+ployees?
+Herzberg (1987)
+Improving employee retention in a South
+Korean high growth organization:
+Do
+western strategies apply
+Shore (2013)
+Employee retention strategies: IT indus-
+try
+James and Mathew (2012)
+Working without a net:
+time, perfor-
+mance, and turnover under maximally
+contingent rewards
+Harrison, Virick, and William (1996)
+Organizational, work, and personal fac-
+tors in employee turnover and absenteeism
+Porter et al. (1974)
+The satisfaction equation
+Higginbotham (1997)
+Voluntary turnover and job performance:
+Curvilinearity and the moderating influ-
+ences of salary growth and promotions
+Trevor, Gerhart, and Boudreau (1997)
+Efficiency wage models of unemployment.
+Yellen (1984)
+
+
+--- Page 14 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+14
+Job performance and turnover decisions:
+Two field studies
+Mossholder (1988)
+Employee commitment and the bottom
+line
+Watson (1999)
+Low-cost strategies for employee retention
+Hannay and Northam (2000)
+Test of a mediated performance-turnover
+relationship highlighting the moderating
+roles of visibility and reward contingency
+Allen and Griffeth (2001)
+Stock-related rewards, social identity, and
+the attraction and retention of employees
+in entrepreneurial SME’s
+Graham et al. (2002)
+Compensation policy and organizational
+performance: the efficiency, operational,
+and financial implications of pay levels
+and pay structure
+Brown, Sturman, and Simmering (2003)
+Mercer study raises red flags for employer
+pay and benefit plans
+Report (2003)
+Rewards: The not-so-secret ingredient for
+managing talent (retention)
+Tower (2003)
+Incorporating organizational justice, role
+states, pay satisfaction and supervisor sat-
+isfaction in a model of turnover intentions
+DeConinck and Stilwell (2004)
+The meaningful retention strategy inven-
+tory
+Kuhar, Miller, Spear, Ulreich, and Mion
+(2004)
+Constructing factors related to worker re-
+tention
+Huang et al. (2006)
+Pay satisfaction and organizational out-
+comes
+Currall,
+Towler,
+Timothy,
+and
+Kohn
+(2005)
+
+
+--- Page 15 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+15
+The effect of retention factors on organi-
+sational commitment: an investigation of
+high technology employees
+Dockel, Basson, and Coetzee (2006)
+A meta-analysis of the antecedents and
+consequences of pay level satisfaction
+Williams, McDaniel, and Nguyen (2006)
+Do age, gender, and sector affect job sat-
+isfaction?
+Jung, Moon, and Hahm (2007)
+Turnover process models:
+Review and
+synthesis of a conceptual literature
+Steel and Lounsbury (2009)
+Retaining talent:
+replacing misconcep-
+tions with evidence-based strategies
+Allen et al. (2010)
+Employee retention strategies: IT indus-
+try
+James and Mathew (2012)
+Employee retention strategy with refer-
+ence to Chennai based ITs industry
+Ganesh and Soundarapandiyan (2015)
+Supervision
+Organizational, work, and personal fac-
+tors in employee turnover and absenteeism
+Porter et al. (1974)
+Employee turnover: causes, consequences,
+and control
+Mobley (1982)
+Examining managerial displacement
+Cappelli (1992)
+A meta-analysis of antecedents and corre-
+lates of employee turnover: Update, mod-
+erator tests, and research implications for
+the next millennium
+Griffeth et al. (2000)
+Retaining talent:
+replacing misconcep-
+tions with evidence-based strategies
+Allen et al. (2010)
+
+
+--- Page 16 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+16
+Determinants of employee engagement
+and retention practice in Indian corporate
+– principal component analysis
+Sivarethinamohan
+and
+Aranganathan
+(2011)
+A qualitative study on causes and effects
+of employee turnover in the private sector
+in Malaysia
+Arokiasamy (2013)
+Improving employee retention in a South
+Korean high growth organization:
+Do
+western strategies apply?
+Shore (2013)
+A qualitative study on causes and effects
+of employee turnover in the private sector
+in Malaysia
+Balakrishnan and Vijayalakshmi (2014)
+Employee retention strategy with refer-
+ence to Chennai based ITs industry
+Ganesh and Soundarapandiyan (2015)
+Work-life balance
+The effect of retention factors on organi-
+sational commitment: an investigation of
+high technology employees
+Dockel et al. (2006)
+Talent Management,
+work-life balance
+and retention strategies
+Deery (2008)
+Targeted
+employee
+retention:
+Performance-based
+and
+job-related
+differences in reported reasons for staying
+Hausknecht et al. (2009)
+Flexible working and engagement:
+The
+importance of choices
+Anderson and Kelliher (2009)
+Employee Retention Strategies: IT indus-
+try
+James and Mathew (2012)
+
+
+--- Page 17 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+17
+Understanding the link between work life
+balance practices and organisational out-
+comes in SMEs
+Cegarra-Leiva, Vidal, and Cegarra (2012)
+Autonomy and responsibility
+One more time: How do you motivate em-
+ployees?
+Herzberg (1987)
+Strategic human resources management:
+Addressing a critical problem for the in-
+formation systems organisation
+McNee, Morello, and Smith (1998)
+The effect of retention factors on organi-
+sational commitment: an investigation of
+high technology employees
+Dockel et al. (2006)
+Job satisfaction of South African quantity
+surveyors: an empirical study
+Bowen, Cattell, Distiller, and Edwards
+(2008)
+A meta-analysis of the antecedents and
+consequences of pay level satisfaction
+Williams et al. (2006)
+Retaining talent:
+replacing misconcep-
+tions with evidence-based strategies
+Allen et al. (2010)
+Role clarity and skill match
+Organizational, work, and personal fac-
+tors in employee turnover and absenteeism
+Porter et al. (1974)
+The effects of a realistic job preview on
+expectancy and voluntary versus involun-
+tary turnover
+Avner, Guastello, and Aderman (1982)
+Employee turnover: a meta-analysis and
+review with implications for research
+Cotton and Tuttle (1986)
+
+
+--- Page 18 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+18
+People and organizational culture.
+A
+profile comparison approach to assessing
+person-organization fit
+O’Reilly, Chatman, and Caldwell (1991)
+Strategic human resources management:
+Addressing a critical problem for the in-
+formation systems organisation
+McNee et al. (1998)
+Role stress in call centers: Its effects on
+employee performance and satisfaction
+de Ruyter, Wetzels, and Feinberg (2001)
+The effect of retention factors on organi-
+sational commitment: an investigation of
+high technology employees
+Dockel et al. (2006)
+Training and career development
+Organizations
+March and Simon (1958)
+Alternative opportunities and withdrawal
+decisions: Empirical and theoretical dis-
+crepancies and an integration
+(Hulin, Roznowski, & Hachiya, 1985)
+A causal model of turnover for nurses
+Price and Mueller (1958)
+Employee turnover
+Hom and Griffeth (1995)
+Key skills retention and motivation: The
+war for talent still rages and retention is
+the high ground
+Glen (2006)
+Transfer of training: Does it truly hap-
+pen? An examination of support, instru-
+mentality, retention, and learner readiness
+on the transfer of motivation and transfer
+of training
+Bhatti, Battour, Kaliani Sundram, and
+Othman (2013)
+
+
+--- Page 19 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+19
+Determinants of employee engagement
+and retention practice in Indian corporate
+– principal component analysis
+Sivarethinamohan
+and
+Aranganathan
+(2011)
+Employee retention Strategies: IT indus-
+try
+James and Mathew (2012)
+Employee retention strategy with refer-
+ence to Chennai based ITs industry
+Ganesh and Soundarapandiyan (2015)
+Workload
+Effects of work stress and social support
+on information systems managers
+Weiss (1983)
+An
+examination
+of
+the
+correlates
+of
+burnout in information systems Profes-
+sionals
+Sethi, Barrier, and King (1999)
+How can managers reduce employee inten-
+tion to quit?
+Firth et al. (2007)
+The impact of individual and job charac-
+teristics on burnout among civil engineers
+in Australia and the implications for em-
+ployee turnover,
+Lingard (2003)
+Critical stressors influencing construction
+estimators in Hong Kong
+Leung, Ng, Skitmore, and Cheung (2005)
+Improving employee retention in a South
+Korean high growth organization:
+Do
+western strategies apply?
+Shore (2013)
+Teamwork and the relationship with col-
+leagues
+Organizational, work, and personal fac-
+tors in employee turnover and absenteeism
+Porter et al. (1974)
+
+
+--- Page 20 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+20
+Determinants of organizational commit-
+ment
+Mottaz (1988)
+Retaining talent:
+replacing misconcep-
+tions with evidence-based strategies
+Allen et al. (2010)
+A Study on retention strategy’s followed
+by education institutions in retaining
+qualified employees
+Balakrishnan and Vijayalakshmi (2014)
+Social events
+Matching people and organizations: Selec-
+tion and socialization in public accounting
+firms
+Chatman (1991)
+Retaining talent:
+replacing misconcep-
+tions with evidence-based strategies
+Allen et al. (2010)
+Improving employee retention in a South
+Korean high growth organization:
+Do
+western strategies apply?
+Shore (2013)
+Job satisfaction
+What is job satisfaction?
+Locke (1969)
+A causal model of turnover for nurses
+Price and Mueller (1981)
+A meta-analysis of antecedents and corre-
+lates of employee turnover: Update, mod-
+erator tests, and research implications for
+the next millennium
+Griffeth et al. (2000)
+Targeted
+employee
+retention:
+Performance-based
+and
+job-related
+differences in reported reasons for staying
+Hausknecht et al. (2009)
+Retaining talent:
+replacing misconcep-
+tions with evidence-based strategies
+Allen et al. (2010)
+
+
+--- Page 21 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+21
+The influence of the quality of working life
+on employee job satisfaction, job commit-
+ment and tenure intention in the SME sec-
+tor in Zimbabwe
+Chinomona and Dhurup (2014)
+Organizational commitment
+Organizational commitment,
+job satis-
+faction, and turnover among psychiatric
+technician
+Porter et al. (1974)
+Economic, psychological, and sociological
+determinants of voluntary turnover
+Mueller and Price (1990)
+Employee turnover
+Hom and Griffeth (1995)
+25 years of voluntary turnover research: A
+review and critique
+Maertz and Campion (1998)
+A meta-analysis of antecedents and corre-
+lates of employee turnover
+Griffeth et al. (2000)
+How to keep your best employees: Devel-
+oping an effective retention policy
+Mitchell, Holtom, and Lee (2001)
+Human Resource Issues and Its Implica-
+tion for Health Sector Reforms
+Bhat and Maheshwari (2004)
+Targeted
+employee
+retention:
+Performance-based
+and
+job-related
+differences in reported reasons for staying
+Hausknecht et al. (2009)
+The influence of the quality of working life
+on employee job satisfaction, job commit-
+ment and tenure intention in the SME sec-
+tor in Zimbabwe
+Chinomona and Dhurup (2014)
+
+
+--- Page 22 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+22
+Demographic factors
+Demographic factors include gender, age, marital status, family responsibilities
+and job tenure. They are person-specific and cannot be influenced by the organization,
+but they have an impact on the employee´s work and many authors generally also often
+bring these together with retention and turnover (Almalki, Fitzgerald, & Clark, 2012;
+Mitchell, Holtom, & Lee, 2001).
+Age, marital status, family, and job tenure
+Several authors recognized that aspects of the individual (e.g., age, tenure, mar-
+ital status, having children and other family dependents) affect turnover decisions (Agye-
+man & Ponniah, 2014; Holtom et al., 2008; Steel & Lounsbury, 2009; Tanova & Holtom,
+2008). Porter et al. (1974), Bluedorn (1982), Price and Mueller (1958), Cotton and Tuttle
+(1986), Abelson (1987) and Griffeth et al. (2000) mentioned the influence of tenure and
+age on employee turnover: Employees who have been in a job for a longer period are
+far less likely to quit, e.g., because of seniority-related benefits. Ucho et al. (2012) was
+one author who disagreed with the others. He found no significant relationship between
+tenure-length and retention.
+There were also studies, which examined the influence of family responsibilities
+on employee retention, e.g., people are less interested in mobility due to family ties (Al-
+Rafaei & Omran, 1992; Blegen et al., 1988; Glass & Riley, 1998; Mitchell, Holtom, & Lee,
+2001).For example, T. Lee and Maurer (1999) suggested that one predictor of leaving a
+job is having children at home and a spouse. Additionally, Huang et al. (2006) said that
+married employees stay longer than unmarried staff.
+Gender
+The influence of gender on retention and turnover is still unclear. Its effect upon
+retention is described as a complex issue (Huang et al., 2006). Mangione and Quinn
+(1973) and Ucho et al. (2012) found no significant relationship.
+Stumpf and Dawley
+
+
+--- Page 23 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+23
+(1981) said that men are more likely to leave, other authors stated that women are more
+likely to leave (Cotton & Tuttle, 1986; Hom & Griffeth, 1995). Glass and Riley (1998)
+and Sicherman (1996) pointed out that women are more likely to interrupt their careers
+because of family reasons, while Royalty (1998) said that women with higher education
+levels tend to have shorter careers.
+Organizational factors
+Organizational factors are directly linked to the organization concerned. They
+are introduced by the organization and include, e.g., standards for payment, communica-
+tion, working times, clearly defined roles and job goals and the availability of management
+support (Fadzilah et al., 2013; Thite, 2006).
+Communications
+Effective communication is mentioned in the literature as one aspect of effective
+retention strategies.
+Mayers and Myers (1982) defined organizational communication
+as “the central binding force that permits coordination among people and thus allows
+for organized behavior” [p.15] and Salopek (2000) described communication as the un-
+derstanding of each employee how he/she contributes to the organization´s vision and
+mission as an important aspect of any retention strategy. Dwyer (2014) stated that com-
+munication is a process of giving and receiving messages in an organization. Shah et al.
+(2012) studied the influence of work environment factors on job satisfaction with refer-
+ence to employee retention. They stated that there is a statistical positive relationship
+between communication and job satisfaction.
+Job location
+There are some studies which examined the effect of job location on employee
+turnover. Muchinsky and Morrow (1980), Scott and McClellan (1990) andHausknecht
+et al. (2009) stated that there was a positive correlation between the proximity of the
+workplace to someone‘s home, and attendance. Mitchell, Holtom, Lee, Sablynski, and
+Erez (2001) stressed the influence of living close to work on job embeddedness, too.
+
+
+--- Page 24 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+24
+Job security
+Job security describes the probability that an employee keeps his job. Meltz
+(1989) defined it as “an individual remains employed with the same organization with
+no diminution of seniority, pay, pension rights, etc.” [p.151] and Herzberg (1987) has
+classified missing job security as a factor causing job dissatisfaction. Several authors
+suggested that job security is an important determinant for employee retention (Ashford
+et al., 1989; Iverson & Roy, 1994). Allen et al. (2010) agreed with this and mentioned
+that job security is a “critical retention factor”. Other authors also suggested that job
+security enhances the intention to stay (Balakrishnan & Vijayalakshmi, 2014; James &
+Mathew, 2012).
+Mentorship and person-organization fit
+Mentoring programs are described as programs where new employees are en-
+couraged to establish relationships with long-term members of the organization (Louis
+et al., 1983). Mentoring helps to provide the new employee with information about the
+organization´s culture and history (van Maanen, 1979). Shore (2013) also referred to
+the study of Chatman (1991) and mentioned mentorship as one workplace factor associ-
+ated with job satisfaction and retention. According to Chatman (1991), mentoring is one
+strategic tool for retaining employees because it contributes to the person-organization
+fit. He stated that person-organization fit is defined as “the congruence between patterns
+of organizational values and patterns of individual values” (Chatman, 1991, p.459) and
+examined that "high person-organization fit is negatively associated with the intent to
+leave" (Chatman, 1991, p.474).
+Salary and benefits
+Many studies stressed the importance of financial rewards (Report, 2003; Steel
+& Lounsbury, 2009; Tower, 2003; Watson, 1999). Employees must feel rewarded and
+monetary rewards reflect the employer´s recognition for employee efforts (Ganesh &
+
+
+--- Page 25 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+25
+Soundarapandiyan, 2015; Graham et al., 2002). Studies indicated that employees are
+more likely to stay because of financial rewards.
+High salaries and opportunities for
+salary growth showed a strong correlation with intention to stay (Allen & Griffeth, 2001;
+Higginbotham, 1997; Mossholder, 1988; Trevor et al., 1997). If employees feel dissatisfied
+with their rewards, they often consider leaving the organization (Currall et al., 2005;
+DeConinck & Stilwell, 2004; Porter et al., 1974; Williams et al., 2006). Additionally,
+empirical findings pointed out that offering a higher-than-average salary encourages em-
+ployees to remain in an organization (Akerlof, 1984; Brown et al., 2003; Harrison et al.,
+1996; Trevor et al., 1997; Yellen, 1984). Employers should therefore provide an environ-
+ment where people are offered a proper pay and recognition system. Herzberg (1987), who
+proposed the “two-factor” or “motivator-hygiene” theory, referred to money as a hygiene
+factor and said that there are other motivational factors that matter more than financial
+rewards. Other authors, e.g., Jung et al. (2007), agreed with this opinion and Hannay
+and Northam (2000) pointed out that if pay is the only factor for retaining employees,
+they may be more likely to leave if they receive a better offer elsewhere. Other authors
+statet, that pay is not as relevant as many managers believe, they say it is important but
+is still a weaker predictor for leaving than other factors (Allen et al., 2010). Dockel et
+al. (2006)) added: “Once the pay level has been reached the intangibles such as career,
+supervisor support, work and family balance become important”[p.21]. As well as salary,
+employees also give high value to financial benefits offered by the organization (James
+& Mathew, 2012). This is an additional way to indicate the employer´s recognition for
+the employees´ work and ideas and has strong influence on retention (Allen & Griffeth,
+2001; Ganesh & Soundarapandiyan, 2015; Huang et al., 2006). Kuhar et al. (2004) and
+Allen et al. (2010) give weight to this statement in their papers by identifying a link
+between benefits and retention. Dockel et al. (2006) pointed out that financial benefits,
+as a measure of performance feedback, motivates more than salary alone.
+
+
+--- Page 26 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+26
+Supervision
+Supervison is one of the factors which is often mentioned in the literature.
+Supervisors should offer continual guidance to help employees know what management
+expects of them. It is very essential that supervisors provide feedback and encourage em-
+ployee confidence (Sivarethinamohan & Aranganathan, 2011). It is absolutely necessary
+for an organization to train its management regularly to improve their leadership skills
+(Arokiasamy, 2013; Shore, 2013). Several authors say that effective supervision reduces
+employee turnover, and that high quality of supervision improves employee retention
+(Allen et al., 2010; Balakrishnan & Vijayalakshmi, 2014; Ganesh & Soundarapandiyan,
+2015; Griffeth et al., 2000). If supervisors treat the employees poorly and fail to give
+feedback and recognition, research indicates a higher employee turnover among those
+employees (Mobley, 1982; Porter et al., 1974). The relationship between a supervisor and
+an individual employee is very important for many turnover decisions (Cappelli, 1992).
+Allen et al. (2010) mentioned “organizations that better prepare supervisors and man-
+agers for these relationships may improve retention”[p.53].
+Work-Life balance
+Recent literature suggests that work-life balance has positive effects on an em-
+ployee´s decision to stay in an organization. According to the perceptions of Dockel et
+al. (2006), work-life balance is characterized as flexible working initiatives, for example
+flexible work scheduling (part-time, flextime, mobile working), parental leave or childcare
+assistance.Hausknecht et al. (2009) said that work-life balance is often influenced by ini-
+tiatives, that “involve alternative work hours and/or compressed scheduling and are often
+established with the goal of reducing tensions between competing work and nonwork de-
+mands”[276]. It is necessary for organizations to provide employees with an environment
+which helps them to manage their obligations at home and work, and to convey a feeling
+of “being cared”. Several authors found that that the existence of work-life balance ini-
+tiatives is positively correlated with job satisfaction, which enhances retention (Anderson
+
+
+--- Page 27 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+27
+& Kelliher, 2009; Cegarra-Leiva et al., 2012). Deery (2008) and Anderson and Kelliher
+(2009) observed, that flexible working options result in both increased job satisfaction
+and higher retention rate, while James and Mathew (2012) found that employees place a
+lot of emphasis on working from home and flexible working times.
+Job-related factors
+Job-related factors are characteristics of the job. These factors are for example
+the growth opportunities or career moves in a specific job role, definition of the job role
+or possibilities in decision-making (Borah & Barua, 2018).
+Autonomy and responsibility
+Autonomy and responsibility in the job is highlighted by several authors as one
+important factor related to retention. For example, Herzberg (1987) found that responsi-
+bility is directly linked to job satisfaction.Allen et al. (2010)concluded that participation
+and decision-making are factors related to turnover and that organizations can improve
+retention by offering employees opportunities to fulfill this demand. McNee et al. (1998)
+and Dockel et al. (2006) indicated job autonomy as an important factor, too. Job au-
+tonomy refers to the employee´s level of freedom to do their work. This is an important
+intrinsic motivator, which enhances job satisfaction and engenders a sense of responsi-
+bility. Williams et al. (2006) stated that job autonomy satisfies the employee‘s internal
+psychological needs and generates higher levels of affective and normative commitment.
+Greater autonomy leads to enhanced teamwork, enthusiasm towards work, and less in-
+tention to quit (Bowen et al., 2008).
+Role clarity and skil match
+Recent literature indicates that employees leave the organization if they cannot
+meet their job expectations (Cotton & Tuttle, 1986; Hom & Griffeth, 1995). There must
+be a good fit between the employee’s job aspirations and the opportunities given by the
+organization. If there is a mismatch, employees rarely stay long (O’Reilly et al., 1991).
+An employee expects both positives and negatives from a job. These expectations refer
+
+
+--- Page 28 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+28
+to a specific job role which has to be clarified. For this role clarity employees have to
+know what the organization expects from them.
+If there is any ambiguity regarding
+this role, the employee will not be able to meet the requirements, will get frustrated
+and will subsequently leave (de Ruyter et al., 2001; Hom & Griffeth, 1995; Porter et al.,
+1974). Several other authors generally agree that employees who do not meet their job
+expectation will leave the organization, because employees want to do an interesting job
+which matches their skills and personal targets (Avner et al., 1982; Cotton & Tuttle,
+1986; Dockel et al., 2006; McNee et al., 1998).
+Workload
+Workload is one of the factors which is less frequently mentioned in the liter-
+ature. It is often mentioned about its effect on tiredness, stress, depression and dissat-
+isfaction (Leung et al., 2005; Lingard, 2003). Some authors also linked workload with
+employee retention or turnover. Shore (2013) highlighted workload as one of the factors
+which is associated with retention. Firth et al. (2007) explained that organizations should
+monitor workload because it is positively correlated with job stress, reduction of job sat-
+isfaction and less commitment to the organization. Leung et al. (2005) agreed with this
+and said that excessive workload results in dissatisfaction and intention to quit. Several
+other authors also reported that job stress directly determines turnover decisions (Sethi
+et al., 1999; Weiss, 1983).
+Social-realted factors
+Social-related factors are factors like relationship with colleagues or the pos-
+sibility for being together with colleagues.
+Social factors provide an environment for
+interaction and helps to identify with a group or an organization (Knardahl et al., 2017).
+Teamwork and the relationship with colleagues
+Teamwork and the relationship between colleagues are factors which affect em-
+ployee retention. Team members and other colleagues provide support, encourage each
+other and induce greater attachment to the organization (Balakrishnan & Vijayalakshmi,
+
+
+--- Page 29 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+29
+2014; Mottaz, 1988; Porter et al., 1974). Employees develop a network in the organiza-
+tion and become embedded in their communities. Since they do not want to lose these
+connections by leaving the organization, this leads to higher retention (Allen et al., 2010).
+Social events
+Social events, also outside the work environment, create group cohesion and
+commitment to the organization (Shore, 2013). Moreover, employees become more em-
+bedded in the organization which leads to higher retention (Allen et al., 2010). Chatman
+(1991) concurred that social events are positively associated with person-organization fit
+which leads to higher job satisfaction and longevity of tenure.
+Employees attitudes
+Employee attitudes describe the factors organizational commitment and job
+satisfaction. These factors are psychological states and describe a positive relationship
+towards an employee´s job or the organization. These states associated with how people
+perceive their job (Locke, 1969; Saari & Judge, 2004).
+Organizational commitment
+Organizational commitment is defined as “a psychological state that (a) char-
+acterizes the employee’s relationship with the organization, and (b) has implications for
+the decision to continue or discontinue membership in the organization” (Meyer & Allen,
+1991, p.76). Some authors also suggested that organizational commitment refers to a
+desire to maintain membership in an organization (Bhat & Maheshwari, 2004; Porter
+et al., 1974). Hom and Griffeth (1995) and Maertz and Campion (1998) described or-
+ganizational commitment as one of the important factors for understanding turnover.
+Moreover, Mueller and Price (1990) noted that organizational commitment is negatively
+correlated to employee turnover. Hausknecht et al. (2009) promoted this statement in
+their study by stating that organizational commitment is mentioned frequently as a re-
+tention reason and Griffeth et al. (2000) added that organizational commitment is an
+important factor in terms of employee retention. Mitchell, Holtom, Lee, Sablynski, and
+
+
+--- Page 30 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+30
+Erez (2001) suggested that if somebody is satisfied with their job and committed to the
+organization they will stay, and if not, they will leave. In the study of Chinomona and
+Dhurup (2014) organizational commitment is called job commitment. The authors say
+that this is “the key component of establishing and maintaining long-term relationships
+between companies and their employees”(Chinomona & Dhurup, 2014, p.366) .
+Job satisfaction
+Griffeth et al. (2000) wrote that job satisfaction is one of the most-studied an-
+tecedents of employee turnover and the recent literature offers various definitions. Job
+satisfaction is defined as “the degree to which individuals like their jobs” (Hausknecht
+et al., 2009, p.271) or “a positive affective state resulting from the appraisal of all the
+aspects of a job by the employee” (Chinomona & Dhurup, 2014, p.366). Many authors
+also refer to the definition of Locke (1969), who described it as “the perceived relation-
+ship between what one wants from one´s job and what one perceives it as offering or
+entailing”[p.316]. Hausknecht et al. (2009) stated in their study that job satisfaction was
+mentioned most frequently as a retention reason. Price and Mueller (1981) and Allen
+et al. (2010) supported this in their studies and identified job satisfaction as a primary
+reason for staying in an organization.
+Discussion
+This review of employee retention literature aims to review the literature related
+to employee retention as extensively as possible to provide the first systematic review
+of factors relating to employee retention. What became immediately clear is that the
+available literature regarding employee retention is widespread. Starting with a very high
+search volume we covered a wide range of literature. At the end we selected 1,164 studies
+for this review, focusing on 119 studies on factors. With this review we complement
+the preliminary reviews on turnover literature from Holtom et al. (2008) and Bolt et al.
+(2022) by one with the dedicated focus on employee retention. As mentioned from Bolt
+et al. (2022), employee retention research has increased to a lesser extent than research
+on employee turnover intention. The gap in the literature regarding employee retention
+
+
+--- Page 31 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+31
+and the late relevance of the topic from the year 2001 onwards was surprisingly (Bolt
+et al., 2022; Wagar & Rondeau, 2006). Starting in the early 19th century, if we include
+the works of Maslow (1943) and Herzberg (1987), the topic of employee retention had
+little attention for the time being. It was not until the beginning of the 2000s that the
+literature on the subject increased significantly, among others through the work of, e.g.,
+G. Lee (2001), Mitchell and Lee (2001), Holtom et al. (2008) and Allen et al. (2010) which
+not only referred to turnover but also gradually included aspects of employee retention.
+What we were able to observe is that up to the 2000s, mostly only individual studies
+were published in the USA, isolated in Asia. From the 2000s, individual studies were
+added in the other regions (Europe, Australia). From 2010 to 2015 there was also the
+largest proportion of articles (49) on the subject. The database was also surprising and
+therefore not entirely ambiguous. A large proportion of the studies (16) were from the
+health sector, followed by IT (6) and Education (6) without further explaining whether
+they were employees or managers, or mixed groups. Just as high was the number of
+those who only stated job roles (19), such as white-collar workers, but without reference
+to the industry, the corresponding workload or the like. In addition, we always lacked
+information on the extent to which the respondents had already worked in companies
+for several years, when they last changed jobs and how long they stayed in their current
+job. This would have enabled us to find out even more clearly how effective individual
+methods are for retaining employees.
+Implications for further research
+The findings of this paper are important in terms of helping future researchers to
+acquire a set of relevant employee retention factors highlighted in the literature published
+up to this point. Many studies focused on large organizations and sectors, in this case
+Health, IT and Education. There were less studies, which explicitly focused on employee
+turnover and retention in small business: The study of Kickul and Lester (2001) explored
+the role of the “psychological contract”, i.e., the type of promises a company commu-
+nicates to their employees to retain and attract them. They examined those unfulfilled
+promises have an impact on workplace beliefs and the intention to leave an organization.
+
+
+--- Page 32 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+32
+The author noted that organizations should give realistic promises to preserve a positive
+employee-employer relationship. Graham et al. (2002) studied the influence of compensa-
+tion and rewards schemes on an employee´s intention to remain in a company. They said
+that compensation and rewards encourage employees to stay in an organization. This
+was supported by the study of Wagar and Rondeau (2006)). They argued that employee-
+assistance programs, formal training, and compensation packages are the key factors for
+enhancing employee retention. What we have managed to do in this literature review is
+to give a general overview of factors that have an impact on employee retention. How-
+ever, it is still open how these factors affect different groups of employees and companies.
+This is important, because according to our observations the gap in employee retention
+research becomes even larger if you break this down further and try to focus on certain
+types of company, for example, small and medium-sized companies. Cardon and Stevens
+(2004) mentioned, “hardly any studies look at factors influencing employee turnover or
+retention in small firms”[p.316]. Hornsby and Kuratko (1990) and Barrett and Mayson
+(2005) noted that the retention of employees is a key challenge for small business owners.
+Particularly in small and mid-sized companies, qualified staff “represents the firm’s most
+valuable asset” (Baron & Hannan, 2002, p.12). Being aware that employees leaving a
+company are costly and small and mid-sized companies are not very wealthy, voluntary
+turnover could threaten the existence of small and mid-sized companies, we would sup-
+port if future research should close the gap regarding employee retention in small and
+mid-sized companies to test the relevant set of identified factors.
+Implications for practice
+Employee retention is a critical concern for organizations aiming to prevent
+high turnover and retain qualified personnel. We found 24 factors influencing employee
+retention. All these aspects are no rocket science, but we do not know any study that
+looked at these factors comprehensively. To get mores insights, it would be important to
+explore how employees behave when these factors are in use or not. That means that we
+need to know how employee’s retention varies if factors are fulfilled by their employers. For
+practical guidance, organizations should look beyond individual factors and consider the
+
+
+--- Page 33 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+33
+contextual macro issues specific to their sectors and occupations. Moreover, management
+practices play a pivotal role in influencing turnover and retention. Adopting effective
+people management practices can prove more crucial in practice than focusing solely
+on individual factors. In conclusion, the literature on employee retention and turnover
+offers valuable insights for organizations seeking to enhance their retention strategies. By
+integrating empirically validated theories, contextualizing research findings, and adopting
+effective management practices, organizations can effectively address turnover challenges
+and foster a stable and productive workforce. Future research endeavors should continue
+exploring new paradigms and cultural contexts, including studies in emerging economies,
+to further enrich our understanding of employee retention dynamics.
+
+
+--- Page 34 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+34
+References
+Abelson, M. (1987). Examination of avoidable and unavoidable turnover. Journal of
+Applied Psychology, 72(08), 382-386. doi: 10.1037/0021-9010.72.3.382
+Agyeman, C., & Ponniah, V. (2014). Employee demographic characteristics and their
+effects on turnover and retention in msmes. International Journal of Recent Ad-
+vances in Organizational Behaviour and Decision Sciences, 1(01), 2311-3197.
+Akerlof, G. (1984). Gift exchange and efficiency-wage theory: Four views. American
+Economic Review, 74(02), 79-83.
+Aldamoe, F., Yazam, M., & Ahmid, K. (2012, 01). The mediating effect of hrm outcomes
+(employee retention) on the relationship between hrm practices and organizational
+performance. International Journal of Human Resource Studies, 2, 75. doi: 10
+.5296/ijhrs.v2i1.1252
+Allen, D., Bryant, P., & Vardaman, J. (2010). Retaining talent: Replacing misconceptions
+with evidence-based strategies. Academy of Management Perspectives, 24(05), 48-
+64. doi: 10.5465/AMP.2010.51827775
+Allen, D., & Griffeth, R. (2001). Test of a mediated performance-turnover relationship
+highlighting the moderating roles of visibility and reward contingency. The Journal
+of applied psychology, 86(11), 1014-21. doi: 10.1037/0021-9010.86.5.1014
+Almalki, M., Fitzgerald, G., & Clark, M. (2012). The relationship between quality of
+work life and turnover intention of primary health care nurses in saudi arabia. BMC
+health services research, 12(09), 314. doi: 10.1186/1472-6963-12-314
+Al-Rafaei, Y., & Omran, K. (1992). Organizational and psychological determinants of
+employee turnover in kuwait. International Journal of Public Sector Management,
+5(05), 57.
+Anderson, D., & Kelliher, C. (2009). Flexible working and engagement: the importance
+of choice. Strategic HR Review, 8(02), 13-18. doi: 10.1108/14754390910937530
+Arokiasamy, A. (2013). A qualitative study on causes and effects of employee turnover in
+the private sector in malaysia. Middle East Journal of Scientific Research, 16(01),
+1532-1541. doi: 10.5829/idosi.mejsr.2013.16.11.12044
+
+
+--- Page 35 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+35
+Ashford, S., Lee, C., & Bobko, P.
+(1989).
+Content, cause, and consequences of job
+insecurity: A theory-based measure and substantive test. Academy of Management
+Journal, 32(12), 803-829. doi: 10.2307/256569
+Avner, B., Guastello, S., & Aderman, M. (1982). The effect of a realistic job preview
+on expectancy and voluntary versus involuntary turnover. Journal of Psychology,
+111(05), 101-107. doi: 10.1080/00223980.1982.9923520
+Balakrishnan, L., & Vijayalakshmi, M. (2014). A study on retention strategy’s followed
+by education institutions in retaining qualified employees. SIES Journal of Man-
+agement, 10(01), 69-80.
+Barnard, C. (1983). The functions of the executive. MA: Harvard University Press.
+Baron, J. N., & Hannan, M. T. (2002). Organizational blueprints for success in high-tech
+start-ups: Lessons from the stanford project on emerging companies. California
+management review, 44(3), 8-36.
+Barrett, R., & Mayson, S. (2005). Getting and keeping good staff. hr issues and challenges
+in small firms.
+Victoria, Australia: Family and Small Business Research Unit,
+Monash University.
+Bauer, T., Bodner, T., Erdogan, B., Truxillo, D., & Tucker, J. (2007). Newcomer adjust-
+ment during organizational socialization: A meta-analytic review of antecedents,
+outcomes, and methods. The Journal of applied psychology, 92(06), 707-21. doi:
+10.1037/0021-9010.92.3.707
+Belbin, C., Erwee, R., & Wiesner, R. (2012). Employee perceptions of workforce retention
+strategies in a health system. Journal of Management Organization, 18(09), 742-
+760. doi: 10.1017/S1833367200000651
+Bhat, R., & Maheshwari, S. (2004). Human resource issues: Implications for health
+sector reforms.
+Journal of Health Management, 7(02), 1-39.
+doi:
+10.1177/
+097206340400700101
+Bhatti, M., Battour, M., Kaliani Sundram, V. P., & Othman, A.
+(2013).
+Transfer
+of training: Does it truly happen?: An examination of support, instrumentality,
+retention and learner readiness on the transfer motivation and transfer of training.
+
+
+--- Page 36 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+36
+European Journal of Training and Development, 37(03), 273-297. doi: 10.1108/
+03090591311312741
+Blegen, M., Mueller, C., & Price, J. (1988). Measurement of kinship responsibility for
+organizational research. The Journal of applied psychology, 73(09), 402-9. doi:
+10.1037//0021-9010.73.3.402
+Bliss, W. (2001). Cost of employee turnover can be staggering. Fairfield County Business
+Journal, 40, 20-22.
+Bluedorn, A. (1982). A unified model of turnover from organisations. Human Relations,
+35(2), 135-153.
+Bolt, E., Winterton, J., & Cafferkey, K. (2022). A century of labour turnover research:
+A systematic literature review. International Journal of Management Reviews(04),
+555-576. doi: 10.1111/ijmr.12294
+Borah, N., & Barua, M. (2018). Employee engagement: A critical review of literature.
+Journal of Journal of Organisation Human Behaviou, 7(10), 22-30.
+Bowen, P., Cattell, K., Distiller, G., & Edwards, P. (2008). Job satisfaction of south
+african quantity surveyors. Construction Management
+Economics, 26(07), 765-
+780. doi: 10.1108/09699980810867415
+Boxall, P., Macky, K., & Rasmussen, E.
+(2003).
+Labour turnover and retention in
+new zealand: The causes and consequences of leaving and staying with employ-
+ers. Asia Pacific Journal of Human Resources, 41(08), 196-214. doi: 10.1177/
+10384111030412006
+Brown, M., Sturman, M., & Simmering, M. (2003). Compensation policy and organi-
+zational performance: The efficiency, operational, and financial implications of pay
+levels and pay structure. Academy of Management Journal, 46(12), 752-762. doi:
+10.2307/30040666
+Cappelli, P.
+(1992).
+Examining managerial displacement.
+Academy of Management
+Journal, 35(01), 203.
+Cardon, M., & Stevens, C. (2004, 09). Managing human resources in small organizations:
+What do we know?
+Human Resource Management Review, 14, 295-323.
+doi:
+
+
+--- Page 37 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+37
+10.1016/j.hrmr.2004.06.001
+Cascio, W. (2003). Managing human resources. New York:McGraw-Hill.
+Cegarra-Leiva, D., Vidal, M., & Cegarra, J. (2012). Work life balance and the retention
+of managers in spanish smes. The International Journal of Human Resource Man-
+agement, 23(01), 91-108. doi: 10.1080/09585192.2011.610955
+Chaminade, B.
+(2015).
+A retention checklist: How do you rate?
+Retrieved from
+http://www.hcamag.com/hrresources/hr-strategy/a-retentionchecklist
+-how-do-you-rate-112621.aspx
+Chatman, J. (1991). Matching people and organizations: Selection and socialization in
+public accounting firms. Administrative Science Quarterly, 36(09), 459-484. doi:
+10.2307/2393204
+Chinomona, R., & Dhurup, M. (2014). The influence of the quality of working life on
+employee job satisfaction, job commitment and tenure intention in the sme sector in
+zimbabwe. South African Journal of Economic and Management Sciences, 17(04),
+363-378.
+Cotton, J., & Tuttle, J. (1986). Employee turnover: A meta-analysis and review with
+implications for research. Academy of Management Review, 11(01), 55-70. doi:
+10.5465/AMR.1986.4282625
+Currall, S., Towler, A., Timothy, J., & Kohn, L.
+(2005).
+Pay satisfaction and or-
+ganizational outcomes. Personnel Psychology, 58(09), 613 - 640. doi: 10.1111/
+j.1744-6570.2005.00245.x
+DeConinck, J., & Stilwell, C. (2004). Incorporating organizational justice, role states, pay
+satisfaction and supervisor satisfaction in a model of turnover intentions. Journal
+of Business Research, 57(02), 225-231. doi: 10.1016/S0148-2963(02)00289-8
+Deery, M. (2008). Talent management, work-life balance and retention strategies. Inter-
+national Journal of Contemporary Hospitality Management, 20(12), 792-806. doi:
+10.1108/09596110810897619
+Denyer, D., & Tranfield, D. (2009). Producing a systematic review. Sage.
+de Ruyter, K., Wetzels, M., & Feinberg, R. (2001). Role stress in call centers: Its effects on
+
+
+--- Page 38 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+38
+employee performance and satisfaction. Journal of Interactive Marketing, 15(03),
+23-35. doi: 10.1002/dir.1008
+Dockel, A., Basson, J., & Coetzee, M. (2006). The effect of retention factors on or-
+ganisational commitment: An investigation of high technology employees. South
+African Journal of Human Resource Management, 4(11), 20-28.
+doi: 10.4102/
+sajhrm.v4i2.91
+Dwyer, J.
+(2014).
+Communication in business.
+In Education journal (2014): Skills
+shortages create bumps in road for logistics.s. Prentice-Hall, Frenchs Forset.
+Fadzilah, W., Wan Yusoff, W. F., Queiri, A., Raja, R., RajaHisham, R. R. I., & Hisham.
+(2013). Generation-y turnover intention in business process outsourcing sector. In
+(p. 1-11). doi: 10.13140/2.1.1577.6001
+Firth, L., Mellor, D., Moore, K. K., & Loquet, C. (2007). How can managers reduce
+employee intention to quit? J. manage. Psychol., 19(01), 170-187.
+Ganesh, M., & Soundarapandiyan, K. (2015). Employee retention strategy with reference
+to chennai based ites industry. Sona Global Management Review, 9(2), 1-13.
+Glass, J., & Riley, L. K.
+(1998).
+Family responsive policies and employee retention
+following childhood. Social Forces, 76(4), 1401-1435.
+Glen, C. (2006). Key skills retention and motivation: The war for talent still rages and
+retention is the high ground. Industrial and Commercial Training, 38(01), 37-45.
+doi: 10.1108/00197850610646034
+Graham, M., Murray, B., & Amuso, L. (2002). Stock-related rewards, social identity,
+and the attraction and retention of employees in entrepreneurial smes. Advances
+in Entrepreneurship, Firm Emergence and Growth, 5(06), 107-145. doi: 10.1016/
+S1074-7540(02)05006-7
+Griffeth, R., Hom, P., & Gaertner, S.
+(2000).
+A meta-analysis of antecedents and
+correlates of employee turnover: Update, moderator tests, and research implications
+for the next millennium. Journal of Management, 26(05), 463-488. doi: 10.1016/
+S0149-2063(00)00043-X
+Gurumani, V. (2010). Invaluable tools for talent retention. Human Capital, 4, 54-55.
+
+
+--- Page 39 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+39
+Hannay, M., & Northam, M. (2000). Low-cost strategies for employee retention. Com-
+pensation and Benefits Review, 32(4), 65.
+Harrison, D., Virick, M., & William, S. (1996). Working without a net: Time, per-
+formance, and turnover under maximally contingent rewards. Journal of Applied
+Psychology, 81(08), 331-345. doi: 10.1037/0021-9010.81.4.331
+Hausknecht, J., Rodda, J., & Howard, M.
+(2009).
+Targeted employee retention:
+Performance-based and job-related differences in reported reasons for staying. Ar-
+ticles Chapters, 48(03). doi: 10.1002/hrm.20279
+Herzberg, F. (1987). The motivation to work. New York: Wiley.
+Higginbotham, J. (1997). The satisfaction equation. Research
+Development, 39(10),
+1-9.
+Holtom, B., Mitchell, T., Lee, T., & Eberly, M.
+(2008).
+Turnover and retention
+research: A glance at the past, a closer review of the present, and a venture
+into the future.
+The Academy of Management Annals, 2(01), 231-274.
+doi:
+10.1080/19416520802211552
+Hom, P., & Griffeth, R. (1995). Employee turnover. Cincinnati, OH: Southwestern.
+Hom, P., Lee, T., Shaw, J., & Hausknecht, J. (2017). One hundred years of employee
+turnover theory and research. Journal of Applied Psychology, 102(01), 530-545.
+doi: 10.1037/apl0000103
+Homans, G. C. (1961). Social behavior: Its elementary form. Harcourt Brace, New York.
+Hornsby, J. S., & Kuratko, D. F. (1990). Human resource management in small business:
+Critical issues for the 1990’s. Journal of small business management, 28(3), 9.
+Huang, I.-C., Lin, H.-C., & Chuang, C.-H. (2006). Constructing factors related to worker
+retention.
+International Journal of Manpower, 27(08), 491-506.
+doi: 10.1108/
+01437720610683976
+Hulin, C., Roznowski, M., & Hachiya, D. (1985). Alternative opportunities and with-
+drawal decisions. empirical and theoretical discrepancies and an integration. Psy-
+chological Bulletin, 97(03), 233-250. doi: 10.1037/0033-2909.97.2.233
+Iverson, R., & Roy, P. (1994). A causal model of behavioral commitment: Evidence from
+
+
+--- Page 40 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+40
+a study of australian blue-collar employees. Journal of Management - J MANAGE,
+20(04), 15-41. doi: 10.1177/014920639402000102
+James, L., & Mathew, L. (2012). Employee retention strategies: It industry. SCMS
+Journal of Indian Management, 9(03), 79-87.
+Jung, K., Moon, M., & Hahm, S. (2007). Do age, gender, and sector affect job satis-
+faction? results from the korean labor and income panel data. Review of Public
+Personnel Administration, 27(06), 125-146. doi: 10.1177/0734371X06289229
+Kickul, J., & Lester, S. W. (2001). Broken promises: Equity sensitivity as a moderator
+between psychological contract breach and employee attitudes and behavior. Jour-
+nal of business and psychology, 16, 191-217.
+Knardahl, S., Johannessen, H., Sterud, T., Härmä, M., Rugulies, R., Seitsamo, J., &
+Borg, V. (2017). The contribution from psychological, social, and organizational
+work factors to risk of disability retirement: a systematic review with meta-analyses.
+BMC Public Health, 17(02), 1-31. doi: 10.1186/s12889-017-4059-4
+Kuhar, P., Miller, D., Spear, B., Ulreich, S., & Mion, L. (2004). The meaningful retention
+strategy inventory. JONA: The Journal of Nursing Administration, 34(01), 10-18.
+doi: 10.1097/00005110-200401000-00005
+Lee, G. (2001). Towards a contingent model of key staff retention: The new psychological
+contract reconsidered. South African Journal of Business Management, 32(03), 1-
+9. doi: 10.4102/sajbm.v32i1.711
+Lee, T., Hom, P., Eberly, M., Li, J., & Mitchell, T. (2017). On the next decade of research
+in voluntary employee turnover. The Academy of Management Perspectives, 31(06),
+amp.2016.0123. doi: 10.5465/amp.2016.0123
+Lee, T., & Maurer, S. (1999). The effects of family structure on organizational com-
+mitment, intention to leave and voluntary turnover. Journal of Managerial Issues,
+11(04), 493-513.
+Lee, T., & Mitchell, T. (1994). An alternative approach: The unfolding model of vol-
+untary employee turnover. Academy of Management Review, 19(01), 51-89. doi:
+10.2307/258835
+
+
+--- Page 41 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+41
+Leung, M.-Y., Ng, T., Skitmore, M., & Cheung, S. (2005). Critical stressors influenc-
+ing construction estimators in hong kong. Construction Management Economics,
+23(02), 33-44. doi: 10.1080/01446190410001678099
+Lingard, H. (2003). The impact of individual and job characteristics on ’burnout’ among
+civil engineers in australia and the implications for employee turnover. Construction
+Management Economics, 21(02), 69-80. doi: 10.1080/0144619032000065126
+Locke, E.
+(1969).
+What is job satisfaction?
+Organizational Behavior and Human
+Performance, 4(11), 309-336. doi: 10.1016/0030-5073(69)90013-0
+Louis, M., Posner, B., & POWELL, G.
+(1983).
+The availability and helpfulness of
+socialization practices. Personnel Psychology, 36(12), 857 - 866. doi: 10.1111/
+j.1744-6570.1983.tb00515.x
+Macpherson, A., & Jones, O. (2010). Editorial: Strategies for the development of in-
+ternational journal of management reviews. International Journal of Management
+Reviews, 12(06), 107-113. doi: 10.1111/j.1468-2370.2010.00282.x
+Maertz, C., & Campion, M. (1998). 25 years of voluntary turnover research: A review
+and critique. International Review of Psychology, 13(01), 49-81.
+Mangione, T., & Quinn, R.
+(1973).
+Turnover: Some psychological and demographic
+correlates. Ann Arbor: University of Michigan.
+March, J., & Simon, H. (1958). Organizations. New York: Wiley.
+Maslow, A. (1943). A theory of human motivation. Psychological Review, 50(4), 370-
+396.
+Mayers, M., & Myers, G. (1982). Managing by communication: An organizational ap-
+proach. McGraw-Hill Book Company, New York.
+McNee, B., Morello, E., T.and Zidar, & Smith, C. (1998). Strategic human resources
+management: Addressing a critical problem for the information systems organisa-
+tion. Gartner Group Strategic Analysis Report, September 28.
+McPherson, B. (1976). Involuntary turnover: A characteristic process of sport organiza-
+tions. International Review for the Sociology of Sport, 11(4), 5-16.
+Meltz, N. (1989, 1). Job security in canada. Industrial Relations, 44, 60-149.
+
+
+--- Page 42 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+42
+Meyer, J. P., & Allen, N. J. (1991). A three-component conceptualization of organiza-
+tional commitment. Human resource management review, 1(1), 61-89.
+Mitchell, T., Holtom, B., & Lee, T.
+(2001, 4).
+How to keep your best employees:
+Developing an effective retention policy. Academy of Management Executive, 15,
+96-108.
+Mitchell, T., Holtom, B., Lee, T., Sablynski, C., & Erez, M. (2001, 12). Why people stay:
+Using job embeddedness to predict voluntary turnover. Academy of Management
+Journal, 44, 1102-1121. doi: 10.2307/3069391
+Mitchell, T., & Lee, T. (2001, 12). The unfolding model of voluntary turnover and job
+embeddedness: Foundations for a comprehensive theory of attachment. Research
+in Organizational Behavior, 23, 189-246. doi: 10.1016/S0191-3085(01)23006-8
+Mobley, W. H. (1982). Employee turnover: Causes, consequences, and control. Addison-
+Wesley Publishing, Philippines.
+Mossholder, K. (1988, 09). Job performance and turnover decisions: Two field studies.
+Journal of Management, 14, 403-414. doi: 10.1177/014920638801400304
+Mottaz, C. J. (1988). Determinants of organizational commitment. Human Relations,
+41(6), 467-482. doi: 10.1177/001872678804100604
+Muchinsky, P., & Morrow, P. (1980, 12). A multidisciplinary model of voluntary employee
+turnover. Journal of Vocational Behavior, 17, 263-290. doi: 10.1016/0001-8791(80)
+90022-6
+Mueller, C., & Price, J. (1990). Economic, psychological, and sociological determinants
+of voluntary turnover. Journal of Behavioral Economics, 19(09), 321-335.
+doi:
+10.1016/0090-5720(90)90034-5
+O’Reilly, C., Chatman, J., & Caldwell, D. (1991). People and organizational culture.
+a profile comparison approach to assessing person-organization fit.
+Academy of
+Management Journal, 34(09), 487-516. doi: 10.5465/256404
+Pickering, C., & Byrne, J. (2013). The benefits of publishing systematic quantitative
+literature reviews for phd candidates and other early-career researchers. Higher
+Education Research
+Development, 33(12), 534-548. doi: 10.1080/07294360.2013
+
+
+--- Page 43 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+43
+.841651
+Porter, L., Steers, R., Mowday, R., & Boulian, P. (1974). Organizational commitment,
+job satisfaction, and turnover among psychiatric technicians. Journal of Applied
+Psychology, 59(10), 603. doi: 10.1037/h0037335
+Price, J., & Mueller, C. (1958). Professional turnover: The case of nurses. New York:
+S.P. Medical and Scientific Books.
+Price, J., & Mueller, C. (1981). A causal model of turnover for nurses. Academy of
+Management journal. Academy of Management, 24(10), 543-65.
+doi: 10.2307/
+255574
+Ramlall, S. (2004). A review of employee motivation theories and their implications for
+employee retention within organizations. Journal of American Academy of Busi-
+ness, 5(01), 52-63.
+Rashman, L., Withers, E., & Hartley, J. (2009). Organizational learning and knowledge
+in public service organizations: A systematic review of the literature. International
+Journal of Management Reviews, 11(10), 463-494. doi: 10.1111/j.1468-2370.2009
+.00257.x
+Report, M. (2003). Mercer study raises red flags for employer pay and benefit plans
+(findings of the 2002 people at work survey. Human Resource Department Report,
+5, 8-15.
+Rousseau, D., Manning, J., & Denyer, D. (2008). Evidence in management and or-
+ganizational science:
+Assembling the field’s full weight of scientific knowledge
+through syntheses.
+The Academy of Management Annals, 2(08), 1-78.
+doi:
+10.2139/ssrn.1309606
+Royalty, A. (1998). Job-to-job and job-to-nonemployment turnover by gender and edu-
+cation level. Journal of Labor Economics, 16(02), 392-443. doi: 10.1086/209894
+Rubenstein, A., Eberly, M., Lee, T., & Mitchell, T. (2017). Surveying the forest: A meta-
+analysis, moderator investigation, and future-oriented discussion of the antecedents
+of voluntary employee turnover. Personnel Psychology, 71(02), 23-65. doi: 10.1111/
+peps.12226
+
+
+--- Page 44 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+44
+Saari, L., & Judge, T. (2004). Employee attitudes and job satisfaction. Human Resource
+Management, 43(12), 395-407. doi: 10.1002/hrm.20032
+Salopek, J. J. (2000). Career centred: How do you keep great employees?
+Training
+Development, 54(4), 24-26.
+Scott, D., & McClellan, E. (1990). Gender differences in absenteeism. Public Personnel
+Management, 19(06), 229-253. doi: 10.1177/009102609001900210
+Sethi, V., Barrier, T., & King, R. (1999). An examination of the correlates of burnout
+in information systems professionals. Information Resources Management Journal,
+12(07), 5-13. doi: 10.4018/irmj.1999070101
+Shah, I., Ghaffari, S., & Tourani, A. (2012). Investigating the influence of work environ-
+ment factors on employees’ job satisfaction and determining the most important.
+Research Journal of Applied Sciences, Engineering and Technology, 4(12), 5108-
+5122.
+Shore, B.
+(2013, 02).
+Improving employee retention in a south korean high growth
+organization: Do western strategies apply? In (Vol. 7, p. 5-13).
+Sicherman, N. (1996). Gender differences in departure from a large firm. Industrial and
+Labor Relations Review, 49(07), 484-505.
+Sivarethinamohan, R., & Aranganathan, P. (2011). Determinants of employee engage-
+ment and retention practices in indian corporate-principal component analysis. Asia
+Pacific Journal of Research in Business Management, 2(12), 1-17.
+Skelton, A., Nattress, D., & Dwyer, R.
+(2019).
+Predicting manufacturing employee
+turnover intentions. Journal of Economics, Finance and Administrative Science,
+ahead-of-print(06), 101-117. doi: 10.1108/JEFAS-07-2018-0069
+Solesbury, W. (2001). Evidence based policy: whence it came and where it’s going london:
+Esrc uk centre for evidence based policy and practice (Tech. Rep.). 10pp (Working
+Paper 1). Available via: http://www. evidencenetwork. org.
+Steel, R. P., Griffeth, R. W., & Hom, P. W. (2002). Practical retention policy for the
+practical manager. Academy of Management Perspectives, 16(2), 149-162.
+Steel, R. P., & Lounsbury, J. W. (2009). Turnover process models: Review and synthesis
+
+
+--- Page 45 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+45
+of a conceptual literature. Human Resource Management Review, 19(4), 271-282.
+Stumpf, S. A., & Dawley, P. K. (1981). Predicting voluntary and involuntary turnover
+using absenteeism and performance indices.
+Academy of Management Journal,
+24(1), 148-163.
+Tanova, C., & Holtom, B. C. (2008). Using job embeddedness factors to explain voluntary
+turnover in four european countries. The International Journal of Human Resource
+Management, 19(9), 1553-1568.
+Thite, M. (2006). Retaining it personnel: An integrated framework. IT workers: Human
+capital issues in a knowledge-based environment, 71-86.
+Tower, P. (2003). Rewards: The not so secret ingredient for managing talent. HR Focus,
+80(1), 3-5.
+Trevor, C. O., Gerhart, B., & Boudreau, J. W. (1997). Voluntary turnover and job
+performance: Curvilinearity and the moderating influences of salary growth and
+promotions. Journal of applied psychology, 82(1), 44.
+Ucho, A., Mkavga, T., & Onyishi, I. E. (2012). Job satisfaction, gender, tenure, and
+turnover intentions among civil servants in benue state. Interdisciplinary journal
+of contemporary research in business, 3(11), 378–387.
+van Maanen, E. (1979). Toward a theory of organizational socialization. In Research in
+organizational behaviour (Vol. 1, p. 209-269). Greenwich, CT: JAI.
+Wagar, T. H., & Rondeau, K. V. (2006). Retaining employees in small and medium-sized
+firms: Examining the link with human resource management. Journal of Applied
+Management and Entrepreneurship, 11(2), 3-16.
+Waldman, D., & Arora, S. (2004). Measuring retention rather than turnover: A different
+and complementary hr calculus. Human Resource Planning, 27(01), 6-9.
+Wallace, M., & Wray, A. (2021). Critical reading and writing for postgraduates. Sage.
+Watson, W.
+(1999).
+Work usa 2000: Employee commitment and the bottom line.
+Bethesda, MD: Watson Wyatt, 43-48.
+Weiss, M. (1983, 03). Effects of work stress and social support on information systems
+managers. Management Information Systems Quarterly, 7, 29-43. doi: 10.2307/
+
+
+--- Page 46 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+46
+249075
+Wells, J. E., Peachey, J. W., & Walker, N. (2014). The relationship between transfor-
+mational leadership, leader effectiveness, and turnover intentions: Do subordinate
+gender differences exist? Journal of Intercollegiate Sport, 7(1), 64-79.
+Williams, M. L., McDaniel, M. A., & Nguyen, N. T. (2006). A meta-analysis of the an-
+tecedents and consequences of pay level satisfaction. Journal of applied psychology,
+91(2), 392.
+Winterton, J.
+(2004).
+A conceptual model of labour turnover and retention.
+Human Resource Development International, 7(09), 371-390.
+doi:
+10.1080/
+1367886042000201967
+Yellen, J. (1984). Efficiency wage models of unemployment. American Economic Review,
+74(2), 200-205.
+
+
+--- Page 47 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+47
+Figure 1. Process literature review
+
+
+--- Page 48 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+48
+Figure 2. Number of articles per year
+Figure 3. Studies per continent
+
+
+--- Page 49 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+49
+Figure 4. Overview factors employee retention literature
+
+
+--- Page 50 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+50
+Appendix
+List of the search strings
+Step1-2 TI employee OR TI labor OR TI staff Step3-4 TI ( ( (employee AND reten-
+tion) ) OR ( (employee AND staying) ) OR ( (labor AND staying) ) OR ( (labor AND
+retention) ) ) OR TI ( ( (staff AND retention) ) OR ( (staff AND staying) ) ) TI ( ( (em-
+ployee AND turnover) ) OR ( (employee AND leaving) ) OR ( (labor AND leaving) ) OR
+( (labor AND turnover) ) ) OR TI ( ( (staff AND turnover) ) OR ( (staff AND leaving)
+) ) TI ( ((employee AND retention AND strategy ) ) OR ( (employee AND staying AND
+strategy ) ) OR ( (labor AND staying AND strategy) ) OR ( (labor AND retention AND
+strategy)) OR ((staff AND retention AND strategy ) ) OR ( (staff AND staying AND
+strategy ) ) ) OR TI ( ( (employee AND retention AND differences ) ) OR ( (employee
+AND staying AND differences) ) OR ( (labor AND staying AND differences) ) OR (
+(labor AND retention AND differences)) OR ( (staff AND retention AND differences ) )
+OR ( (staff AND staying AND differences) ) ) OR TI ( ( (employee AND retention AND
+effects ) ) OR ( (employee AND staying AND effects) ) OR ( (labor AND staying AND
+effects) ) OR ( (labor AND retention AND effects)) OR ( (staff AND retention AND
+effects ) ) OR ( (staff AND staying AND effects) ) ) OR TI ( ( (employee AND retention
+AND implications ) ) OR ( (employee AND staying AND implications) ) OR ( (labor
+AND staying AND implications) ) OR ( (labor AND retention AND implications)) OR (
+(staff AND retention AND implications ) ) OR ( (staff AND staying AND implications)
+) ) OR TI ( ( (employee AND retention AND determinants ) ) OR ( (employee AND
+staying AND determinants) ) OR ( (labor AND staying AND determinants) ) OR ( (la-
+bor AND retention AND determinants)) OR ( (staff AND staying AND determinants) )
+OR ( (staff AND retention AND determinants)) ) OR TI ( ( (employee AND retention
+AND correlates ) ) OR ( (employee AND staying AND correlates) ) OR ( (labor AND
+staying AND correlates) ) OR ( (labor AND retention AND correlates)) OR ( (staff AND
+staying AND correlates) ) OR ( (staff AND retention AND correlates)) ) TI ( ((employee
+AND turnover AND strategy ) ) OR ( (employee AND leaving AND strategy ) ) OR (
+(labor AND leaving AND strategy) ) OR ( (labor AND turnover AND strategy)) OR
+
+
+--- Page 51 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+51
+((staff AND turnover AND strategy ) ) OR ( (staff AND leaving AND strategy ) ) ) OR
+TI ( ( (employee AND turnover AND differences ) ) OR ( (employee AND leaving AND
+differences) ) OR ( (labor AND leaving AND differences) ) OR ( (labor AND turnover
+AND differences)) OR ( (staff AND turnover AND differences ) ) OR ( (staff AND leaving
+AND differences) ) ) OR TI ( ( (employee AND turnover AND effects ) ) OR ( (employee
+AND leaving AND effects) ) OR ( (labor AND leaving AND effects) ) OR ( (labor AND
+turnover AND effects)) OR ( (staff AND leaving AND effects) ) OR ( (staff AND turnover
+AND effects ) ) OR ( (staff AND leaving AND effects) ) ) OR TI ( ( (employee AND
+turnover AND implications ) ) OR ( (employee AND leaving AND implications) ) OR (
+(labor AND leaving AND implications) ) OR ( (labor AND turnover AND implications))
+OR ( (staff AND turnover AND implications ) ) OR ( (staff AND leaving AND impli-
+cations) ) ) OR TI ( ( (employee AND turnover AND determinants ) ) OR ( (employee
+AND leaving AND determinants) ) OR ( (labor AND leaving AND determinants) ) OR (
+(labor AND turnover AND determinants)) OR ( (staff AND leaving AND determinants)
+) OR ( (staff AND turnover AND determinants)) ) OR TI ( ( (employee AND turnover
+AND correlates ) ) OR ( (employee AND leaving AND correlates) ) OR ( (labor AND
+leaving AND correlates) ) OR ( (labor AND turnover AND correlates)) OR ( (staff AND
+leaving AND correlates) ) OR ( (staff AND turnover AND correlates)) ) TI ( ((employee
+AND retention AND model ) ) OR ( (employee AND staying AND model ) ) OR ( (labor
+AND staying AND model ) ) OR ( (labor AND retention AND model)) OR ((staff AND
+retention AND model ) ) OR ( (staff AND staying AND model ) ) ) OR TI ( ( (employee
+AND retention AND review ) ) OR ( (employee AND staying AND review ) ) OR ( (labor
+AND staying AND review ) ) OR ( (labor AND retention AND review )) OR ( (staff AND
+retention AND review ) ) OR ( (staff AND staying AND review) ) ) OR TI ( ( (employee
+AND retention AND meta-analysis ) ) OR ( (employee AND staying AND meta-analysis
+) ) OR ( (labor AND staying AND meta-analysis ) ) OR ( (labor AND retention AND
+meta-analysis )) OR ( (staff AND retention AND meta-analysis ) ) OR ( (staff AND
+staying AND meta-analysis) ) ) OR TI ( ( (employee AND retention AND influences
+) ) OR ( (employee AND staying AND influences ) ) OR ( (labor AND staying AND
+
+
+--- Page 52 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+52
+influences ) ) OR ( (labor AND retention AND influences )) OR ( (staff AND retention
+AND influences ) ) OR ( (staff AND staying AND influences ) ) ) OR TI ( ( (employee
+AND retention AND consequences ) ) OR ( (employee AND staying AND consequences
+) ) OR ( (labor AND staying AND consequences ) ) OR ( (labor AND retention AND
+consequences )) OR ( (staff AND staying AND consequences ) ) OR ( (staff AND reten-
+tion AND consequences )) ) OR TI ( ( (employee AND retention AND process ) ) OR (
+(employee AND staying AND process ) ) OR ( (labor AND staying AND process ) ) OR
+( (labor AND retention AND process )) OR ( (staff AND staying AND process ) ) OR (
+(staff AND retention AND process )) ) OR TI ( ( (employee AND retention AND forces
+) ) OR ( (employee AND staying AND forces ) ) OR ( (labor AND staying AND forces
+) ) OR ( (labor AND retention AND forces )) OR ( (staff AND staying AND forces ) )
+OR ( (staff AND retention AND forces )) ) TI ( ((employee AND turnover AND model )
+) OR ( (employee AND leaving AND model ) ) OR ( (labor AND leaving AND model) )
+OR ( (labor AND turnover AND model)) OR ((staff AND turnover AND model ) ) OR
+( (staff AND leaving AND model ) ) ) OR TI ( ( (employee AND turnover AND review
+) ) OR ( (employee AND leaving AND review) ) OR ( (labor AND leaving AND review)
+) OR ( (labor AND turnover AND review)) OR ( (staff AND turnover AND review )
+) OR ( (staff AND leaving AND review) ) ) OR TI ( ( (employee AND turnover AND
+meta-analysis ) ) OR ( (employee AND leaving AND meta-analysis) ) OR ( (labor AND
+leaving AND meta-analysis) ) OR ( (labor AND turnover AND meta-analysis)) OR (
+(staff AND leaving AND meta-analysis) ) OR ( (staff AND turnover AND meta-analysis
+) ) OR ( (staff AND leaving AND influences) ) ) OR TI ( ( (employee AND turnover
+AND influences ) ) OR ( (employee AND leaving AND influences) ) OR ( (labor AND
+leaving AND influences) ) OR ( (labor AND turnover AND influences )) OR ( (staff
+AND turnover AND influences ) ) OR ( (staff AND leaving AND nfluences) ) ) OR TI ( (
+(employee AND turnover AND consequences ) ) OR ( (employee AND leaving AND con-
+sequences) ) OR ( (labor AND leaving AND consequences) ) OR ( (labor AND turnover
+AND consequences)) OR ( (staff AND leaving AND consequences) ) OR ( (staff AND
+turnover AND consequences)) ) OR TI ( ( (employee AND turnover AND process ) )
+
+
+--- Page 53 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+53
+OR ( (employee AND leaving AND process) ) OR ( (labor AND leaving AND process)
+) OR ( (labor AND turnover AND process)) OR ( (staff AND leaving AND process) )
+OR ( (staff AND turnover AND process)) ) OR TI ( ( (employee AND turnover AND
+forces ) ) OR ( (employee AND leaving AND forces) ) OR ( (labor AND leaving AND
+forces) ) OR ( (labor AND turnover AND forces)) OR ( (staff AND leaving AND forces)
+) OR ( (staff AND turnover AND forces)) ) TI ( ((employee AND job satisfaction AND
+model ) ) OR ( (employee AND job satisfaction AND model ) ) OR ( (labor AND job
+satisfaction AND model) ) OR ( (labor AND job satisfaction AND model)) OR ((staff
+AND job satisfaction AND model ) ) OR ( (staff AND job satisfaction AND model ) )
+) OR TI ( ( (employee AND job satisfaction AND review ) ) OR ( (employee AND job
+satisfaction AND review) ) OR ( (labor AND job satisfaction AND review) ) OR ( (labor
+AND job satisfaction AND review)) OR ( (staff AND job satisfaction AND review ) ) OR
+( (staff AND job satisfaction AND review) ) ) OR TI ( ( (employee AND job satisfaction
+AND meta-analysis ) ) OR ( (employee AND job satisfaction AND meta-analysis) ) OR
+( (labor AND job satisfaction AND meta-analysis) ) OR ( (labor AND job satisfaction
+AND meta-analysis)) OR ( (staff AND job satisfaction AND meta-analysis) ) OR ( (staff
+AND job satisfaction AND meta-analysis ) ) OR ( (staff AND job satisfaction AND
+influences) ) ) OR TI ( ( (employee AND job satisfaction AND influences ) ) OR ( (em-
+ployee AND job satisfaction AND influences) ) OR ( (labor AND job satisfaction AND
+influences) ) OR ( (labor AND job satisfaction AND influences )) OR ( (staff AND job
+satisfaction AND influences ) ) OR ( (staff AND job satisfaction AND nfluences) ) ) OR
+TI ( ( (employee AND job satisfaction AND consequences ) ) OR ( (employee AND job
+satisfaction AND consequences) ) OR ( (labor AND job satisfaction AND consequences)
+) OR ( (labor AND job satisfaction AND consequences)) OR ( (staff AND job satisfaction
+AND consequences) ) OR ( (staff AND job satisfaction AND consequences)) ) OR TI ( (
+(employee AND job satisfaction AND process ) ) OR ( (employee AND job satisfaction
+AND process) ) OR ( (labor AND job satisfaction AND process) ) OR ( (labor AND
+job satisfaction AND process)) OR ( (staff AND job satisfaction AND process) ) OR (
+(staff AND job satisfaction AND process)) ) OR TI ( ( (employee AND job satisfaction
+
+
+--- Page 54 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+54
+AND forces ) ) OR ( (employee AND job satisfaction AND forces) ) OR ( (labor AND
+job satisfaction AND forces) ) OR ( (labor AND job satisfaction AND forces)) OR (
+(staff AND job satisfaction AND forces) ) OR ( (staff AND job satisfaction AND forces))
+) OR TI ( ((employee AND job satisfaction AND model ) ) OR ( (employee AND job
+satisfaction AND model ) ) OR ( (labor AND job satisfaction AND model ) ) OR ( (labor
+AND job satisfaction AND model)) OR ((staff AND job satisfaction AND model ) ) OR
+( (staff AND job satisfaction AND model ) ) ) OR TI ( ( (employee AND job satisfaction
+AND review ) ) OR ( (employee AND job satisfaction AND review ) ) OR ( (labor AND
+job satisfaction AND review ) ) OR ( (labor AND job satisfaction AND review )) OR
+( (staff AND job satisfaction AND review ) ) OR ( (staff AND job satisfaction AND
+review) ) ) OR TI ( ( (employee AND job satisfaction AND meta-analysis ) ) OR ( (em-
+ployee AND job satisfaction AND meta-analysis ) ) OR ( (labor AND job satisfaction
+AND meta-analysis ) ) OR ( (labor AND job satisfaction AND meta-analysis )) OR (
+(staff AND job satisfaction AND meta-analysis ) ) OR ( (staff AND job satisfaction AND
+meta-analysis) ) ) OR TI ( ( (employee AND job satisfaction AND influences ) ) OR (
+(employee AND job satisfaction AND influences ) ) OR ( (labor AND job satisfaction
+AND influences ) ) OR ( (labor AND job satisfaction AND influences )) OR ( (staff AND
+job satisfaction AND influences ) ) OR ( (staff AND job satisfaction AND influences ) ) )
+OR TI ( ( (employee AND job satisfaction AND consequences ) ) OR ( (employee AND
+job satisfaction AND consequences ) ) OR ( (labor AND job satisfaction AND conse-
+quences ) ) OR ( (labor AND job satisfaction AND consequences )) OR ( (staff AND job
+satisfaction AND consequences ) ) OR ( (staff AND job satisfaction AND consequences
+)) ) OR TI ( ( (employee AND job satisfaction AND process ) ) OR ( (employee AND
+job satisfaction AND process ) ) OR ( (labor AND job satisfaction AND process ) ) OR
+( (labor AND job satisfaction AND process )) OR ( (staff AND job satisfaction AND
+process ) ) OR ( (staff AND job satisfaction AND process )) ) OR TI ( ( (employee AND
+job satisfaction AND forces ) ) OR ( (employee AND job satisfaction AND forces ) ) OR
+( (labor AND job satisfaction AND forces ) ) OR ( (labor AND job satisfaction AND
+forces )) OR ( (staff AND job satisfaction AND forces ) ) OR ( (staff AND job satisfac-
+
+
+--- Page 55 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+55
+tion AND forces )) ) TI ( ((employee AND commitment AND model ) ) OR ( (employee
+AND commitment AND model ) ) OR ( (labor AND commitment AND model) ) OR
+( (labor AND commitment AND model)) OR ((staff AND commitment AND model ) )
+OR ( (staff AND commitment AND model ) ) ) OR TI ( ( (employee AND commitment
+AND review ) ) OR ( (employee AND commitment AND review) ) OR ( (labor AND
+commitment AND review) ) OR ( (labor AND commitment AND review)) OR ( (staff
+AND commitment AND review ) ) OR ( (staff AND commitment AND review) ) ) OR TI
+( ( (employee AND commitment AND meta-analysis ) ) OR ( (employee AND commit-
+ment AND meta-analysis) ) OR ( (labor AND commitment AND meta-analysis) ) OR
+( (labor AND commitment AND meta-analysis)) OR ( (staff AND commitment AND
+meta-analysis) ) OR ( (staff AND commitment AND meta-analysis ) ) OR ( (staff AND
+commitment AND influences) ) ) OR TI ( ( (employee AND commitment AND influences
+) ) OR ( (employee AND commitment AND influences) ) OR ( (labor AND commitment
+AND influences) ) OR ( (labor AND commitment AND influences )) OR ( (staff AND
+commitment AND influences ) ) OR ( (staff AND commitment AND nfluences) ) ) OR
+TI ( ( (employee AND commitment AND consequences ) ) OR ( (employee AND commit-
+ment AND consequences) ) OR ( (labor AND commitment AND consequences) ) OR (
+(labor AND commitment AND consequences)) OR ( (staff AND commitment AND con-
+sequences) ) OR ( (staff AND commitment AND consequences)) ) OR TI ( ( (employee
+AND commitment AND process ) ) OR ( (employee AND commitment AND process) )
+OR ( (labor AND commitment AND process) ) OR ( (labor AND commitment AND pro-
+cess)) OR ( (staff AND commitment AND process) ) OR ( (staff AND commitment AND
+process)) ) OR TI ( ( (employee AND commitment AND forces ) ) OR ( (employee AND
+commitment AND forces) ) OR ( (labor AND commitment AND forces) ) OR ( (labor
+AND commitment AND forces)) OR ( (staff AND commitment AND forces) ) OR ( (staff
+AND commitment AND forces)) ) OR TI ( ((employee AND commitment AND model ) )
+OR ( (employee AND commitment AND model ) ) OR ( (labor AND commitment AND
+model ) ) OR ( (labor AND commitment AND model)) OR ((staff AND commitment
+AND model ) ) OR ( (staff AND commitment AND model ) ) ) OR TI ( ( (employee
+
+
+--- Page 56 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+56
+AND commitment AND review ) ) OR ( (employee AND commitment AND review ) )
+OR ( (labor AND commitment AND review ) ) OR ( (labor AND commitment AND
+review )) OR ( (staff AND commitment AND review ) ) OR ( (staff AND commitment
+AND review) ) ) OR TI ( ( (employee AND commitment AND meta-analysis ) ) OR
+( (employee AND commitment AND meta-analysis ) ) OR ( (labor AND commitment
+AND meta-analysis ) ) OR ( (labor AND commitment AND meta-analysis )) OR ( (staff
+AND commitment AND meta-analysis ) ) OR ( (staff AND commitment AND meta-
+analysis) ) ) OR TI ( ( (employee AND commitment AND influences ) ) OR ( (employee
+AND commitment AND influences ) ) OR ( (labor AND commitment AND influences )
+) OR ( (labor AND commitment AND influences )) OR ( (staff AND commitment AND
+influences ) ) OR ( (staff AND commitment AND influences ) ) ) OR TI ( ( (employee
+AND commitment AND consequences ) ) OR ( (employee AND commitment AND con-
+sequences ) ) OR ( (labor AND commitment AND consequences ) ) OR ( (labor AND
+commitment AND consequences )) OR ( (staff AND commitment AND consequences
+) ) OR ( (staff AND commitment AND consequences )) ) OR TI ( ( (employee AND
+commitment AND process ) ) OR ( (employee AND commitment AND process ) ) OR (
+(labor AND commitment AND process ) ) OR ( (labor AND commitment AND process
+)) OR ( (staff AND commitment AND process ) ) OR ( (staff AND commitment AND
+process )) ) OR TI ( ( (employee AND commitment AND forces ) ) OR ( (employee AND
+commitment AND forces ) ) OR ( (labor AND commitment AND forces ) ) OR ( (labor
+AND commitment AND forces )) OR ( (staff AND commitment AND forces ) ) OR (
+(staff AND commitment AND forces )) ) TI ( ((employee AND engagement AND model
+) ) OR ( (employee AND engagement AND model ) ) OR ( (labor AND engagement
+AND model) ) OR ( (labor AND engagement AND model)) OR ((staff AND engagement
+AND model ) ) OR ( (staff AND engagement AND model ) ) ) OR TI ( ( (employee
+AND engagement AND review ) ) OR ( (employee AND engagement AND review) ) OR
+( (labor AND engagement AND review) ) OR ( (labor AND engagement AND review))
+OR ( (staff AND engagement AND review ) ) OR ( (staff AND engagement AND review)
+) ) OR TI ( ( (employee AND engagement AND meta-analysis ) ) OR ( (employee AND
+
+
+--- Page 57 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+57
+engagement AND meta-analysis) ) OR ( (labor AND engagement AND meta-analysis) )
+OR ( (labor AND engagement AND meta-analysis)) OR ( (staff AND engagement AND
+meta-analysis) ) OR ( (staff AND engagement AND meta-analysis ) ) OR ( (staff AND
+engagement AND influences) ) ) OR TI ( ( (employee AND engagement AND influences
+) ) OR ( (employee AND engagement AND influences) ) OR ( (labor AND engagement
+AND influences) ) OR ( (labor AND engagement AND influences )) OR ( (staff AND
+engagement AND influences ) ) OR ( (staff AND engagement AND nfluences) ) ) OR
+TI ( ( (employee AND engagement AND consequences ) ) OR ( (employee AND engage-
+ment AND consequences) ) OR ( (labor AND engagement AND consequences) ) OR (
+(labor AND engagement AND consequences)) OR ( (staff AND engagement AND con-
+sequences) ) OR ( (staff AND engagement AND consequences)) ) OR TI ( ( (employee
+AND engagement AND process ) ) OR ( (employee AND engagement AND process) )
+OR ( (labor AND engagement AND process) ) OR ( (labor AND engagement AND pro-
+cess)) OR ( (staff AND engagement AND process) ) OR ( (staff AND engagement AND
+process)) ) OR TI ( ( (employee AND engagement AND forces ) ) OR ( (employee AND
+engagement AND forces) ) OR ( (labor AND engagement AND forces) ) OR ( (labor
+AND engagement AND forces)) OR ( (staff AND engagement AND forces) ) OR ( (staff
+AND engagement AND forces)) ) OR TI ( ((employee AND engagement AND model ) )
+OR ( (employee AND engagement AND model ) ) OR ( (labor AND engagement AND
+model ) ) OR ( (labor AND engagement AND model)) OR ((staff AND engagement
+AND model ) ) OR ( (staff AND engagement AND model ) ) ) OR TI ( ( (employee
+AND engagement AND review ) ) OR ( (employee AND engagement AND review ) ) OR
+( (labor AND engagement AND review ) ) OR ( (labor AND engagement AND review ))
+OR ( (staff AND engagement AND review ) ) OR ( (staff AND engagement AND review)
+) ) OR TI ( ( (employee AND engagement AND meta-analysis ) ) OR ( (employee AND
+engagement AND meta-analysis ) ) OR ( (labor AND engagement AND meta-analysis
+) ) OR ( (labor AND engagement AND meta-analysis )) OR ( (staff AND engagement
+AND meta-analysis ) ) OR ( (staff AND engagement AND meta-analysis) ) ) OR TI
+( ( (employee AND engagement AND influences ) ) OR ( (employee AND engagement
+
+
+--- Page 58 ---
+REVIEW OF THE EMPLOYEE RETENTION LITERATURE
+58
+AND influences ) ) OR ( (labor AND engagement AND influences ) ) OR ( (labor AND
+engagement AND influences )) OR ( (staff AND engagement AND influences ) ) OR (
+(staff AND engagement AND influences ) ) ) OR TI ( ( (employee AND engagement
+AND consequences ) ) OR ( (employee AND engagement AND consequences ) ) OR
+( (labor AND engagement AND consequences ) ) OR ( (labor AND engagement AND
+consequences )) OR ( (staff AND engagement AND consequences ) ) OR ( (staff AND en-
+gagement AND consequences )) ) OR TI ( ( (employee AND engagement AND process )
+) OR ( (employee AND engagement AND process ) ) OR ( (labor AND engagement AND
+process ) ) OR ( (labor AND engagement AND process )) OR ( (staff AND engagement
+AND process ) ) OR ( (staff AND engagement AND process )) ) OR TI ( ( (employee
+AND engagement AND forces ) ) OR ( (employee AND engagement AND forces ) ) OR
+( (labor AND engagement AND forces ) ) OR ( (labor AND engagement AND forces ))
+OR ( (staff AND engagement AND forces ) ) OR ( (staff AND engagement AND forces
+)) )

@@ -1,0 +1,1152 @@
+
+--- Page 1 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3933 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+Impact of human resource management practices on employee 
+retention: A systematic literature review. 
+ 
+1Abhijit Ghosh 
+Research Scholar- Le Cordon Bleu School of Hospitality & Tourism 
+GD Goenka University, Gurgaon, India 
+180040602005.abhijit@gdgu.org 
+2Prof. (Dr.) Sudipta Sen Gupta 
+Professor& Program Head- MBA, Le Cordon Bleu India Campus 
+School of Hospitality & Tourism, GD Goenka University, Gurgaon, India 
+sudiptasen.gupta@gdgu.org 
+ 
+ABSTRACT:  
+Employee retention is a critical issue faced by organizations across various sectors, making the 
+role of Human Resource Management (HRM) practices crucial in addressing this challenge. This 
+systematic literature review aims to explore the impact of HRM practices on employee retention 
+by synthesizing findings from multiple studies conducted over the last two decades. The review 
+analyzes key HRM strategies, including recruitment and selection, training and development, 
+compensation and benefits, performance management, and employee engagement. It also 
+examines how organizational culture, work-life balance initiatives, and career development 
+opportunities influence retention outcomes. The findings suggest that effective HRM practices 
+significantly contribute to higher employee retention rates by fostering job satisfaction, 
+organizational commitment, and loyalty. Notably, strategic recruitment and selection processes 
+are crucial in hiring individuals who align with the organization’s values and culture, while 
+comprehensive training and development programs enhance employees’ skill sets and career 
+prospects. Competitive compensation packages, alongside performance-based rewards, further 
+strengthen retention by addressing employees' financial and recognition needs. Moreover, 
+fostering a positive work environment through engagement initiatives and supportive leadership 
+is essential for maintaining workforce stability. However, the review also highlights that the 
+effectiveness of HRM practices varies depending on factors such as industry, employee 
+demographics, and organizational size. Thus, a one-size-fits-all approach may not be suitable. The 
+review concludes with recommendations for organizations to adopt a more tailored and holistic 
+approach to HRM, integrating both traditional and innovative strategies to retain talent effectively 
+in a dynamic business landscape. 
+ 
+Keywords: Human Resource Management (HRM), Employee Retention, E-HRM, Hospitality 
+Industry, Employee Performance, and HRM Practices 
+ 
+Introduction  
+Employee turnover is a significant challenge for organizations across various industries, with 
+profound implications for organizational performance, customer satisfaction, and overall 
+profitability. Turnover, which involves the voluntary or involuntary exit of employees from an 
+organization, disrupts operations and increases costs due to recruitment, training, and the loss of 
+institutional knowledge (Mondal, 2020). This issue is especially prevalent in labor-intensive 
+sectors such as hospitality, where human capital plays a vital role in service quality and customer 
+experience (Anwar & Abdullah, 2021). In the hospitality industry, employee turnover remains an 
+ongoing concern due to factors such as irregular working hours, high stress levels, and relatively 
+low wages (Chakraborty & Biswas, 2020). The industry's reliance on a skilled workforce to 
+maintain service standards means that turnover negatively affects both productivity and customer 
+perceptions of service quality (Mousa & Othman, 2020). High turnover rates also create instability 
+
+
+--- Page 2 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3934 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+in service delivery, leading to reduced efficiency and increased operational costs (Islam et al., 
+2024). These issues necessitate targeted strategies for retaining employees in a competitive and 
+dynamic industry. Human Resource Management (HRM) practices are widely recognized as 
+effective tools in addressing the challenges of employee turnover. By fostering a positive 
+organizational climate, improving job satisfaction, and promoting employee commitment, HRM 
+practices can play a pivotal role in retaining talent (Roy & Biswas, 2020). Key HRM practices 
+such as recruitment and selection, training and development, performance appraisals, and 
+compensation management have a direct influence on retention rates. Implementing these practices 
+strategically can help organizations create a stable, motivated workforce that is essential for 
+delivering high-quality service (Gupta & Sahu, 2021).  
+ 
+ 
+Despite the recognized importance of HRM practices in mitigating turnover, many organizations 
+in the hospitality industry struggle to implement these practices effectively. While research has 
+explored the broader impact of HRM on retention, there is a limited understanding of how specific 
+practices can be tailored to address the unique demands of the hospitality sector (Kadam, 2020). 
+Additionally, as the industry continues to evolve, it is crucial for organizations to continuously 
+assess and innovate their HRM strategies to retain talent in an increasingly competitive 
+environment (Sharma & Hans, 2022). This study aims to investigate the impact of HRM practices 
+on employee retention within the hospitality industry. The focus will be on examining how specific 
+HRM practices—such as recruitment and selection, training and development, performance 
+appraisals, and compensation management—can be used to reduce turnover rates and enhance 
+employee commitment. The study will provide insights into the effectiveness of these practices in 
+fostering long-term employee retention in a dynamic and customer-driven sector. 
+ 
+There is a need for more focused research on the specific HRM practices that influence employee 
+retention in the hospitality industry. Existing studies have often taken a broad approach, without 
+delving deeply into the practical application of HRM strategies in addressing turnover in specific 
+organizational contexts (Nair & Mathew, 2022). This study seeks to fill this gap by offering a more 
+detailed analysis of how tailored HRM practices can contribute to employee retention. The primary 
+objective of this research is to examine the influence of HRM practices on employee retention in 
+the hospitality industry. The study will specifically evaluate the role of recruitment and selection, 
+training and development, performance appraisals, and compensation management in reducing 
+turnover rates and enhancing employee satisfaction. The research will address the following 
+question: How do HRM practices influence employee retention in the hospitality industry? This 
+research will provide valuable insights for HR practitioners and managers in the hospitality sector, 
+offering evidence-based recommendations on HRM practices that can effectively reduce employee 
+turnover. Additionally, the findings will contribute to the academic literature on HRM and 
+employee retention, with implications for improving workforce stability in the hospitality industry.  
+ 
+ 
+The paper will be structured as follows: the introduction will outline the research problem and 
+objectives; the literature review will provide a synthesis of studies on HRM practices and 
+employee retention; the methodology section will describe the research design and data collection 
+methods; the results section will present the study's findings; and the discussion and conclusion 
+will explore the implications of these findings and offer recommendations for future research. 
+ 
+Methodology  
+The methodology of this systematic literature review (SLR) follows a detailed and comprehensive 
+approach, aligning with the PRISMA protocol, widely used for systematic reviews (Moher et al., 
+2015; Nyagadza, 2022). As per the SLR process, the purpose was to identify and evaluate existing 
+research related to HRM practices and employee retention. This methodology was adopted to 
+ensure fairness, rigor, and transparency, while summarizing relevant studies, highlighting gaps in 
+
+
+--- Page 3 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3935 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+the literature, and identifying potential areas for future research (Chaudhary et al., 2021; Tranfield 
+et al., 2003). The PRISMA flow diagram helped guide the process through four key phases: 
+identification, screening, eligibility, and inclusion (Moher et al., 2015). During the identification 
+phase, a search was conducted using multiple databases such as Web of Science (WoS), Scopus, 
+and EBSCOhost to gather relevant studies on HRM and employee retention. The WoS Core 
+Collection was chosen to ensure accuracy, as it is internationally recognized and widely used for 
+research analysis (Muhuri et al., 2019). The search was performed using combinations of keywords 
+like "HRM practices,""employee retention," and "hospitality industry" to ensure focus on the 
+targeted literature (Kraus et al., 2020). The screening phase involved revising the accessibility of 
+each publication found. For example, studies that did not meet the inclusion criteria, such as non-
+peer-reviewed articles or studies not relevant to the research question, were excluded (Zhou et al., 
+2019). Next, inclusion criteria were applied, focusing on peer-reviewed publications in English 
+and empirical studies related to HRM and employee retention, published between 2000 and 2023 
+(Chaudhary et al., 2021). After quality assessment and elimination of duplicate articles, a final 
+sample of studies was selected, allowing a thorough analysis and synthesis of the existing research 
+in this field. 
+ 
+Literature review  
+Employee Retention 
+Employee retention (ER) is a crucial issue for organizations worldwide, with top-level authorities 
+and managers constantly preoccupied with maintaining a proficient workforce amidst escalating 
+turnover rates. The evidence supporting the critical nature of this issue is abundant (Arthur, 1994; 
+Tayeb, 1997; Bautista& Cahigas, 2024; Budhwar & Mellahi, 2007; Buck & Watson, 2002; Kalia 
+et al.,  2024; Samuel & Chipunza, 2009; Debrah & Budhwar, 2004; Papa et al., 2020; Nayak et al., 
+2021). As organizations grapple with the challenge of retaining their best talent, the need for 
+effective human resource management (HRM) practices becomes increasingly apparent.  
+Employee retention is a process through which organizations encourage employees to remain with 
+them for an extended period (Griffeth & Hom, 1995). According to Singh and Dixit (2011), 
+employee retention encompasses various strategies and practices that help employees stay 
+committed to an institution over time. The scholarly discourse on employee retention dates back 
+to the 1900s, when researchers and psychologists began to explore the factors influencing 
+employees' job interest and opportunities (Rowland & Ferris, 1982). The challenge of low 
+retention is not a new issue; it has consistently been a concern for employers (Mathimaran & 
+Kumar, 2017). Human resources are invaluable assets for any organization (Bibi, Ahmad, & Majid, 
+2016). Ng’ethe, Iravo, and Namusonge (2012) emphasize the necessity of retaining employees, as 
+they significantly contribute to the organization's improved functioning and competitive 
+advantage. Akila (2012) highlighted the benefits of employee retention for all organizations. 
+Research indicates that replacing an experienced employee with a new one increases operational 
+costs due to the need for training and vacancy fulfillment (Dess & Shaw, 2001). Various scholars 
+have previously studied employee retention. Lynn (1997) argued that offering career development 
+opportunities aligned with organizational objectives and goals is essential for retaining employees. 
+Denton (1992) suggested that a good match between the organization and the employee facilitates 
+retention. Carney (1998) identified communication as a fundamental factor in retaining employees. 
+Tett and Meyer (1993) pointed out psychological factors as a primary reason for employees leaving 
+organizations. Mendonsa (1998) noted that benefits and rewards are crucial for achieving 
+competitive advantage and retaining employees. The importance of employee retention cannot be 
+overstated, as high turnover rates can lead to increased recruitment and training costs, loss of 
+organizational knowledge, and disruption of customer relationships (Arthur, 1994; Budhwar & 
+Mellahi, 2007). High employee retention rates are critical for organizational success for several 
+reasons: 
+
+
+--- Page 4 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3936 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+• Cost Savings: High turnover rates can be costly for organizations due to the expenses 
+associated with recruiting, hiring, and training new employees. According to the Society 
+for Human Resource Management (SHRM), the average cost per hire is approximately 
+$4,129 (SHRM, 2016). By retaining employees, organizations can reduce these costs and 
+allocate resources more efficiently. 
+• Organizational Knowledge: Retaining employees helps preserve institutional knowledge 
+and expertise. Long-term employees possess valuable insights into the organization's 
+operations, culture, and client relationships, which can be difficult to replace (Debrah & 
+Budhwar, 2004). 
+• Customer Relationships: Employees who stay with an organization for extended periods 
+are more likely to develop strong relationships with customers. These relationships are 
+crucial for customer satisfaction and loyalty, which can ultimately impact the organization's 
+bottom line (Buck & Watson, 2002). 
+• Employee Morale and Productivity: High turnover rates can negatively affect the morale 
+and productivity of remaining employees. When employees see their colleagues leaving 
+frequently, it can lead to decreased motivation and engagement. Retaining employees can 
+help maintain a positive work environment and enhance overall productivity (Samuel & 
+Chipunza, 2009). 
+ 
+Human resource management (HRM) practices  
+Human resource management (HRM) encompasses an organization's methods and practices for 
+hiring, training, and supervising employees (Wall & Wood, 2005). HR plays a significant role in 
+enhancing organizational effectiveness (Pfeffer, 1998; Gooderham et al., 2008; Gilal et al., 2019; 
+Alqudah et al., 2022; Than et al., 2023). Storey (1992) described HRM as having both hard and 
+soft dimensions. The hard dimensions include a 'situational contingent' method aimed at 
+maximizing organizational and employee performance by deploying a competent workforce. In 
+contrast, the soft dimensions involve a 'developmental humanism' strategy focusing on personnel 
+administration (Boxall, 1996). Legge (1995) has recommended using HRM's soft dimension to 
+increase employee motivation and improve their commitment to professional development. An 
+organization's human resources system comprises various but interconnected activities, functions, 
+and processes designed to attract, develop, and retain its human resources (Lado & Wilson, 1994; 
+Edgar & Geare, 2005; Guerci et al., 2016; Luu, 2023). Over the past three decades, HRM has 
+evolved significantly, transitioning from Personnel Management in most organizations (Daud, 
+2006). Numerous studies have underscored the importance of human resources in establishing a 
+competitive edge that determines an organization's success or failure (Gould-Williams, 2003).  
+ 
+HRM practices aim to increase employee happiness and organizational commitment (OC) (Ahmad 
+& Schroeder, 2003; Maxwell et al., 2004). These practices are crucial for boosting organizational 
+effectiveness and productivity (Petrescu & Simmons, 2008; Otoo, 2019; Le & Le, 2023). To better 
+understand the impact of HRM policies and practices on individuals and organizational outcomes, 
+many academics have conducted in-depth studies of HRM functions (Tracey, 2014). Key HRM 
+practices, including performance assessment, selection, remuneration, and development, have 
+been identified as significant in the contingency model of HRM associated with the Michigan 
+Business School (Fombrun et al., 1984; Hiltrop, 1996; Blom et al., 2020; Easa & Orra, 2021; 
+Garavan et al., 2023). Pfeffer (1994) highlighted that HRM is vital for attaining a competitive 
+edge. By integrating HRM with business strategy, organizations can fully leverage skilled workers. 
+The discipline of HRM has seen significant advancements over the past few years, with numerous 
+scholars and academics noting its role in improving both individual and organizational 
+performance (Ko & Smith-Walter, 2013; Hameed et al., 2020).  The study by Islam et al. (2022) 
+delves into the interplay between HR practices and millennial employee retention in Bangladesh's 
+tourism industry, highlighting the moderating role of the work environment. The researchers 
+
+
+--- Page 5 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3937 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+utilized non-probability judgemental sampling to gather data from 384 millennial employees and 
+analyzed it using partial least square-based structural equation modeling (PLS-SEM). Their 
+findings underscore the significant impact of HR practices such as compensation, training, and  
+development on employee retention, although employee participation in decision-making did not 
+show a significant relationship. Notably, the work environment was found to moderate the 
+relationship between compensation, training, and development, and retention. This study is unique 
+in its comprehensive examination of multiple HR variables, providing valuable insights for 
+managers aiming to enhance retention strategies in the tourism sector. To improve employee 
+retention, organizations need to design HRM practices that can reduce employee turnover 
+intentions. These practices must be strategic and comprehensive, addressing various aspects of the 
+employee experience to foster long-term commitment and satisfaction. While strategic HRM 
+practices are critical for employee retention, organizations may face several challenges in 
+implementing these practices effectively. These challenges include: 
+ 
+• Resource Constraints: Implementing comprehensive HRM practices requires significant 
+resources, including financial investment, time, and expertise. Organizations with limited 
+resources may struggle to develop and sustain effective HRM initiatives (Pfeffer, 1998; 
+Gooderham et al., 2008). 
+• Organizational Resistance: Resistance to change within the organization can hinder the 
+implementation of new HRM practices. Employees and managers may be resistant to 
+adopting new systems, processes, or behaviors, which can impede the success of retention 
+initiatives (Legge, 1995; Boxall, 1996). 
+• Global Workforce Management: Managing a diverse and geographically dispersed 
+workforce presents unique challenges for HRM. Organizations must navigate cultural 
+differences, varying labor laws, and diverse employee expectations to implement effective 
+retention strategies across global operations (Storey, 1992; Reiche, 2007). 
+• Measuring Effectiveness: Assessing the impact of HRM practices on employee retention 
+can be complex. Organizations need robust metrics and data analysis capabilities to 
+measure the effectiveness of their HRM initiatives and make data-driven decisions (Lado 
+& Wilson, 1994; Edgar & Geare, 2005). 
+ 
+In the context of heightened global economic interlinking and intensified competition, the quality 
+of a company's human resources has become a critical determinant of its ability to compete 
+effectively in the global market. Organizations that invest in strategic HRM practices to attract, 
+develop, and retain talent are better positioned to achieve competitive advantage and drive 
+organizational success. By addressing the factors influencing employee retention and 
+implementing comprehensive HRM strategies, organizations can enhance job satisfaction, 
+organizational commitment, and overall performance. As the global economy continues to evolve, 
+the importance of effective HRM practices in retaining valuable employees will only increase, 
+making it a key focus for organizational leaders and HR 
+ 
+HRM practices in the Hospitality Industry 
+The hospitality industry, encompassing hotels, restaurants, and other leisure and tourism services, 
+is known for its dynamic and customer-centric nature. HRM in this sector is crucial due to its direct 
+impact on service quality, customer satisfaction, and overall business performance. The Federation 
+of Hotel and Restaurant Associations of India (FHRAI) hotels in West Bengal serve as an 
+illustrative case study for understanding the intricate relationship between HRM practices and 
+employee retention. This section delves into the unique challenges faced by the hospitality industry 
+regarding HRM and the strategies employed to address these challenges. The hospitality industry 
+is characterized by a high degree of interaction between employees and customers, making the 
+role of HRM critical. Effective HRM practices in this industry not only enhance employee 
+
+
+--- Page 6 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3938 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+satisfaction and retention but also improve service quality and customer loyalty. In the context of 
+FHRAI hotels in West Bengal, HRM practices must be tailored to address the specific challenges 
+and demands of the industry.  The hospitality industry stands out for its unique operational 
+dynamics, which heavily influence its human resource management (HRM) practices. 
+Characterized by its labor-intensive nature, the sector relies significantly on human capital to 
+deliver service excellence, making employee performance pivotal to maintaining high service 
+standards. However, it grapples with notable challenges such as high turnover rates attributed to 
+long hours, seasonal demands, and the demanding nature of roles. 
+ 
+Central to effective HRM in hospitality is the industry's customer service orientation, where 
+frontline staff directly shapes customer experiences. This necessitates HR strategies that not only 
+attract but also retain talent capable of consistently delivering superior service. Diverse in its 
+workforce composition—comprising full-time, part-time, and seasonal employees from diverse 
+cultural and educational backgrounds—hospitality HRM must tailor practices to engage and 
+empower this varied workforce. By focusing on attracting and retaining skilled employees, 
+enhancing engagement through tailored initiatives, ensuring comprehensive training to improve 
+service quality, and leveraging HRM as a tool for sustaining competitive advantage, hospitality 
+organizations can navigate these challenges effectively. Thus, strategic HRM practices are not only 
+crucial for operational success but also pivotal in shaping the industry's ability to thrive amidst 
+dynamic market demands. 
+ 
+HRM practices and Employee Retention  
+The hospitality industry is known for its high employee turnover rates, which pose significant 
+challenges for organizations seeking to maintain a stable and effective workforce. This literature 
+review explores the relationship between human resource management practices (HRMP) and 
+employee retention (ER). Human resource management practices are essential for shaping the 
+work environment and influencing employee attitudes and behaviors. Various HRM practices have 
+been identified as pivotal in enhancing employee retention, including recruitment and selection, 
+training and development, performance appraisal, compensation, and career advancement 
+opportunities. Research highlights that effective HRM practices can lead to higher job satisfaction, 
+increased organizational commitment, and reduced turnover intentions (Rahman et al., 2017; 
+Munish & Agarwal, 2017). 
+ 
+Islam et al. (2024) explored the impact of HR practices on millennial employee retention within 
+the hospitality and tourism industry in Bangladesh, emphasizing the moderating role of the work 
+environment. Conducted using a non-probability judgmental sampling method, this study 
+surveyed 384 millennial employees and employed Partial Least Squares-Based Structural 
+Equation Modeling (PLS-SEM) for data analysis. The research identifies significant relationships 
+between several HR practices—such as compensation, training and development, job security, and 
+performance appraisal—and employee retention, although employee participation in decision-
+making did not show a significant impact. Notably, the work environment moderates the 
+relationship between compensation, training and development, and employee retention, 
+highlighting its importance in influencing HR practice effectiveness. This study is distinctive in 
+its comprehensive examination of five HR practices and their interaction with the work 
+environment, contributing new insights into HR management within the sector. The findings 
+emphasize the need for tourism managers to enhance HR practices and cultivate a supportive work 
+environment to effectively retain millennial employees. This research fills a gap in existing 
+literature by integrating multiple HR variables and their interaction with work environment factors. 
+Islam et al. (2024) investigated the impact of Green Human Resource Management (GHRM) 
+practices on the turnover intentions of millennial employees in the Malaysian hotel industry, with 
+a focus on the moderating role of the work environment. The study employs Partial Least Squares 
+
+
+--- Page 7 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3939 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+Structural Equation Modelling (PLS-SEM) to analyze data from 162 completed questionnaires out 
+of 200 distributed. The study evaluates various GHRM practices, including green recruitment and 
+selection, green training, green performance management, green involvement, and green rewards. 
+The results indicate that only green involvement and green pay and rewards significantly reduce 
+turnover intentions among millennial employees, while other GHRM practices do not directly 
+impact turnover intentions. Contrary to expectations, the study finds no moderating effect of the 
+work environment on the relationship between GHRM practices and turnover intention. This 
+research contributes to the understanding of how GHRM practices influence employee turnover in 
+the hotel industry and highlights the limited role of work environment factors. The study is noted 
+for being the first empirical examination of GHRM practices specifically in relation to millennial 
+turnover intentions within the hotel industry. 
+ 
+Hassanein et al. (2024) investigated the role of Green Human Resource Management (GHRM) 
+practices in enhancing employee retention within the UAE hotel industry, focusing on the 
+mediating effect of green innovation. This quantitative study surveyed 207 employees from five-
+star hotels and employed Partial Least Squares Structural Equation Modeling (PLS-SEM) to 
+analyze the data. The study highlights how GHRM practices, which include sustainable and eco-
+friendly HR initiatives such as recruitment, training, and performance management, can improve 
+employee retention by fostering a more environmentally conscious and supportive work 
+environment. Moreover, the research reveals that green innovation serves as a significant mediator 
+in the GHRM-employee retention relationship, suggesting that the integration of green practices 
+not only directly influences retention but also enhances the impact of GHRM practices through 
+innovative environmental initiatives. This study contributes to the literature by demonstrating how 
+GHRM can be strategically utilized to retain employees and improve organizational 
+competitiveness in the hotel sector. The findings emphasize the importance of implementing green 
+initiatives and leveraging them to create a positive impact on employee retention, offering valuable 
+insights for both practitioners and scholars in the field of sustainable HR management. 
+ 
+Chauhan and Guleria (2024) examined employee retention practices in the Indian hotel industry, 
+focusing on strategies to enhance employee loyalty and reduce attrition. Their research, presented 
+at the 3rd International Conference on Reinventing Business Practices, Start-ups and 
+Sustainability, utilizes secondary data from existing research papers and articles to identify key 
+challenges and effective retention strategies. The study highlights several factors impacting 
+employee retention, including recruitment and selection, training and development, work-life 
+balance, and reward and recognition. It underscores the importance of offering career development 
+opportunities, redesigning job roles to be more engaging, and improving work environments to 
+retain employees. The findings suggest that issues such as low salary, inadequate managerial 
+support, and poor work environments contribute significantly to high turnover rates. The study 
+advocates for the implementation of comprehensive employee retention policies and programs, 
+emphasizing that a supportive work environment and effective stress relief measures can improve 
+retention rates. Overall, the research provides valuable insights into the factors affecting employee 
+retention in the hospitality sector and offers practical recommendations for enhancing retention 
+strategies. 
+ 
+Rahman et al. (2024) investigated the motives behind employee turnover in the Malaysian hotel 
+industry, focusing on human resource management (HRM) practices that contribute to high 
+turnover intentions. Published in the AIP Conference Proceedings, this study employs secondary 
+data from a range of publications to analyze how various HRM practices influence employee 
+turnover. The researchers discuss several HRM practices, including compensation, performance 
+appraisal, training, recognition, information sharing, and competence development. The findings 
+reveal that inadequate HRM practices in these areas are linked to increased turnover intentions 
+
+
+--- Page 8 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3940 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+among employees in the hospitality sector. The study highlights the need for effective HRM 
+strategies to address and mitigate turnover issues, suggesting that improvements in compensation 
+structures, performance evaluations, and recognition programs can reduce turnover rates. The 
+research provides valuable insights for practitioners in the hotel industry, offering practical 
+recommendations to enhance HRM practices and retain employees. The authors also emphasize 
+the importance of addressing skill gaps and implementing comprehensive HRM solutions to better 
+manage turnover in the Malaysian context. 
+ 
+Adeyefa et al. (2023) explored the impact of Green Human Resource Management (GHRM) 
+practices on employee retention in the Nigerian hotel industry. The study uses a combination of 
+Structural Equation Modelling (SEM) and Relative Importance Index (RII) to assess the 
+effectiveness of various GHRM practices. The researchers distributed a structured questionnaire 
+to 460 low-level hotel employees with at least one year of experience in hotels implementing green 
+practices. Their analysis found that Green Recruitment and Selection (GRS) had the highest impact 
+on employee retention compared to other GHRM practices. SEM results indicated that while most 
+GHRM practices positively influenced retention, Green Performance Management (GPR) showed 
+a positive but statistically insignificant effect. This study introduces a novel approach by 
+combining SEM and RII to evaluate GHRM effectiveness, offering a robust analytical framework 
+that enhances understanding of how green practices influence employee retention. The findings 
+suggest that integrating GHRM practices can significantly improve retention rates in the hotel 
+sector, providing valuable insights for HR professionals and scholars. 
+ 
+Akpa, Mowaiye, Akinlabi, and Magaji (2022) explored the impact of Green Human Resource 
+Management (GHRM) practices and green work-life balance on employee retention in selected 
+hospitality firms in Lagos and Ogun States, Nigeria. The study addresses the challenges faced by 
+the Nigerian hospitality industry, including high employee turnover and low motivation, which are 
+attributed to issues such as inadequate GHRM practices and inflexible work conditions. Data were 
+collected through questionnaires and analyzed using regression analysis. The findings indicate that 
+GHRM practices and green work-life balance (including green performance management, green 
+employee relations, green disciplinary management, work-family balance, and work-health 
+balance) significantly positively influence employee retention. The study highlights the 
+importance of integrating GHRM practices and work-life balance initiatives to enhance employee 
+retention in the hospitality sector. 
+ 
+Khilnani and Nair (2022) investigated the determinants of employee turnover intentions in the 
+hospitality industry, focusing on the role of human resource practices. The study reviews existing 
+literature to analyze how HR practices such as recruitment and selection, training and 
+development, performance evaluation, and compensation benefits affect employees' intentions to 
+leave their jobs. The narrative review approach is used for a qualitative analysis of published 
+research, aiming to provide a clearer understanding of the relationship between HR practices and 
+employee turnover intentions. The findings underscore the critical role of effective HR practices 
+in reducing turnover intentions and enhancing employee retention in the hospitality sector. 
+ 
+Michael and Fotiadis (2022) explored employee turnover within the Gulf Cooperation Council's 
+hotel industry, an area with limited research. Using a qualitative approach, the study examines 
+turnover causes and strategies employed by hotels to mitigate this issue. The results highlight that 
+turnover reasons are influenced by both organizational and individual factors. Effective strategies 
+include fostering a positive work environment, offering transfer opportunities, focusing on talent 
+development, and utilizing exit interviews to understand why employees leave. The study 
+emphasizes that cultural differences, particularly among expatriate employees, significantly 
+impact turnover, influenced by variations in salary and benefits. Human resource professionals 
+
+
+--- Page 9 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3941 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+should consider both "social" and "economic" value when designing employee benefits to address 
+these challenges. 
+ 
+Islam, Hack-Polay, Haque, Rahman, and Hossain (2021) investigated the moderating role of 
+psychological empowerment on the relationship between Green Human Resource Management 
+(GHRM) practices and millennial employee retention in the hotel industry of Bangladesh. The 
+study focuses on several GHRM practices—green recruitment, green training, green performance 
+management, green reward, and green involvement—and their impact on employee retention. Data 
+was collected from 394 employees working in 3-star to 5-star hotels in Bangladesh, analyzed using 
+SmartPLS. The study finds that green reward and green training have significant positive effects 
+on millennial employee retention. Psychological empowerment is identified as a significant 
+moderator in the relationship between green training, green performance management, green 
+reward, and employee retention. The findings suggest that integrating GHRM practices with 
+psychological empowerment strategies can enhance millennial retention in the hotel industry, 
+helping to balance environmental sustainability with business objectives. 
+ 
+Santhanam, Kumar, Kumar, and Saha (2020) explored the impact of human resource management 
+(HRM) practices and work-life balance on employee turnover intentions within the Indian 
+hospitality industry. The study utilized responses from 271 frontline employees, analyzed using 
+partial least squares (PLS) path modeling. Findings reveal that positive perceptions of HRM 
+practices, such as training, career growth opportunities, and compensation, significantly reduce 
+turnover intentions. Furthermore, work-life balance plays a critical moderating role in this 
+relationship, enhancing the impact of HRM practices on employee retention. This research 
+underscores the importance of integrating effective HRM practices with robust work-life balance 
+strategies to mitigate turnover intentions, offering practical insights for improving employee 
+satisfaction and retention in the hospitality sector. 
+ 
+In the book chapter "HRM Practices and Employee Retention: The Moderating Effect of Work 
+Environment," Palwasha Bibi, Ashfaq Ahmad, and Abdul H. A. Majid (2018) explored the 
+relationship between HRM practices and employee retention, emphasizing the role of the work 
+environment as a moderating factor. This chapter is part of the edited volume Applying Partial 
+Least Squares in Tourism and Hospitality Research, edited by F. Ali, S.M. Rasoolimanesh, and C. 
+Cobanoglu, and published by Emerald Publishing Limited.The authors investigate how various 
+HRM practices impact employee retention and analyze how the work environment influences this 
+relationship. By using Partial Least Squares (PLS) methodology, they provide insights into the 
+dynamics between HRM practices and retention, considering the moderating effect of the work 
+environment. The chapter is particularly relevant for understanding the complex interplay between 
+organizational practices and employee retention within the context of tourism and hospitality 
+sectors. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+--- Page 10 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3942 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+Table 1 - Study of HRM Practices and Their Impact on Employee Outcomes 
+ 
+ 
+ 
+
+
+--- Page 11 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3943 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+ 
+ 
+ 
+
+
+--- Page 12 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3944 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+ 
+  
+
+
+--- Page 13 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3945 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+Findings  
+Recent research on Human Resource Management (HRM) and employee retention within the 
+hospitality sector reveals both consistent themes and notable differences in findings. A central 
+theme across studies is the importance of effective HR practices in promoting employee retention. 
+Key HR practices such as competitive compensation, robust training programs, and job security 
+are consistently linked to higher retention rates (Islam et al., 2024; Bibi, Ahmad, & Majid, 2018). 
+These practices contribute to a stable work environment, which is crucial for enhancing employee 
+loyalty and reducing turnover. Notably, the supportive work environment often acts as a significant 
+moderator, amplifying the positive impact of these HR practices on retention (Islam et al., 2024; 
+Bibi, Ahmad, & Majid, 2018). In contrast, research into Green HRM (GHRM) practices highlights 
+a different aspect of HRM's impact on employee retention. Green HRM practices, particularly 
+those involving green pay and green involvement, have been shown to reduce turnover intentions 
+in certain contexts, such as Malaysian hotels (Islam et al., 2024). However, other green practices, 
+like green training, have shown limited effectiveness in some studies, and the role of the work 
+environment as a moderator in this context is less clear (Islam et al., 2024; Hassanein et al., 2024). 
+This suggests that while GHRM can positively influence retention, its effectiveness may vary 
+depending on the specific practices implemented and the contextual factors at play. Additionally, 
+the impact of inadequate HRM practices on turnover is a significant concern. Poorly managed HR 
+practices related to compensation, performance management, and recognition are associated with 
+higher turnover rates, underscoring the need for effective management in these areas (Rahman et 
+al., 2024). Conversely, adequate HR practices, such as those related to recruitment, training, work-
+life balance, and recognition, are critical in reducing attrition and fostering employee loyalty 
+(Chauhan & Guleria, 2024; Khilnani & Nair, 2022). Psychological empowerment is another key 
+factor influencing employee retention. Studies demonstrate that psychological empowerment 
+enhances the effectiveness of Green HRM practices by making employees feel valued and 
+recognized (Islam, Hack-Polay, Haque, Rahman, & Hossain, 2021). This empowerment,  
+ 
+combined with green recruitment and selection practices, significantly improves retention 
+(Adeyefa et al., 2023; Akpa et al., 2022). Research also highlights the role of a positive work 
+environment in reducing turnover. Creating a supportive and engaging work environment, 
+addressing both organizational and individual factors, and conducting effective exit interviews are 
+strategies found to be effective in reducing employee turnover (Michael & Fotiadis, 2022; 
+Santhanam et al., 2020). The findings across these studies emphasize the critical role of both 
+general HR practices and specific interventions, such as Green HRM and psychological 
+empowerment, in enhancing employee retention. While effective HRM practices and a supportive 
+work environment are universally important, the varying impacts of specific practices and 
+contextual factors suggest the need for tailored HR strategies. Organizations should consider both 
+general and specific factors influencing employee retention to develop effective HR strategies in 
+diverse hospitality contexts. 
+ 
+Discussion 
+The systematic review of literature on the impact of Human Resource Management (HRM) 
+practices on employee retention reveals a nuanced understanding of how various HRM strategies 
+influence employee retention across different sectors, particularly within the hospitality industry. 
+This discussion synthesizes the key findings from the reviewed studies, highlighting the 
+overarching themes, implications for practice, and areas requiring further research. The review 
+underscores the critical role of HRM practices in enhancing employee retention. Studies 
+consistently show that effective HRM practices, such as competitive compensation, 
+comprehensive training programs, and job security, are strongly associated with increased 
+employee retention. These practices contribute to a positive work environment, which significantly 
+moderates their impact on retention. For example, Islam et al. (2024) demonstrate that 
+
+
+--- Page 14 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3946 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+compensation and job security positively influence millennial retention, with the work 
+environment enhancing these effects. Similarly, Bibi, Ahmad, and Majid (2018) emphasize that a 
+supportive work environment amplifies the positive impact of HRM practices on employee 
+retention. The integration of Green HRM practices presents a distinct dimension of HRM's impact 
+on retention. Green HRM practices, such as green pay and green involvement, are found to reduce 
+turnover intentions, particularly in the context of Malaysian hotels (Islam et al., 2024). However, 
+the effectiveness of other green practices, such as green training, is less pronounced, and the role 
+of the work environment as a moderator is inconsistent (Hassanein et al., 2024). This indicates that 
+while Green HRM can enhance retention, its success is contingent on the specific practices 
+implemented and the contextual factors at play. Psychological empowerment emerges as a 
+significant factor in enhancing the impact of HRM practices, especially Green HRM, on employee 
+retention. Studies such as those by Islam, Hack-Polay, Haque, Rahman, and Hossain (2021) reveal 
+that psychological empowerment not only positively affects retention but also strengthens the 
+effectiveness of Green HRM practices. This highlights the importance of ensuring that employees 
+feel valued and recognized, which can be achieved through psychological empowerment 
+strategies. The review also identifies the detrimental effects of inadequate HRM practices on 
+employee retention. Poorly managed practices related to compensation, performance management, 
+and recognition are linked to higher turnover rates (Rahman et al., 2024). This finding underscores 
+the necessity for organizations to address deficiencies in these areas to mitigate turnover and 
+improve overall employee retention. Effective HRM practices are complemented by other 
+retention strategies, such as work-life balance and recognition. Studies highlight that 
+comprehensive strategies, including effective recruitment, training, work-life balance, and 
+recognition, are critical for reducing attrition and enhancing employee loyalty (Chauhan & 
+Guleria, 2024; Khilnani & Nair, 2022). The combination of positive HRM practices with a 
+supportive work environment is essential for creating an engaging workplace that reduces turnover 
+intentions (Santhanam et al., 2020). 
+ 
+Conclusion  
+This systematic review of literature on the impact of Human Resource Management (HRM) 
+practices on employee retention provides a comprehensive understanding of how various HRM 
+strategies influence employee retention across different sectors, particularly within the hospitality 
+industry. The analysis reveals that effective HRM practices, such as competitive compensation, 
+comprehensive training, and job security, are consistently associated with improved employee 
+retention. A supportive work environment plays a critical moderating role in enhancing the 
+effectiveness of these HRM practices, underscoring the need for organizations to foster a positive 
+work atmosphere to maximize retention outcomes. The review also highlights the emerging 
+significance of Green HRM practices, such as green pay and green involvement, in reducing 
+turnover intentions. However, the impact of these practices is influenced by specific contextual 
+factors, and the role of the work environment as a moderator varies. Additionally, psychological 
+empowerment is identified as a crucial factor that amplifies the positive effects of HRM and Green 
+HRM practices on retention, emphasizing the importance of making employees feel valued and 
+recognized. The review further identifies the negative impact of inadequate HRM practices, such 
+as poor compensation management and ineffective performance management, on turnover rates. 
+This highlights the necessity for organizations to address these deficiencies to prevent high 
+turnover and enhance overall employee retention. Key retention strategies, including effective 
+recruitment, work-life balance, and recognition, complement HRM practices and contribute to 
+reducing attrition and fostering employee loyalty. The combination of these strategies with a 
+supportive work environment is essential for creating an engaging workplace that mitigates 
+turnover intentions. The findings from this review emphasize that while effective HRM practices 
+are universally important for improving employee retention, their impact is moderated by factors 
+such as the work environment, green HRM practices, and psychological empowerment. 
+
+
+--- Page 15 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3947 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+Organizations should adopt a holistic approach that integrates these elements to develop tailored 
+HR strategies that address both general and specific factors influencing employee retention. Future 
+research should continue to explore the effectiveness of HRM practices in diverse contexts and 
+industries, investigate the detailed role of psychological empowerment, and examine the interplay 
+between Green HRM and retention to provide further insights into enhancing workforce stability 
+and engagement. 
+ 
+Implications for Practice and Further Research 
+The findings of this review offer valuable insights for HR practitioners aiming to improve 
+employee retention. Organizations should focus on implementing effective HRM practices, 
+enhancing the work environment, and integrating green HRM and psychological empowerment 
+strategies. However, the variability in the impact of specific HRM practices and contextual factors 
+highlights the need for tailored HR strategies. Future research should explore the effectiveness of 
+specific HRM practices in different contexts and industries, investigate the role of psychological 
+empowerment in greater detail, and examine the interplay between Green HRM practices and 
+employee retention. The systematic review of literature emphasizes that while effective HRM 
+practices are universally important for improving employee retention, their impact is moderated 
+by factors such as the work environment, green HRM practices, and psychological empowerment. 
+A comprehensive approach that considers these variables can enhance HR strategies and contribute 
+to a more stable and engaged workforce. 
+ 
+References  
+1 Adeyefa, A. E., Adedipe, A., Adebayo, I. N., & Adesuyan, A. J. (2023). Influence of Green 
+Human Resource Management Practices on Employee Retention in the Hotel Industry. 
+African Journalof Hospitality, Tourism and Leisure. ISSN: 2223-814X February 2023, Vol 
+12, 1, pp. 114-13 
+2 Ahmad, S., and Schroeder, R. G. (2003). The impact of human resource management 
+practices 
+on 
+operational 
+performance: 
+recognizing 
+country 
+and 
+industry 
+differences. Journal of operations Management, 21(1), 19-43. 
+3 Akila, R. (2012). A study on employee retention among executives at BGR Energy systems 
+LTD, Chennai. International Journal of Marketing, Financial Services & Management 
+Research, 1(9), 18–32. 
+4 Akpa, V. O., Mowaiye, B., Akinlabi, B. H., & Magaji, N. (2022). Effect of green human 
+resource management practices and green work life balance on employee retention in 
+selected hospitality firms in Lagos and Ogun States, Nigeria. European Journal of Social 
+Sciences Studies, 5(4). https://doi.org/10.5281/zenodo.7092466 
+5 Alqudah, I. H., Carballo-Penela, A., and Ruzo-Sanmartín, E. (2022). High-performance 
+human resource management practices and readiness for change: An integrative model 
+including affective commitment, employees’ performance, and the moderating role of 
+hierarchy culture. European Research on Management and Business Economics, 28(1), 
+100177. 
+6 Arthur, J. (1994). Effects of human resource systems on manufacturing performance and 
+turnover. Academy of Management Journal, 37(3), 670-687. 
+7 Bautista, P. Z. N., & Cahigas, M. M. L. (2024). Exploring employee retention among 
+Generation Z engineers in the Philippines using machine learning techniques. 
+Sustainability, 16(12), 5207. https://doi.org/10.3390/su16125207 
+8 Bibi, P., Ahmad, A., & Majid, A. H. A. (2018). The Impact of Training and Development 
+and Supervisors Support on Employees Retention in Academic Institutions in Pakistan: 
+The Moderating Role of the Work Environment. Gadjah Mada International Journal of 
+Business, 20(1), 113–131.  
+
+
+--- Page 16 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3948 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+9 Bibi, P., Ahmad, A., & Majid, A.H.A. (2018). HRM Practices and Employee Retention: 
+The Moderating Effect of Work Environment. In F. Ali, S.M. Rasoolimanesh, & C. 
+Cobanoglu (Eds.), Applying Partial Least Squares in Tourism and Hospitality Research 
+(pp. 129-152). Emerald Publishing Limited. https://doi.org/10.1108/978-1-78756-699-
+620181007 
+10 Blom, R., Kruyen, P. M., Van der Heijden, B. I., and Van Thiel, S. (2020). One HRM fits 
+all? A meta-analysis of the effects of HRM practices in the public, semipublic, and private 
+sector. Review of Public Personnel Administration, 40(1), 3-35. 
+11 Boxall, P. (1996). The strategic HRM debate and the resource‐based view of the 
+firm. Human resource management journal, 6(3), 59-75. 
+12 Buck, J., and Watson, J. (2002). Retaining staff employees: The relationship between 
+human resources management strategies and organizational commitment. Innovative 
+Higher Education, 26(3), 175-193. 
+13 Budhwar, P., and Mellahi, K. (2007). Introduction: Human resource management in the 
+Middle East. The International Journal of Human Resource Management, 18(1), 2-10. 
+14 Chakraborty, D., & Biswas, W. (2020). Articulating the value of human resource planning 
+(HRP) activities in augmenting organizational performance toward a sustained competitive 
+firm. Journal of Asia Business Studies, 14(1), 62-90. 
+15 Chaudhary S, Dhir A, Ferraris A, Bertoldi B (2021) Trust and reputation in family 
+businesses: a systematic literature review of past achievements and future promises. J Bus 
+Res 137:143–161 
+16 Chauhan, C., & Guleria, S. (2024). Employee Retention Practices in Indian Hotel Industry. 
+In Proceedings of the 3rd International Conference on Reinventing Business Practices, 
+Start-ups and Sustainability (ICRBSS 2023). https://doi.org/10.2991/978-94-6463-374-
+0_6 
+17 Debrah, M., and Budhwar, P. (2004). Human resource management in developing 
+countries. London: Routledge. 
+18 Denton, D. K. (1992). Recruitment, retention, and employee relations: Field-tested 
+strategies for the ‘90s. Praeger Pub Text. 
+19 Dess, G. D. & Shaw, J. D. (2001). Voluntary turnover, social, capital, & organizational 
+performance, Academy of Management Review, 26(3), 446–456. 
+20 Easa, N. F., and Orra, H. E. (2021). HRM practices and innovation: An empirical 
+systematic review. International Journal of Disruptive Innovation in Government, 1(1), 
+15-35. 
+21 Edgar, F. & Geare, A. (2005), "HRM practice and employee attitudes: different measures 
+– different results", Personnel Review, 34 (5), pp. 534-549.  Easa, N. F., & Orra, H. E. 
+(2021). HRM practices and innovation: An empirical systematic review. International 
+Journal of Disruptive Innovation in Government, 1(1), 15-35. 
+22 Fombrun, C, Tichy, N. M. and Devanna, M. A. (1984). Strategic Human Resource 
+Management, New York: John Wiley and Sons. 
+23 Garavan, T., Ullah, I., O'Brien, F., Darcy, C., Wisetsri, W., Afshan, G., and Mughal, Y. H. 
+(2023). Employee perceptions of individual green HRM practices and voluntary green 
+work behaviour: a signalling theory perspective. Asia Pacific Journal of Human 
+Resources, 61(1), 32-56. 
+24 Gilal, F. G., Ashraf, Z., Gilal, N. G., Gilal, R. G., and Channa, N. A. (2019). Promoting 
+environmental performance through green human resource management practices in higher 
+education institutions: A moderated mediation model. Corporate Social Responsibility and 
+Environmental Management, 26(6), 1579-1590. 
+25 Gooderham, P., Parry, E., and Ringdal, K. (2008). The impact of bundles of strategic human 
+resource management practices on the performance of European firms. The International 
+Journal of Human Resource Management, 19(11), 2041-2056. 
+
+
+--- Page 17 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3949 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+26 Griffeth, R. W., & Hom, P. W. (1995). The employee turnover process. Research in 
+Personnel and Human Resources Management, 13(3), 245–293. 
+27 Guerci, M., Longoni, A., and Luzzini, D. (2016). Translating stakeholder pressures into 
+environmental performance–the mediating role of green HRM practices. The International 
+Journal of Human Resource Management, 27(2), 262-289. 
+28 Gupta, V., & Sahu, G. (2021). Reviving the Indian hospitality industry after the COVID-
+19 pandemic: The role of innovation in training. Worldwide Hospitality and Tourism 
+Themes, 13(5), 599–609. 
+29 Hameed, Z., Khan, I. U., Islam, T., Sheikh, Z., and Naeem, R. M. (2020). Do green HRM 
+practices influence employees' environmental performance?. International Journal of 
+Manpower. 41 (7), pp. 1061-1079. https://doi.org/10.1108/IJM-08-2019-0407 
+30 Hassanein, F., Daouk, A., Yassine, D., Bou Zakhem, N., Elsayed, R., & Saleh, A. (2024). 
+Green Human Resource Management and Employee Retention in the Hotel Industry of 
+UAE: The Mediating Effect of Green Innovation. Sustainability, 16(11), 4668. 
+https://doi.org/10.3390/su16114668 
+31 Hiltrop, J. M. (1996). A framework for diagnosing human resource management 
+practices. European Management Journal, 14(3), 243-254. 
+32 Islam, M. A., Hack-Polay, D., Haque, A., Rahman, M., & Hossain, M. S. (2021). 
+Moderating role of psychological empowerment on the relationship between green HRM 
+practices and millennial employee retention in the hotel industry of Bangladesh. Business 
+Strategy and Development. https://doi.org/10.1002/bsd2.180 
+33 Islam, M., Jantan, A. H., Hossain, M. S., & others. (2024). Green Human Resource 
+Management (GHRM) Practices and Millennial Employees’ Turnover Intentions in 
+Tourism Industry in Malaysia: Moderating Role of Work Environment. Journal of 
+Hospitality and Tourism Management, 24(4). https://doi.org/10.1177/0972150920907000 
+34 Islam, M.A., Hack-Polay, D., Rahman, M., Hosen, M., Hunt, A., & Shafique, S. (2024). 
+Work environment, HR practices and millennial employee retention in hospitality and 
+tourism in Bangladesh. International Journal of Emerging Markets, 19(4), 846-867. 
+https://doi.org/10.1108/IJOEM-06-2021-0859 
+35 Kadam, S. (2020). Policy and practice of human resource management in the Indian public 
+health system at district level and its effects on health workers (Doctoral dissertation, 
+Liverpool School of Tropical Medicine). 
+36 Kalia, P., Singla, M. and Kaushal, R. (2024), "Human resource management practices and 
+employee retention in the Indian textile industry", International Journal of Productivity and 
+Performance Management, 73.1196-121. https://doi.org/10.1108/IJPPM-01-2022-0057 
+37 Khilnani, L., & Nair, M. (2022). Employee turnover intentions and human resource 
+practices in the hospitality industry. Journal of Management & Entrepreneurship, 16(1), 
+55-68. 
+38 Ko, J., & Smith-Walter, A. (2013). The relationship between HRM practices and 
+organizational performance in the public sector: Focusing on mediating roles of work 
+attitudes. International Review of Public Administration, 18(3), 209-231. 
+39 Kraus S, Breier M, Dasí-Rodríguez S (2020) The art of crafting: a systematic literature 
+review in entrepreneurship research. Int Entrep Manag J 16(3):1023–1042 
+40 Lado, A. A., and Wilson, M. C. (1994). Human resource systems and sustained competitive 
+advantage: A competency-based perspective. Academy of management review, 19(4), 699-
+727. 
+41 Legge, K. (1995) Human resource management: Rhetorics and Realities, London, 
+Macmillan. 
+42 Luu, T. T. (2023). Can green creativity be fostered? Unfolding the roles of perceived green 
+human resource management practices, dual mediation paths, and perceived 
+
+
+--- Page 18 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3950 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+environmentally-specific authentic leadership. The International Journal of Human 
+Resource Management, 34(6), 1246-1273. 
+43 Lynn, J. (1997). Hard to hold: Conquer the tight labor market by retaining valuable 
+workers. Entrepreneur, 34(6), 56–62 
+44 Mathimaran, K. B., & Kumar, A. A., (2017). Employee retention strategies: An empirical 
+research. Global Journal of Management and Business Research, 17(1), 17–19. 
+45 Maxwell, G., Watson, S. and Quail, S. (2004) ‘Quality service in the international hotel 
+sector: a catalyst for strategic human resource development?’, Journal of European 
+Industrial Training, Vol. 28, Nos. 2/3/4, pp.159–182. 
+46 Mendonsa, R. (1998). Keeping who you want to keep: Retaining the best people. 
+Supervision, 59, 10–12 
+47 Michael, N., & Fotiadis, A. (2022). Employee turnover: The hotel industry perspective. 
+Journal 
+of 
+Tourism, 
+Heritage 
+& 
+Services 
+Marketing, 
+8(1), 
+38-47. 
+https://doi.org/10.5281/zenodo.6583698 
+48 Moher D, Shamserr L, Clarke M et al (2015) Preferred reporting items for systematic 
+review and metanalysis protocols (PRISMA-P) 2015 statement. Syst Rev 4:1. 
+https://doi.org/10.1186/2046-4053-4-1 
+49 Mondal, 
+H. 
+(2020). 
+Human 
+Resource 
+Management 
+and 
+Its 
+Aspects 
+in 
+Libraries. Brainwave: A Multidisciplinary Journal, 1(2), 134-141 
+50 Mousa, S. K., & Othman, M. (2020). The impact of green human resource management 
+practices on sustainable performance in healthcare organisations: A conceptual framework. 
+Journal of Cleaner Production, 243, 118595. 
+51 Muhuri PK, Shukla AK, Abraham A (2019) Industry 4.0: a bibliometric analysis and 
+detailed overview. Eng Appl Artif Intell 78:218–235 
+52 Munish, & Agarwal, R. (2017). Employee engagement and retention: A review of the 
+literature. International Journal of BRIC Business Research (IJBBR), 6(1 
+53 Nair, S., & Mathew, J. (2022). Relationship between job stress, employee engagement, and 
+job satisfaction: A study based on women managers in 4- and 5-star hotels in India. 
+Business Perspectives and Research, 22785337221107770. 
+54 Nayak, S., Jena, D., and Patnaik, S. (2021). Mediation framework connecting knowledge 
+contract, psychological contract, employee retention, and employee satisfaction: An 
+empirical study. International Journal of Engineering Business Management, 13, 
+18479790211004007. 
+55 Ng’ethe, J. M., Iravo, M. E., & Namusonge, G. S. (2012). Determinants of academic staff 
+retention in public universities in Kenya: Empirical review. International Journal of 
+Humanities and Social Science, 2(13), 205–212. 
+56 Nyagadza B (2022) Sustainable digital transformation for ambidextrous digital frms: a 
+systematic literature review and future research directions. Sustain Technol 
+Entrepreneurship 7:100020 
+57 Otoo, F.N.K. (2019), "Human resource management (HRM) practices and organizational 
+performance: The mediating role of employee competencies", Employee Relations, Vol. 41 
+No. 5, pp. 949-970. https://doi.org/10.1108/ER-02-2018-0053 
+58 Papa, A., Dezi, L., Gregori, G. L., Mueller, J., and Miglietta, N. (2020). Improving 
+innovation performance through knowledge acquisition: the moderating role of employee 
+retention 
+and human resource management 
+practices. Journal of 
+Knowledge 
+Management, 24(3), 589-605. 
+59 Pfeffer, J. (1994). Competitive Advantage Through People: Unleashing the Power of the 
+Workforce. Boston, MA: Harvard Business School Press. 
+60 Pfeffer, J. (1998). The human equation: building profits by putting people first. Boston: 
+Harvard Business School Press. 
+
+
+--- Page 19 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3951 
+European Economic Letters 
+ISSN 2323-5233 
+Vol 15, Issue 1 (2025) 
+http://eelet.org.uk 
+61 Rahman, et al. (2017). Employees retention strategy on quality of work life (QWL) 
+dimensions of private commercial banks in Bangladesh. Pertanika Journal of Social 
+Sciences and Humanities, 25(2), 647-662 
+62 Rahman, H. M., Jayashree, S., Malarvizhi, C. A. N., & Subramaniam, S. S. (2024). Motives 
+behind employee turnover from the perspective of hotel industry human resource practices. 
+AIP Conference Proceedings, 3122, 080016. https://doi.org/10.1063/5.0215986 
+63 Raymond, M. (1989). Adapting to technology and competition: A new industrial relations 
+system for the 21st century. California Management Review, 31(2), 9-27. 
+64 Reiche, S. (2007). The effect of international staffing practices on subsidiary staff retention 
+in multinational corporations. The International Journal of Human Resource Management, 
+18(4), 523-536. 
+65 Rowland, K. M., & Ferris, G. R. (1982). Personnel management. Boston, MA: Allyn and 
+Bacon. 
+66 Roy, N. C., & Biswas, D. (2020). Management of human resources in Indian tea industry: 
+With special reference to North Bengal region. 
+67 Samuel, M., and Chipunza, C. (2009). Employee retention and turnover: Using 
+motivational variables as a panacea. African Journal of Business, 3(8), 410- 415 
+68 Santhanam, N., Kumar, J. R., Kumar, V., & Saha, R. (2020). Employee turnover intention 
+in the milieu of human resource management practices: Moderating role of work-life 
+balance. International Journal of Business Innovation and Research, 24(1), 57-75. 
+https://doi.org/10.1504/IJBIR.2021.111979 
+69 Sharma, V. N., & Hans, A. (2022). A study to reconnoiter the dynamics of talent 
+management procedures at hotels in Jharkhand. International Journal of New Practices in 
+Management and Engineering, 11(01), 41–46. 
+70 SHRM. (2016). 2016 Human Capital Benchmarking Report.  
+71 Singh, S., & Dixit, P. P. (2011). Employee retention: The art of keeping the people who 
+keep you in business. VSRD International Journal of Business & Management Research, 
+1(7), 441–448 
+72 Storey, J. (1992). Developments in the management of human resources: An analytical 
+review. Blackwell. 
+73 Tayeb, M. (1997). Islamic revival in Asia and human resource management. Employee 
+Relations 19(4), 352-364. 
+74 Tett, R. P., & Meyer, J. P. (1993). Job satisfaction, organizational commitment, turnover 
+intention, and turnover: Path analyses based on meta analytic findings. Journal of 
+Personality and Psychology, 46, 259–293 
+75 Than, S. T., Le, P. B., Le, T. P., & Nguyen, D. T. N. (2023). Stimulating product and process 
+innovation through HRM practices: the mediating effect of knowledge management 
+capability. In Evidence-based HRM: a Global Forum for Empirical Scholarship, 11, (1), 
+pp. 85-102.  
+76 Tracey, J. B. (2014). A review of human resources management research: The past 10 years 
+and implications for moving forward. International Journal of Contemporary Hospitality 
+Management, 26(5), 679-705. 
+77 Tranfeld D, Denyer D, Smart P (2003) Towards a methodology for developing evidence-
+informed management knowledge by means of systematic review. Br J Manag 14(3):207–
+222 
+78 Wall, T. D., and Wood, S. J. (2005). The romance of human resource management and 
+business performance, and the case for big science. Human relations, 58(4), 429-462. 
+79 Zhou W, Chen J, Huang Y (2019) Co-citation analysis and burst detection on fnancial 
+Bubbles with scientometrics approach. Econ Res-Ekonomska Istraživanja 32(1):2310–
+2328. 
+ 

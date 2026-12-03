@@ -1,0 +1,2219 @@
+
+--- Page 1 ---
+Received: 1 May 2020
+Accepted: 14 March 2022
+DOI: 10.1111/ijmr.12294
+O R I G I NA L A RT I C L E
+A century of labour turnover research: A systematic
+literature review
+Ester Ellen Trees Bolt1
+Jonathan Winterton2
+Kenneth Cafferkey3
+1Department of Management, Taylor’s
+University, Subang Jaya 47500, Selangor,
+Malaysia
+2Leeds University Business School,
+University of Leeds, Leeds LS2 9JT, UK
+3Department of Management, Sunway
+University, Petaling Jaya 46150, Selangor,
+Malaysia
+Correspondence
+Jonathan Winterton, Leeds University
+Business School, University of Leeds,
+Leeds LS2 9JT, UK.
+Email: J.C.Winterton@leeds.ac.uk
+Abstract
+Labour turnover has been an important research topic in social science over
+the past century, involving disciplines such as human resource management,
+industrial relations, organizational behaviour, individual and organizational psy-
+chology, economics and health sciences. This paper presents a systematic lit-
+erature review of voluntary labour turnover, providing an in-depth analysis of
+1375 labour turnover studies published up to July 2019 in 142 academic journals
+listed in the Chartered Association of Business Schools Academic Journal Guide
+2018. The analysis of theoretical and empirical labour turnover studies reveals:
+(1) distinctive foci in the development of labour turnover research over the past
+hundred years; (2) relative lack of attention to testing specific labour turnover
+theories; (3) a prevailing quantitative approach to identifying antecedents of
+labour turnover; (4) increased reliance on turnover intention as a proxy for actual
+turnover. This paper highlights these trends over time, providing insight into
+problematic areas from theoretical, methodological and empirical points of view.
+We suggest avenues for a more productive route to coherent theoretical, method-
+ological and empirical development of labour turnover research.
+INTRODUCTION
+Voluntary employee turnover (hereafter turnover) is as old
+as employment itself, but as a subject of academic inquiry
+has existed for just over a century (Diemer, 1917; Fisher,
+1917). Competition for skilled employees and episodic
+labour market shortages coupled with skills mismatches
+necessitate better understanding of turnover (WEF, 2020).
+Continued interest in turnover in recent decades is unsur-
+prising given the consequences for organizations’ human
+capital (Dess & Shaw, 2001) and organizational perfor-
+A free Teaching and Learning Guide to accompany this article is avail-
+able at: http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1468-2370/
+homepage/teaching___learning_guides.htm
+This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the
+original work is properly cited.
+© 2022 The Authors. International Journal of Management Reviews published by British Academy of Management and John Wiley & Sons Ltd.
+mance (Park & Shaw, 2013). For individual employees,
+turnover is often emotionally stressful (Klotz & Bolino,
+2016), with financial and other consequences. Individuals
+who leave organizations risk losing contact with former
+colleagues (Boswell et al., 2005) and employment benefits
+like health insurance (Vardaman et al., 2008). Given these
+consequences, there have been calls for further research
+to enhance understanding of the causes and consequences
+(Hom et al., 2017). Recent research shows potentially pos-
+itive outcomes of turnover, for example from ‘boomerang’
+employees, where returnees share their experiences of hav-
+ing worked elsewhere (Shipp et al., 2014; Swider et al.,
+2017).
+Turnover has attracted the attention of practition-
+ers, policy makers and academics, but remains in some
+Int J Manag Rev. 2022;24:555–576.
+wileyonlinelibrary.com/journal/ijmr
+555
+
+
+--- Page 2 ---
+556
+BOLT et al.
+respects an enigma, despite continuing efforts to advance
+theory. The first major theory of turnover was proposed
+by March and Simon (1958), who suggested that ease of
+movement and desirability of movement were central con-
+cepts to explain how organizational and individual factors
+contribute to the ‘stay or leave’ decision of an employee.
+After 60 years, turnover researchers are still largely preoc-
+cupied with identifying new antecedents to turnover, pay-
+ing less attention to calls to advance understanding of the
+phenomenon itself (Hom et al., 2017).
+Considering the volume of literature, authors of reviews
+have chosen strategically to focus on specific aspects of
+turnover using meta-analyses and narrative techniques.
+Meta-analyses revealed antecedents to turnover but pro-
+vided limited advancement in conceptualizing turnover
+(Jiang et al., 2012; Rubenstein et al., 2018). Narrative
+turnover reviews (Holtom et al., 2008; Hom et al., 2017;
+Morrell et al., 2001; Porter & Steers, 1973; Winterton, 2004)
+summarized turnover theories, but rarely reported criteria
+for including literature as proposed by Pickering and Byrne
+(2014). Other reviews focused on a limited number of jour-
+nals (Allen et al., 2014) or only considered actual turnover
+(Rubenstein et al., 2018).
+Three streams of literature, based on different depen-
+dent variables, are delineated as follows: first, on actual
+turnover, ‘the voluntary cessation of membership of an
+organization by an employee of that organization’ (Morrell
+et al., 2001, p. 220); second, on turnover intention, ‘the con-
+scious and deliberate willingness of an employee to leave
+an organization’ (Tett & Meyer, 1993, p. 262); and third, on
+labour retention, an ‘employee’s desire to stay’ (Chiu et al.,
+2002, p. 407). Even though they are related, there is little
+interaction between these three streams, resulting in a frag-
+mented body of knowledge.
+The dominant paradigm of traditional turnover theories
+has resulted in increased understanding of ‘what’ causes
+turnover (Price, 1977), as well as insights into ‘how’ the
+process evolves (Mobley, 1977). Turnover is often expressed
+in aggregate percentages, thereby losing important qual-
+itative nuances, despite empirical evidence of differences
+between high and low performers (Sturman et al., 2012),
+stayers and job seekers (Woo & Allen, 2014), stayers and
+leavers (Hom et al., 2012). Less attention has been paid to
+turnover rates of groups of employees of different strate-
+gic value (Lepak & Snell, 2002), despite calls to consider
+the roles of leavers (Dalton et al., 1982; Jackofsky, 1984).
+Recent theory has addressed the depletion of human cap-
+ital and ‘how often’ employees leave organizations (Call
+et al., 2015), but few studies have considered this empiri-
+cally. Turnover has been studied in a wide range of con-
+texts, which is a strength for building theory but also a chal-
+lenge for comparison and transfer.
+Using a structured approach, we provide a comprehen-
+sive overview of the state of knowledge of turnover, first
+identifying broad patterns, then mapping developments in
+theory and advances in methodology. A systematic review
+was chosen because it is open to replication, transpar-
+ent about data acquisition and analysis, and has explana-
+tory power to provide clear conclusions and directions for
+future research (Denyer & Tranfield, 2009; Pickering &
+Byrne, 2014).
+This review systematically charts the three streams
+of turnover research noted above historically. Previous
+reviews advanced understanding but were less compre-
+hensive by design. Hom et al. (2017) focused on the Jour-
+nal of Applied Psychology; Holtom et al. (2008) covered
+research of the preceding 50 years; whereas Allen et al.
+(2014) provided a content analysis of the theory and meth-
+ods in turnover research spanning 52 years.
+The contribution of this paper is that it builds on and
+extends previous reviews by including both empirical and
+theoretical articles, as well as studies on labour retention
+and turnover intention, which fell out of scope in some
+reviews (Allen et al., 2014; Rubenstein et al., 2018). In doing
+so, we provide some original insights into the evolution
+of turnover research, tracing the origins and development
+of ideas and anticipating the suggestions of Rojon et al.
+(2021, p. 208) ‘to offer critical and conceptual synthesis’.
+Hom et al. (2017) provide an excellent narrative assess-
+ment, whereas Allen et al. (2014) offer a more quantitative
+assessment addressing analytical understanding and the
+transition of turnover research in the previous century. Our
+review combines both approaches and is the most compre-
+hensive review of turnover literature in Chartered Associ-
+ation of Business Schools (CABS) journals, covering 1375
+articles.
+After summarizing the method employed in this review,
+an overview is provided of the broad characteristics of arti-
+cles, such as their number and focus, journal category and
+geographic origin. We then analyse conceptual and empiri-
+cal articles to plot the evolution of turnover research, com-
+paring studies of actual turnover and turnover intention.
+We summarize the key findings, propose ways of advanc-
+ing theory and research methodologies, and identify impli-
+cations for practice.
+METHODOLOGY EMPLOYED IN THIS
+REVIEW
+Systematic literature reviews are increasingly used in man-
+agement and social science (Denyer & Tranfield, 2009;
+Macpherson & Jones, 2010; Thomas & Tee, 2021). For
+this review, the 15-steps method developed by Pickering
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 3 ---
+A CENTURY OF LABOUR TURNOVER RESEARCH
+557
+F I G U R E 1
+Systematic literature review process. Source: Derived from Pickering and Byrne (2014)
+and Byrne (2014) was adapted and applied, as shown in
+Figure 1.
+Steps 1–4. Step 1 established the overall topic for the
+review to be labour turnover, with studies using turnover
+as their outcome variable. Step 2 established the focus
+and interest of the review to explore broad characteristics
+of articles on turnover, as well as theories and methods
+used. Step 3, that is, locating articles on labour turnover,
+focused on the keyword ‘turnover’. Articles on involuntary
+turnover were excluded because involuntary and volun-
+tary turnover are distinct concepts (Morrell et al., 2001).
+Step 4 involved identifying and searching databases. To
+build a comprehensive database, we set the search bound-
+ary as articles in academic journals in the CABS Academic
+Journal Guide (AJG) (Chartered Association of Business
+Schools, 2018) in the following categories: general man-
+agement, ethics, gender and social responsibility; human
+resource management and employment studies; organiza-
+tion studies; psychology (general); and psychology (orga-
+nizational). A search in title and keywords was conducted
+using the electronic databases SCOPUS, Business Source
+Complete, JSTOR, ScienceDirect and Wiley, and included
+articles published up to July 2019.
+In SCOPUS, the Boolean string “[TITLE (‘Turnover’)]
+OR [AUTHKEY (‘Turnover’)] AND [EXACTSRCTITLE
+(‘Academy of Management Journal’)]” was entered in the
+search field. This procedure was repeated for each journal
+identified and yielded an initial total of 3385 articles. For
+each journal, articles were extracted from the database pro-
+viding the highest number of hits. This was decided after
+a comparison of duplicates for journals with over 100 hits.
+The search yielded a total of 1773 journal articles.
+Steps 5–9. Step 5 involved reading the title and abstract of
+each article to establish relevance for inclusion. The main
+inclusion criterion was that the article had to focus on
+actual turnover, turnover intention or labour retention as
+the dependent variable, excluding other kinds of turnover
+(such as financial or sales turnover), which eliminated 356
+articles. Articles not published in English, book reviews,
+duplicates, articles developing a scale and errata were also
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 4 ---
+558
+BOLT et al.
+F I G U R E 2
+The foci of turnover research [Colour figure can be viewed at wileyonlinelibrary.com]
+excluded, leaving a total of 1417 articles for full-text assess-
+ment. Step 6 involved the development of a database in
+which all citations were stored in an Excel spreadsheet
+(Rashman et al., 2009), with multiple data analysis sheets
+for coding purposes. Articles were imported into Atlas.TI
+(Friese et al., 2018) qualitative data analysis software to
+facilitate a structured way of organizing and reading arti-
+cles. Categories and subcategories were identified concur-
+rently with reading and analysing articles. Step 7 involved
+coding articles in tranches of 10% of the total, followed
+by meetings of co-authors to discuss discrepancies. Dur-
+ing Step 8, another 42 articles were excluded for being out
+of scope, leaving 1375 articles. In Step 9, all articles were
+read and assessed, concurrently checking and revising cat-
+egories.
+Steps 10–15. The number of articles included, that is,
+1375, far exceeds the suggestion of around 300 by Picker-
+ing and Byrne (2014), but this is not unusual for turnover
+reviews (Allen et al., 2014) and our aim was a compre-
+hensive review. The final data extraction sheets were used
+to evaluate key results, identify shortcomings and sug-
+gest areas for further research. A bibliography of articles
+included can be obtained from the authors upon request.
+FINDINGS
+This section presents an overview of our findings from
+the systematic literature review. Figure 2 shows the num-
+ber of articles published over time. In total, 1375 articles
+are included, comprising 1235 empirical articles, 39 meta-
+analyses, 27 literature reviews, 57 conceptual articles and
+17 methodological reviews.
+Figure 2 confirms that turnover is a relatively mature
+field of research but also a field that has attracted increased
+interest over the past two decades. While the increase
+in articles appears continuous, the number of turnover
+publications declined after the 2008 financial and eco-
+nomic crises, discussed below. Empirical studies using
+actual turnover as the dependent variable have increased
+steadily but less than those using turnover intention,
+which account for 66% (n = 605) of studies published since
+2001, compared with 22% (n = 60) up to and including
+2000. Research on retention has increased sporadically but
+to a lesser extent than research on turnover intention and
+actual turnover. The scattered but increasing number of
+meta-analyses, literature reviews, conceptual articles and
+methodological reviews also attests to increased interest in
+labour turnover research.
+A Google Scholar citation analysis (August 2020)
+revealed the most cited article was Huselid (1995) on
+the impact of human resource management practices on
+turnover and other organizational outcomes, with almost
+13 000 citations. Two articles on organizational commit-
+ment were the next most highly cited (Porter et al., 1974:
+around 10 000 citations; Meyer et al., 2002: almost 9000
+citations).
+In terms of CABS categories, over one-third (37%) of
+articles were published in the AJG category of psychol-
+ogy (organizational); followed by human resource man-
+agement and employment studies (30%); general man-
+agement, ethics, gender and social responsibility (22%);
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 5 ---
+A CENTURY OF LABOUR TURNOVER RESEARCH
+559
+organization studies (8%); and psychology (general) (3%).
+Almost half (44%) of the articles included in this review
+were published in journals in CABS category 4* (9%) and
+4 (35%); followed by category 3 (23%); category 2 (21%);
+and category 1 (12%). Two-thirds (67%) of articles were pub-
+lished in journals of category 3 and above, which is indica-
+tive of the perceived importance of turnover.
+The journals with the highest number of articles
+included are: Journal of Applied Psychology (n = 131); The
+International Journal of Human Resource Management (n
+= 118); Journal of Vocational Behavior (n = 72); Human
+Relations (n = 59); Academy of Management Journal (n =
+57); Personnel Review (n = 45); Journal of Management (n =
+41); and Human Resource Management (USA) (n = 40). A
+list of journals included, with the corresponding number
+of articles from each, is shown in Appendix 1.
+The geographical distribution of authors of the 1375 pub-
+lications covers 63 countries, with the majority from the
+United States (50%), followed by Canada (5%), China (5%),
+the United Kingdom (4%), Australia (4%) and The Nether-
+lands (3%). Empirical studies (n = 1235) were more often
+published in North America, involving only American
+authors (42%), compared with articles published outside
+North America, involving non-American authors (38%). Of
+the empirical studies outside North America, 10% involved
+American authors, and 7% of studies failed to identify loca-
+tion. Most articles involve authors in the same country
+(82%), with international collaboration rarely extending
+beyond two countries. Other articles, including literature
+reviews, conceptual articles and methodological reviews,
+have been overwhelmingly from North America (86%).
+Empirical articles (n = 1235) were reviewed by each
+author to identify dependent variables, independent vari-
+ables, industries and occupations, geographical location
+of the study, underpinning theory and perceptions of
+turnover. The dependent variable used was turnover
+intention in 53% of empirical studies, actual turnover
+in 44% and labour retention in 3% of studies. A sin-
+gle dependent variable was involved in 69% of stud-
+ies, whereas 31% investigated multiple dependent vari-
+ables. Since 2001, turnover intention has been employed
+more than actual turnover, yet most turnover theories
+were developed with actual turnover as the outcome, so
+empirical research has become less aligned with theory
+developed to explain actual turnover behaviour (Allen
+et al., 2014).
+We analysed the independent variables of empirical
+studies from direct effects stated in hypotheses using the
+categories of a recent meta-analysis (Rubenstein et al.,
+2018). Like Allen et al. (2014), we found that most studies
+only test direct effects, but we also analysed variables inves-
+tigated over 25-year intervals. Figure 3 shows that most
+studies involved factors related to the person–context inter-
+face (22%); followed by traditional job attitudes (18%), orga-
+nizational context (17%), aspects of the job (13%), individual
+attributes (11%), external labour market (5%), attitudinal
+withdrawal (5%), personal conditions (5%) and work with-
+drawal behaviour (4%). Since 2001 there has been increased
+interest in variables comprising the person–context inter-
+face, organizational context and traditional job attitudes.
+Hom et al. (2017) described how turnover research devel-
+oped over time, and this review reveals the extent to which
+there has been a shift in antecedents under investigation.
+In terms of sector and occupational focus, most empir-
+ical studies (64%, n = 790) focused on a single sector,
+but one-third (36%) involved several or did not specify
+the sector. Of single-sector studies, healthcare was most
+prevalent (19%), followed by manufacturing (18%), services
+(17%), finance (11%), retail (8%), education (7%), informa-
+tion technology (6%), military (5%), hospitality (5%), trans-
+portation (2%), construction (1%) and energy (1%), with
+the remainder in sports and agriculture. Interest moved
+from manufacturing (1900–1975) to a wider range of sec-
+tors from 1976. Since 2001, most of the 527 empirical stud-
+ies were conducted in services (19%, n = 98), followed by
+healthcare (18%, n = 95) then manufacturing (14%, n =
+76), with the remainder in a wide range of sectors. The
+changing sector focus reflects economic restructuring with
+the decline of manufacturing and growth of services, but
+also demonstrates that turnover is an issue affecting most
+sectors, even if average turnover rates vary substantially
+across economies. What constitutes unacceptably high lev-
+els of turnover is very context-specific: hotels are known
+to experience annual turnover of more than 200% (Cheng
+& Brown, 1998) and clothing manufacture 27% on aver-
+age (Taplin et al., 2003); levels that would be considered
+unmanageable in a knowledge-intensive sector (Shankar
+& Ghosh, 2013). Hospitals have been the focus of substan-
+tial research, probably because of the high costs of training
+nurses. In terms of occupation, 25% of the studies focused
+on specific occupations, whereas 75% included employees
+from several occupations.
+The analysis of geographical distribution showed most
+empirical studies were conducted in North America (47%),
+followed by Asia (24%) then Europe (20%). Figure 4 shows
+the geography of turnover articles over successive 25-year
+intervals. The increase in turnover articles from Asia and
+Europe is noteworthy. In the United States, of those stud-
+ies indicating a sector (n = 396), 20% were in healthcare,
+16% in the service sector, 15% in manufacturing and 11% in
+finance. Similarly, in Europe, among the studies indicating
+a sector (n = 121), 29% were in healthcare and mostly in the
+United Kingdom and The Netherlands, 19% were in manu-
+facturing and mostly in the United Kingdom, and 16% were
+in services and mostly in Norway. In Asia, of the sector
+studies (n = 171), 23% were in manufacturing, mostly in
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 6 ---
+560
+BOLT et al.
+F I G U R E 3
+Labour turnover antecedents in empirical studies by 25-year intervals (%). Source: Categories from Rubenstein et al. (2018)
+[Colour figure can be viewed at wileyonlinelibrary.com]
+F I G U R E 4
+Locus of empirical studies by continent over 25-year intervals (%) [Colour figure can be viewed at wileyonlinelibrary.com]
+China, and 21% in services, mostly in India, South Korea
+and China. In Oceania, of studies citing a sector (n = 33),
+30% were in services, 24% in healthcare and 15% in manu-
+facturing, mostly undertaken in Australia. In Africa, of the
+sector studies (n = 22), 15% were in manufacturing and 15%
+in finance, mostly in South Africa.
+The underpinning theories of empirical studies could be
+ascertained from the abstract for 20% of studies, but for
+the remainder, purpose, hypotheses and argument were
+explored in the full text. About 64% of studies referred
+to a specific theory and on average two theories were
+involved. Social exchange theory (Blau, 1964) was used most
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 7 ---
+A CENTURY OF LABOUR TURNOVER RESEARCH
+561
+often, followed by conservation of resources theory (Hob-
+foll, 1989), social identity theory (Tajfel & Turner, 1986),
+job-demands resources theory (Demerouti et al., 2001),
+equity theory (Adams, 1965), organizational support the-
+ory (Eisenberger et al., 1986), leader–member exchange the-
+ory (Dansereau et al., 1975), human capital theory (Becker,
+1964), self-determination theory (Gagné & Deci, 2005),
+expectancy theory (Vroom, 1964) and the theory of reasoned
+action/behaviour (Fishbein & Ajzen, 1975). Over the whole
+period, there is no clear association between the use of the-
+ory and journal category (CABS AJG). The highest pro-
+portion of articles employing theory is in journals of cat-
+egory 3 (71%) compared with category 2 (67%), category 4
+(60%), category 1 (58%) and category 4* (51%). However,
+for articles published since 2010, the utility of theory has
+improved significantly, with almost 79% using a theory.
+Since 2010, the highest proportion of articles employing
+theory is in journals in category 4* (96%), followed by cat-
+egory 3 (80%), category 2 (77%), category 4 (75%) and cate-
+gory 1 (68%).
+The idea that ‘not all turnover is bad’ (Holtom et al.,
+2005, p. 338) has been echoed by others (Allen et al., 2010;
+Hom et al., 2020) and some have noted positive outcomes
+for individuals and organizations (Dalton et al., 1982; Mob-
+ley, 1982; Price, 1977). Considering perceptions of turnover,
+each empirical study was coded on whether the perception
+of turnover was predominantly negative, predominantly
+positive, discussed both positive and negative aspects, or
+was neutral. Most empirical articles (60%) took a neutral
+perspective, 33% viewed turnover in negative terms, 7%
+addressed both aspects, whereas fewer than 1% had a posi-
+tive perspective. For the periods 1976–2000 and 2001–2019,
+most studies had a neutral perception of turnover (56% and
+70%, respectively), followed by a predominantly negative
+perception (16% and 37%, respectively). The predominance
+of negative over positive perceptions of turnover, and the
+increase in negative views since 2001, is surprising given
+empirical evidence that turnover is not inherently ‘bad’
+(Dalton & Todor, 1979; Swider et al., 2017).
+The foci of turnover research
+The changing foci of turnover research, as shown in
+Figure 2, were identified through a chronological assess-
+ment hinging upon pivotal advances in theory. Unsurpris-
+ingly, the evolution of turnover research has been neither
+linear nor entirely sequential. What is distinctive about
+this review is that the periods identified relate to the arrival
+and emergence of key ideas, which sometimes overlap one
+another like tectonic plates. For ease of representation,
+however, fixed periods of 25 years are distinguished as fol-
+lows: (1) the individual (1901–1925); (2) waning of inter-
+est in labour turnover (1926–1950); (3) satisfaction and the
+external labour market (1951–1975); (4) reconceptualizing
+turnover (1976–2000); (5) intention, retention and collective
+turnover (2001–2019). The focus of this review is on arti-
+cles published in CABS-listed journals, but we have also
+included, where relevant, books that we regard as seminal
+works.
+Period 1: The individual (1901–1925)
+Research into turnover began once its cost to organiza-
+tions was recognized. The earliest books (Colvin, 1919;
+Emmet, 1919) were published around the same time as the
+first articles on turnover in academic journals (Diemer,
+1917; Fisher, 1917). This interest was probably driven by
+unprecedented levels of turnover in US manufacturing
+before the First World War. Colvin (1919) reported turnover
+as high as 600% in some Detroit plants in 1912 and 1913.
+Emmet (1919) mentioned the Special Committee on Labor
+Turnover convened at the Rochester (NY) National Con-
+vention of Employment Managers in 1918. The turnover
+crisis was associated with fragmentation of work involv-
+ing deskilling and reduced training time: ‘we took away
+all the interesting parts of the work and made the men
+into attachments to machines, demanding in many cases
+that they follow exact motions laid down by others, in per-
+forming their daily tasks’ (Colvin, 1919, p. 7). No direct
+reference was made to Taylor (1911), but the description
+of separating conception from execution and dehumaniz-
+ing work resonates with analyses of Taylorism (Braverman,
+1974). War demands exacerbated the situation and work-
+ers were rapidly trained as operators of a single machine,
+rather than on the whole range of engineering tools like
+machinists trained through traditional apprenticeships.
+This deskilling facilitated operator movement by reducing
+ties to a particular employer and made them more disposed
+to leave unrewarding work.
+Early empirical turnover research was concerned with
+identifying individual characteristics associated with
+turnover, for example through mental alertness tests
+(Snow, 1923) and evaluating social status (Bills, 1925). The
+books by Colvin (1919) and Emmet (1919) were followed
+by others exploring turnover (Brissenden & Frankel, 1921,
+1922; Fish, 1922; Slichter, 1919) and were accompanied by
+more journal articles.
+Period 2: Waning of interest in labour turnover
+(1926–1950)
+From 1923, turnover in US manufacturing fell substan-
+tially, inevitably reaching far lower levels with the onset
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 8 ---
+562
+BOLT et al.
+of the Great Depression, which explains the waning of
+academic interest at that time. The publication of books
+on turnover follows the business cycle, which is logical
+because turnover is likely to be more prevalent and dis-
+ruptive during economic booms when labour markets are
+tight. Turnover increased again during the Second World
+War, sparking renewed interest through the ensuing period
+of relative economic stability, as evidenced by empiri-
+cal work focusing on the visual ability of the employee
+(Kephart, 1948), weighted application blank tests (Mosel &
+Wade 1951) and intelligence tests (Kriedt & Gadel, 1953). In
+this way, researchers aimed to predict and control future
+costs associated with turnover.
+Period 3: Satisfaction and the external labour
+market (1951–1975)
+The first attempt to develop a theory of turnover based on
+factors other than individual attributes came in the book
+Organizations (March & Simon, 1958, p. 99). This pivotal
+theory moved the focus of turnover studies by including
+labour market conditions, representing job opportunities
+(Farris, 1971) and individual conditions, notably job satis-
+faction (Hulin, 1968), as factors influencing turnover deci-
+sions; factors that endured in many subsequent turnover
+models. This shift, perhaps a function of the tight labour
+markets of the post-war boom, involved recognizing that
+turnover decisions could best be explained by a combina-
+tion of individual, organizational and external labour mar-
+ket conditions rather than by single factors in isolation.
+During this period, attention also turned to measurement
+issues. Van der Merwe and Miller (1971) reviewed how
+turnover is measured and critiqued the approach of simply
+looking at overall turnover rates, arguing the need to dis-
+tinguish controllable turnover and uncontrollable turnover.
+Price (1975) raised fundamental issues of understanding,
+defining and measuring turnover. The most highly cited
+article during this period is on job satisfaction (Porter et al.,
+1974, almost 10 000 citations).
+Period 4: Reconceptualizing turnover
+(1976–2000)
+Price’s (1977) book was a seminal work on turnover
+because it systematically analysed evidence of corre-
+lates, determinants and intervening variables, develop-
+ing a comprehensive causal model of turnover, for the
+first time bringing together determinants separately estab-
+lished by economists, psychologists and sociologists, set-
+ting a research agenda for the following decades. Price
+and Mueller (1981a,b) tested this model and the interven-
+ing nature of job satisfaction and intention to stay in their
+study of turnover among nurses. Simultaneously, Mob-
+ley (1977) developed a turnover process model designed to
+explain how individuals arrive at turnover decisions.
+Dalton et al. (1981) challenged prevailing perceptions by
+suggesting that turnover can be either functional or dys-
+functional, both to organizations and to individuals. Jack-
+ofsky (1984) considered functionality or dysfunctionality
+of turnover based on employee performance, noting the
+ambiguity of previous empirical studies exploring job per-
+formance and turnover. Proposing a U-shaped relation-
+ship, Jackofsky (1984) argued that employees with low per-
+formance were likely to be managed out or leave during
+the induction crisis, recognizing that they cannot make the
+grade, whereas high performers would experience greater
+ease of movement because they have higher competence
+to offer to prospective employers. The influence of these
+key works has been recognized by turnover experts (Hom
+et al., 2020) and is evident from citations (e.g. Mobley, 1977,
+around 3500 citations; Price, 1977, around 2000 citations).
+As interest in turnover increased, researchers began
+identifying and testing variables to explain turnover in dif-
+ferent organizational contexts, which we characterize fol-
+lowing Harney and Dundon (2006, p. 50) as an ‘open sys-
+tems’ approach. The expansion of variables was triggered
+by the process and content model (Mobley et al., 1979),
+which included job-related, external, moderating and pro-
+cess variables prior to turnover behaviour. Mobley’s (1982)
+book recognized that turnover could have positive effects,
+depending upon which individuals are leaving, proposing
+a more sophisticated analysis of the effects of turnover,
+and arguing that ‘the effective management of turnover
+requires a diagnostic-evaluative perspective’ (Mobley, 1982,
+p. 137). The unfolding model of turnover (Lee & Mitchell,
+1994) proposed that turnover can be caused by shocks lead-
+ing to different paths, some of which emerge unexpect-
+edly, so cannot be foreseen by individuals and organiza-
+tions. Few empirical studies have tested the propositions
+of the unfolding model of turnover (Morrell et al., 2008),
+and results on its utility are mixed. Donnelly and Quirin
+(2006) found 84% of their sample in the proposed turnover
+paths, whereas Niederman et al. (2007) found only 12%.
+The influence of these models is also evident from citation
+rates, with Lee and Mitchell (1994) and Mobley (1977) each
+having over 2000 citations.
+Period 5: Intention, retention and collective
+turnover (2001–2019)
+After decades of research on turnover, ambiguities in con-
+cepts and models led to calls for the development of a new
+theory (Morell et al., 2001). The period is characterized by
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 9 ---
+A CENTURY OF LABOUR TURNOVER RESEARCH
+563
+three changes in turnover research: an increasing amount
+of empirical research on turnover intention as a dependent
+variable; a shift from focusing on turnover to retention; and
+a consideration of collective turnover.
+Most conceptual articles treat intention to quit as a
+precursor to actual turnover, suggesting they are related
+but separate constructs (Lee et al., 1999; Mobley et al.,
+1979; Porter & Steers, 1973; Price & Mueller, 1981b; Tett
+& Meyer, 1993), potentially with different explanatory
+antecedents (Kirschenbaum & Weisberg, 1990; Winterton,
+2004). The increasing predominance of turnover intention
+as a proxy for actual turnover is therefore surprising, given
+that turnover intention does not necessarily lead to actual
+turnover behaviour (Purl et al., 2016).
+With a shift of focus from turnover to retention, Mitchell
+et al. (2001) developed job embeddedness theory, aiming
+to predict why employees stay in an organization based
+on their fit, links and sacrifice within the organization
+and their community. Job embeddedness theory (Mitchell
+et al., 2001) has become very influential, with over 3000
+citations in only two decades, and this review found it to
+be the most empirically tested of all turnover theories.
+The antecedents of turnover have mostly been investi-
+gated at the individual level and largely in isolation (Grif-
+feth et al., 2000). Recent research has considered out-
+comes when groups of employees leave an organization,
+which can be more damaging to the stock of human cap-
+ital (Glebbeek & Bax, 2004). Empirical studies on collec-
+tive turnover are evidenced by meta-analyses (Hancock
+et al., 2013, 2017; Heavey et al., 2013; Park & Shaw, 2013).
+Collective turnover theories have been developed that rec-
+ognize the need to include group-level factors, includ-
+ing contagion effects, leading to multiple quits (Nyberg &
+Ployhart, 2013). Collective turnover theory emphasizes the
+loss of human capital associated with collective departure
+of employees, thereby offering a better understanding of
+organizational impact.
+Table 1 shows the evolution of turnover research across
+the five periods.
+THE EVOLUTION OF THEORETICAL
+DEVELOPMENTS
+March and Simon (1958) offered the first ‘explicit, formal
+and systematic conceptual analysis of the withdrawal pro-
+cess’ (Hom et al., 2020, p. 72). March and Simon (1958)
+proposed a general theory of motivation, whereby the bal-
+ance between an organization’s inducements and individ-
+ual employees’ contributions is related to perceptions of
+both the desirability and ease of leaving the organization.
+Although few studies directly tested this theory, its influ-
+ence on subsequent turnover theory was pervasive and
+persistent, to the extent that Lee and Mitchell (1994) sug-
+gested it hampered the development of subsequent con-
+ceptual models. It was 15 years before Porter and Steers
+(1973) introduced the concept of met expectations, propos-
+ing that unmet expectations lead to job dissatisfaction and
+subsequently turnover. Alternative job opportunities were
+not considered, yet these might explain why some individ-
+uals experiencing unmet expectations and job dissatisfac-
+tion do not leave.
+Mobley (1977) explored the relationship between job dis-
+satisfaction and turnover, postulating a 10-step process
+with a series of intermediate linkages, each stage involving
+a decision that can arrest the process. Mobley’s (1977) work
+proved pivotal and ‘inspired subsequent theoretical elab-
+orations or refinements’ (Hom et al., 2020, p. 78). Those
+refinements addressed, inter alia: factors influencing job
+satisfaction (Mobley et al., 1979); different ways the inter-
+mediate linkages operate (Hom & Griffeth, 1991); differ-
+ent routes to turnover (Lee & Mitchell, 1994); and the final
+stages of quitting (Steers & Mowday, 1981).
+Another approach came from an entirely different
+source, starting with the causal model by Price (1977, pp.
+66–91), developed from a codification review of previous
+turnover research and subsequently refined (Price & Blue-
+dorn, 1980; Price & Mueller, 1981a,b, 1986). Hom et al.
+(2020, p. 82) argued Price’s (1977) ‘causal determinants are
+empirically well grounded’, although rigorous systematic
+testing of the Price–Mueller models failed to explain vari-
+ance in turnover as effectively as competing models by
+Hom et al. (1984) and Mobley (1977). Two distinctive the-
+oretical approaches thereafter developed in parallel, one
+involving Price and colleagues at Iowa and the other a
+network involving Griffeth, Hom and Mobley, the former
+based on structural determinants and the latter on pro-
+cesses of turnover.
+Further refinements (Mobley et al., 1979) and theoreti-
+cal models (Muchinsky & Morrow, 1980) more explicitly
+included the role of economic conditions. Economic con-
+ditions influence the extent to which individual and orga-
+nizational factors are conducive to turnover behaviour,
+a buoyant economy offering a more permissive context.
+Apart from these two models, economic factors have
+not been as prominent in turnover models as individual
+and job characteristics, despite substantial evidence that
+turnover is strongly procyclical (Carillo-Tudela & Coles,
+2016). The business cycle could explain the dip in publica-
+tions between 2011 and 2016 evident in Figure 2, as a lagged
+effect of higher US unemployment between 2009 and 2014.
+After Mobley et al. (1979), subsequent models focused
+on the role of job commitment in turnover (Farrell & Rus-
+bult, 1981) and emphasized the dynamics of the with-
+drawal process (Sheridan & Abelson, 1983). The cusp
+catastrophe model (Sheridan & Abelson, 1983) explicitly
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 10 ---
+564
+BOLT et al.
+TA B L E 1
+Summary of the five chronological periods
+Duration
+1901–1925
+1926–1950
+1951–1975
+1976–2000
+2001–2019
+Key papers
+Fisher (1917)
+Diemer (1917)
+Kephart (1948)
+Mosel and Wade (1951)
+March and Simon (1958)
+Van der Merwe and Miller
+(1971)
+Porter and Steers (1973)
+Price (1975)
+Mobley (1977)
+Price (1977)
+Dalton et al. (1981)
+Jackofsky (1984)
+Lee and Mitchell (1994)
+Mitchell et al. (2001)
+Hom et al. (2012)
+Nyberg and Ployhart (2013)
+Hom et al. (2017)
+Key antecedents
+Individual attributes
+Individual attributes
+Organizational context
+Traditional job attitudes
+Person–context interface
+Key construct
+e.g. mental alertness
+e.g. visual ability
+e.g. working conditions
+e.g. job satisfaction
+e.g. leader and supervisory
+relationships
+Key continent
+North America
+North America
+North America
+North America
+North America
+Key sector
+Finance and
+manufacturing
+Manufacturing
+Manufacturing
+Healthcare
+Healthcare
+Key sector focus
+Single
+Single
+Single
+Single
+Single
+Key occupation
+Specified and not
+specified
+Not specified
+Not specified
+Not specified
+Not specified
+Key perception
+Negative and neutral
+Neutral
+Neutral
+Neutral
+Neutral
+Key social science theory
+–
+–
+–
+Expectancy theory (Vroom,
+1964)
+Social exchange theory (Blau,
+1964)
+Key journal category
+4*
+4*
+4
+4
+4
+Key turnover theory
+–
+–
+–
+Intermediate linkages model
+(Mobley, 1977)
+Job embeddedness theory
+(Mitchell et al., 2001)
+Key method
+Quantitative
+Quantitative
+Quantitative
+Quantitative
+Quantitative
+Key data collection tool
+Survey
+Organizational record
+Survey
+Survey
+Survey
+Key time horizon
+Static cohort
+Static cohort
+Static cohort
+Static cohort
+Cross-sectional
+Key timeframe
+Within and over a year
+Within a year
+Within a year
+Within a year
+Within a year
+Key level of analysis
+Individual
+Individual
+Individual
+Individual
+Individual
+Key perspective
+Employee
+Employee
+Employee
+Employee
+Employee
+Key number of dependent
+variables
+Single
+Single
+Single
+Single
+Single
+Key voluntariness
+No differentiation
+No differentiation
+No differentiation
+Voluntary turnover
+Voluntary turnover
+Key voluntariness source
+–
+Organizational records
+Organizational records
+Organizational records
+Organizational records
+Key turnover intention
+measure
+–
+–
+–
+Cammann et al. (1979)
+Bozeman and Perrewé (2001)
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 11 ---
+A CENTURY OF LABOUR TURNOVER RESEARCH
+565
+recognized withdrawal outcomes as multiple and discon-
+tinuous, which Hom et al. (2020, p. 96) acknowledge as a
+‘major breakthrough in thinking about turnover’.
+Turnover as a concept has been an area for refinement,
+with Dalton et al. (1982) introducing a taxonomy differ-
+entiating between functional and dysfunctional turnover
+and Abelson (1987) distinguishing avoidable and unavoid-
+able turnover based on the extent of organizational con-
+trol. Empirical studies have paid little attention to these
+advances, although there is more recognition that not all
+turnover is negative and not necessarily something that
+should ‘continuously be reduced’ (Bluedorn, 1982, p. 12).
+By the 1990s, the dominant paradigm involved deriva-
+tive strands of several turnover theories (March & Simon,
+1958; Mobley, 1977; Price, 1977). The unfolding model of
+turnover developed by Lee and Mitchell (1994) drew on
+these earlier strands and had in common with the cusp
+catastrophe model (Sheridan & Abelson, 1983) the notion
+that decisions about quitting are prompted by a shock and
+involve multiple routes (Steers & Mowday, 1981). Describ-
+ing the unfolding model of turnover (Lee & Mitchell, 1994)
+as ‘a ground-breaking theoretical achievement’, Hom et al.
+(2017, p. 7) noted it identified novel constructs and pro-
+cesses that deepen insight into why and how employees
+quit. The unfolding model of turnover (Lee & Mitchell,
+1994) also pioneered qualitative approaches taken up by
+later theorists. A key weakness was its dependence on ret-
+rospective evidence from leavers (Griffeth & Hom, 2001)
+and, as Hom et al. (2020, p. 106) note, only interviewing
+leavers amounts to ‘sampling on the dependent variable’,
+since stayers may have experienced the same shocks.
+The unfolding model of turnover (Lee & Mitchell, 1994)
+was enhanced by Mitchell and Lee (2001), who focused
+on stayers as opposed leavers to propose a new construct
+of job embeddedness. Empirical research showed that
+being embedded in the organization and the community
+was associated with reduced intent to leave and actual
+turnover (Mitchell et al., 2001). Maertz and Griffeth (2004)
+argued the need to integrate commitment constructs with
+turnover models and proposed a conceptual framework
+explaining why employees quit (or stay) in terms of eight
+motivational forces. Later theoretical models emphasized
+the process in which individuals make decisions over time
+(Kammeyer-Mueller et al., 2005; Steel, 2002) and further
+elaborated the role of shocks (Griffeth et al., 2008).
+More recently, there has been interest in collec-
+tive turnover at group, unit and organizational levels
+(Hausknecht & Trevor, 2011). Nyberg and Ployhart (2013)
+developed context-emergent turnover theory to explain the
+impact of collective turnover, hinting at antecedents such
+as organizational climate and labour-market conditions.
+This approach is consistent with earlier work suggesting
+that human resource (HR) systems and processes influ-
+ence collective turnover at establishment level (Arthur,
+1994). What is noteworthy about other recent turnover the-
+ories is that they focus on the types of employees and
+subpopulations of organizations. For example, Hom et al.
+(2012) identified types of employees based on their proxi-
+mal withdrawal state. Woo and Allen (2014) distinguished
+four types of employees based on their intentions to stay
+or leave, and actions, resulting in stayer–seeker prototypes.
+Vande Griek (2020) introduced a typology of employees
+based on proactive personality and focus on organizational
+career growth. Researchers have yet to test empirically dif-
+ferences in turnover behaviour of subpopulations.
+In short, there have been several shifts in turnover
+research away from what causes people to leave. First,
+reconceptualizing process and content models; sec-
+ond, focusing on what causes employees to stay; and
+third, studying collective turnover and consequences
+of turnover. The limited explanatory power of existing
+models may have driven the search for new theory. Most
+turnover research has been done by psychologists, so
+increased interest in context and collective turnover may
+also be a reaction to ‘psychologization’, highlighted in
+recent human resource and employee relations literature
+(Godard, 2014; Kaufmann, 2020). Increased interest in the
+consequences of turnover may similarly reflect ‘financial-
+ization’ of economies in the wake of the global financial
+crisis and the emergence of ‘disconnected capitalism’
+(Thompson, 2013).
+Besides identifying key conceptual contributions, we
+also analysed empirical studies testing turnover theories.
+Like Allen et al. (2014), we found that turnover theories
+are often the theoretical foundation for empirical stud-
+ies, but rarely subject to direct empirical testing; we also
+found evidence of a shift towards using more general social
+science theories. Only 8% (n = 100) of empirical studies
+in our review directly tested a turnover theory. Of those,
+34% tested job embeddedness theory (Mitchell et al., 2001),
+20% the intermediate linkages model (Mobley, 1977), 18%
+the unfolding model of turnover (Lee & Mitchell, 1994),
+7% the integrated process model of turnover and perfor-
+mance (Jackofsky, 1984), 7% the desirability/ease of move-
+ment model (March & Simon, 1958), 5% functional versus
+dysfunctional turnover (Dalton et al., 1982), 3% context-
+emergent turnover theory (Nyberg & Ployhart, 2013), while
+the process model (Steers & Mowday, 1981), the causal
+model of turnover (Price, 1977) and proximal withdrawal
+states theory (Hom et al., 2012) each accounted for 2%. This
+means 95% of empirical articles have used theories devel-
+oped at least 20 years ago.
+The analysis of empirical studies testing turnover the-
+ories since 2001 (n = 66) reveals a similar pattern, with
+52% testing job embeddedness theory (Mitchell et al., 2001),
+24% the unfolding model of turnover (Lee & Mitchell,
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 12 ---
+566
+BOLT et al.
+1994), 5% context-emergent turnover theory (Nyberg &
+Ployhart, 2013) and 3% proximal withdrawal states theory
+(Hom et al., 2012). This dependence on older theories begs
+the question of why newer theories are not being picked up
+in empirical work if their development reflects the limited
+explanatory power of older theories.
+Further analysis of the dependent variable and the
+turnover theory tested revealed that 93% (n = 93)
+employed only one dependent variable, whereas 7% inves-
+tigated multiple organizational outcomes. Actual turnover
+is the main dependent variable for turnover theories,
+so it is unclear why other outcomes not included in
+turnover theories should be considered as dependent
+variables.
+REVIEW OF METHODOLOGICAL
+APPROACHES
+The methodology section of each empirical article (n =
+1235) was assessed against four characteristics: method and
+data collection tool; time horizon; level and unit of analy-
+sis; and measure of the dependent variable.
+In terms of method, 95% (n = 1175) of studies were purely
+quantitative, 2% (n = 24) were qualitative, 2% (n = 18) used
+multiple methods and 2% (n = 18) mixed methods. The
+most common data collection tool was surveys (77%), fol-
+lowed by organizational records (9%), external databases
+(8%) and interviews (3%). Experiments, simulation, focus
+groups and observations accounted for only 3% of studies.
+Like Allen et al. (2014), whose review also provides insights
+into statistical analysis used in empirical studies, we find
+a dominant analytical mindset, which we believe retards
+theoretical and methodological development, by not test-
+ing turnover theories and replicating a relatively narrow
+range of methods.
+In terms of the time horizon employed by empirical
+studies, using the categories distinguished by Allen et al.
+(2014), we found 52% (n = 643) were cross-sectional, 26%
+(n = 320) used a static cohort, 10% (n = 126) were ex-post
+archival, 6% (n = 77) were longitudinal, 3% (n = 39) retro-
+spective and 2% (n = 30) involved repeated measures. Over-
+all, 65% were conducted within the timeframe of 1 year.
+Of the remainder, the longest was 117 years, although the
+turnover data covered 80 years (Abrahamson, 1997).
+The individual was the primary level of analysis in
+89% of turnover studies, followed by the organization or
+a key representative (10%). Only 1% of studies used the
+team or department as a unit of analysis. In terms of per-
+spective, only 7% included both managers and employ-
+ees. Over-reliance on individual-level research is problem-
+atic because turnover involves two parties: employee and
+employer.
+In terms of the dependent variable being studied, for
+studies of actual turnover (n = 550), 65% explicitly focused
+on voluntary turnover, but the remainder did not distin-
+guish from involuntary turnover. Of studies that made the
+distinction, 80% based this exclusively on organizational
+records, which may be inaccurate or unreliable (Abel-
+son, 1987; Campion, 1991). Similarly, 16% relied solely on
+employee reports and only 4% reconciled organizational
+and employee reports.
+Studies using turnover intention as the dependent vari-
+able (n = 665) employed a total of 143 different measures,
+of which 60% were developed between 1976–2000 and 40%
+between 2001–2019. In the first period, three measures
+were particularly dominant: close to 40% of studies used
+the measure of Cammann et al. (1979); 20% used the mea-
+sure of Mobley et al. (1978); and 14% used the measure of
+Wayne et al. (1997). Of the turnover intention measures
+developed between 2001 and 2019, those of Bozeman and
+Perrewé (2001) and Kuvaas (2006) were most often used, by
+26% and 16% of studies, respectively. Analysis of the items
+belonging to each turnover intention measure exposes dif-
+ferent meanings and there is little consistency between
+them in terms of the time horizon over which employ-
+ees plan to leave. Despite the proliferation of measures of
+turnover intent, we found little conceptual development of
+the construct apart from Gaertner and Nollen (1992), who
+refined the notion of turnover intention by introducing a
+typology of desire to stay (or leave) and intent to stay (or
+leave), suggesting that actual turnover is a result of desire
+to leave combined with intention to leave. Employees may
+desire to leave but intend to stay as they are locked into the
+organization, or desire to stay but intend to leave because
+of some discord or external factors.
+Turnover intention versus actual turnover
+One important issue identified by this systematic review is
+the increased reliance on turnover intention as a proxy for
+actual turnover. The meta-analysis of Armitage and Con-
+ner (2001) has been used extensively to support the generic
+claim that intention and behaviour are correlated, but that
+analysis included only one study of turnover, which used
+turnover intention as the dependent variable. Dalton et al.
+(1999) suggested three criteria that would allow the use of
+turnover intention as a proxy for actual turnover: the rela-
+tionship between the surrogate and variable under investi-
+gation must consistently meet a minimum correlation; the
+data of actual turnover must be unavailable; and the sur-
+rogate variable must best represent actual turnover. The
+meta-analysis of Griffeth et al. (2000) shows the intention–
+behaviour relationship for turnover does not meet these
+criteria. Another meta-analysis by Rubenstein et al. (2018,
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 13 ---
+A CENTURY OF LABOUR TURNOVER RESEARCH
+567
+p. 52) also concludes that ‘turnover intention and actual
+turnover are not identical and should not be treated as
+such’, arguing that treating turnover intentions as actual
+turnover leads to incorrect conclusions on related vari-
+ables and could potentially give misleading results. The
+relatively few empirical studies comparing turnover inten-
+tions with actual turnover behaviour confirm the distinc-
+tion (Marsh & Mannari, 1977; Tett & Meyer, 1993). Van-
+denberg and Nelson (1999) found the relationship between
+turnover intention and actual turnover behaviour varies
+widely, concluding that turnover intention is not always a
+precursor to quitting, which depends on alternative oppor-
+tunities. Tang et al. (2000, p. 234) similarly found ‘with-
+drawal cognitions do not predict voluntary turnover’ and
+emphasized the need to study actual turnover behaviour.
+Noting that most individuals who express an intention
+to leave do not do so, Allen (2004) proposed risk aver-
+sion, personality and volitional behaviour control as pos-
+sible explanations. Other reviews (e.g. Rubenstein et al.,
+2018) highlighted the distinction between turnover inten-
+tion and actual turnover, and we undertook further anal-
+ysis comparing studies on actual turnover and turnover
+intention.
+The majority (76%) of turnover theories tested were built
+with actual turnover as the outcome variable, compared to
+21% using turnover intentions. The turnover theory most
+often tested overall was job embeddedness (Mitchell et al.,
+2001), accounting for 33% of studies overall, 24% of actual
+turnover studies and 67% of turnover intention studies.
+Mobley’s (1977) intermediate linkages model was the next
+most frequently tested, accounting for 21% of studies over-
+all, 22% of actual turnover studies and 14% of turnover
+intention studies. The unfolding model of Lee and Mitchell
+(1994) accounted for 19% of studies overall, 22% of actual
+turnover studies and 5% of turnover intention studies.
+The prevalence of job embeddedness theory in studies of
+turnover intention is surprising given that this theory was
+developed to explain why employees stay with an organi-
+zation. Intention to stay and intention to leave are not mir-
+ror constructs, and factors persuading employees to stay
+are different from those inducing them to quit, as attested
+by empirical evidence of asymmetry in reasons for staying
+and leaving (Clarke et al., 2010).
+Turnover studies have overwhelmingly used quantita-
+tive methods: 95% overall, 93% of actual turnover studies
+and 98% of turnover intention studies. For actual turnover
+studies (n = 550), 10% were cross-sectional and 51% used
+a static cohort design. For turnover intention studies (n =
+665), 86% were cross-sectional and 6% used a static cohort
+design. Cross-sectional studies ignore temporal effects,
+changes over time that trigger reconsideration of employ-
+ment, but these have a strong influence on turnover. Also,
+for studies considering multiple organizational outcomes,
+71% (n = 272) focused on turnover intention, compared
+with 28% (n = 107) using actual turnover.
+There is a wider variety of methods employed for qual-
+itative studies. In terms of data collection tools, in the
+period from 2001 studies of actual turnover have used
+external databases (10%) more than organizational records
+(6%), which were used more in earlier periods. In terms
+of time horizon, static cohort studies, representing 51%
+of actual turnover studies and 6% of turnover intention
+studies overall, have come to predominate since 1976. Ex-
+post archival studies have also increased over time, repre-
+senting 22% of actual turnover studies and 1% of turnover
+intention studies overall. In terms of timeframe, the num-
+ber of actual turnover studies with a timeframe of over a
+year has overtaken those completed within a year since
+2001, which has not happened with studies of turnover
+intention. The dominant level of analysis overall has been
+the individual for 82% of actual turnover studies and 94%
+of turnover intention studies. Organization-level studies
+have increased, representing 16% of actual turnover stud-
+ies and 5% of turnover intention studies overall. In paral-
+lel, greater attention has been paid to perspectives other
+than employees, but for the period 2001–2019, 37% of actual
+turnover studies considered only employees’ perspectives,
+whereas for turnover intention studies the correspond-
+ing figure is 82%. Looking at the number of dependent
+variables employed, turnover intention studies more often
+include multiple dependent variables (41%) compared to
+actual turnover studies (19%), suggesting that turnover
+intention is often included as one of several organiza-
+tional outcomes. There has been increased focus on volun-
+tary turnover, along with increased use of organizational
+records to substantiate this.
+Further differences can be highlighted between articles
+using turnover intention and those using actual turnover.
+When turnover intention was the dependent variable,
+most variables were related to the person–context interface
+(29%), whereas for actual turnover, most variables were
+related to the organizational context (18%). Turnover inten-
+tion is often used as a proxy for actual turnover, but this
+difference reinforces the conclusion of Purl et al. (2016)
+that turnover intention and actual turnover are predicted
+by different variables. This suggests that factors related to
+work context, such as embeddedness and network ties,
+could lead an individual to reconsider employment at the
+organization, but factors related to organizational context,
+such as structural changes, provoke actual quitting.
+Empirical studies using turnover intention are most
+often located in Asia and North America, each with 33%,
+followed by Europe (23%). With respect to actual turnover
+studies, most (66%) were conducted in North America,
+followed by Europe (16%) and Asia (12%). In terms of
+sector focus over the whole period, turnover intention
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 14 ---
+568
+BOLT et al.
+studies tend to focus more on multiple sectors in a sin-
+gle study (43%) compared to actual turnover studies (29%).
+Manufacturing was the most studied sector for actual
+turnover (23%), whereas the service sector was most stud-
+ied for turnover intention (21%). Healthcare was for both
+the next most studied sector: 20% for actual turnover
+and 18% for turnover intention. Turnover intention stud-
+ies have increasingly included multiple sectors, whereas
+actual turnover studies have maintained a clearer sector
+focus. In terms of occupation, a relatively large proportion
+of studies include multiple occupations in a single study
+(70% for actual turnover and 79% for turnover intention).
+Studies on actual turnover focusing on a single occupation
+decreased from 15% in the period 1976–2000 to 11% in 2001–
+2019, whereas there was an increase in single-occupation
+studies for turnover intention in the corresponding peri-
+ods, from 4% to 18%.
+In terms of social science theory, while social exchange
+theory (Blau, 1964) has long been used to explain actual
+turnover, it has been used most extensively in turnover
+intention studies in the period 2001–2019. Overall, higher
+proportions of turnover intention studies are published
+in lower-category journals compared to studies on actual
+turnover. Finally, 35% of studies on turnover intention per-
+ceive turnover in negative terms, compared to 30% of stud-
+ies on actual turnover.
+DISCUSSION
+This review of turnover research is the most comprehen-
+sive to date, including 1375 articles from selected CABS-
+listed academic journals. Covering a range of literature,
+including empirical studies, conceptual articles, literature
+reviews, meta-analyses and methodological reviews, this
+review traces the development of ideas and the changing
+foci of research over the past century, highlighting major
+theoretical and methodological advances as well as emerg-
+ing areas of empirical interest.
+Early work was notably under-theorized, with the first
+turnover theory developed by March and Simon (1958). It
+was almost two decades before any new theory appeared,
+with two distinct parallel approaches developed by Mobley
+(1977) and Price (1977), the former concerned with process,
+the latter with content, or structure. It took almost as long
+again before the two strands were brought together by Lee
+and Mitchell (1994), since when the dominant paradigm
+has drawn extensively on these approaches. Despite the
+richness of theory development in the last two decades,
+there has been limited attention paid to testing specific
+turnover theory in empirical work, leaving the utility of
+most theory largely unconfirmed. Moreover, the predom-
+inance of quantitative approaches to investigating a com-
+plex social phenomenon like turnover does not allow deep
+exploration of personal experiences.
+The person–context interface has become more preva-
+lent in turnover research, but more than one-third (36%)
+either did not specify the context or combined different
+contexts, which is a serious weakness because context has
+major implications for the role of predictors (Hom et al.,
+2020). Similarly, although 89% of empirical studies consid-
+ered employee perspectives, studies of turnover compar-
+ing employees from different levels in the organizational
+hierarchy or from different occupational groups are rare
+(Trevor & Nyberg, 2008). The failure to differentiate occu-
+pations is surprising because turnover varies substantially
+between occupations, and motives for staying in an orga-
+nization and staying in an occupation are different (Ng &
+Feldman, 2007). The general category ‘hospital employees’,
+for example, could include nurses, who may leave because
+of workload or insufficient supervisor support, and sur-
+geons, whose main reason for leaving might be the oppor-
+tunity to move to an institution with better research infras-
+tructure. Studies that aggregate all employees, with no dif-
+ferentiation between occupations, are unlikely to be useful
+in developing action plans.
+Implications for advancing theory
+There is scope for developing theory in several respects. In
+the first place, turnover as a theoretical construct should
+be elaborated in a more nuanced manner, distinguishing
+between different types of turnover rather than treating
+it as a homogeneous phenomenon. Theory development
+should be informed by such a differentiated approach.
+Building on typologies that distinguish between functional
+and dysfunctional turnover (Dalton, 1982) and between
+avoidable and unavoidable turnover (Abelson, 1987), these
+dimensions could be combined to create a matrix that
+would highlight avoidable, dysfunctional turnover as the
+priority for action. Filtering out unavoidable turnover (e.g.
+due to spouse relocation or illness) as well as functional
+turnover (irrespective of whether avoidable) would make
+turnover theory more useful. Another matrix comparing
+the strategic value to the organization with uniqueness
+(Lepak & Snell, 1999) would similarly focus attention on
+critical occupations of high value that are relatively rare, so
+difficult to replace. Constraints on mobility and degree of
+specificity of skills are pertinent (Campbell et al., 2012) in
+developing retention strategies focused on employee value
+(Cardy & Lengnick-Hall, 2011). Factors affecting an indi-
+vidual’s intention to leave an organization can be distin-
+guished from those affecting intention to change occu-
+pation (Li et al., 2019), suggesting a need to identify this
+small subset within the larger category of organizational
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 15 ---
+A CENTURY OF LABOUR TURNOVER RESEARCH
+569
+turnover and to consider occupational factors alongside
+labour market conditions.
+Theory could be advanced by further integration of dif-
+ferent theories. The unfolding model of Lee and Mitchell
+(1994) has been noted as significant for bringing together
+the previously separate strands of turnover theory started
+by Mobley (1977) and Price (1977). The integration of the
+unfolding model with job embeddedness theory by Holtom
+and Inderrieden (2006) can be seen as another critical
+advance. This review noted increasing use of general social
+science theories rather than specific turnover theories in
+turnover research, suggesting there are opportunities for
+further integrating theories from social science into a more
+comprehensive theory of turnover and retention (Mossh-
+older et al., 2005).
+Turnover has been studied by economists and sociol-
+ogists, although to a much lesser extent than the disci-
+plines included in this review. Insights from economics
+and sociology could be especially important in the con-
+text of the current pandemic and its aftermath. There is a
+wide range of social science theories that could contribute
+to explaining turnover and retention, and it is beyond the
+scope of this review to attempt to capture them all. How-
+ever, there are encouraging signs of developments in this
+direction. Mossholder et al. (2005, p. 607) noted the para-
+dox that ‘conceptual frameworks have cast turnover within
+the context of relational processes [but] ... not explicitly
+emphasized the effects of relational variables on turnover’.
+Jo and Ellingson (2019) explored such relational aspects of
+turnover, drawing on behavioural, structural and psycho-
+logical aspects of social relationships that have potential
+to be integrated into turnover models. Social connections
+have obvious relevance and feature in job embeddedness
+(Mitchell et al., 2001) and ‘“forces” of attachment and with-
+drawal’ (Maertz & Campion, 2004, p. 569).
+Another area needing attention is better conceptualiza-
+tion of turnover intention. Clearer specification is needed
+of moderators and mediators between turnover intention
+and actual turnover, including the role of risk, as suggested
+by Allen et al. (2007). As noted above, the justification for
+using turnover intention as an outcome variable is uncon-
+vincing, because antecedents to turnover intentions do not
+have the same relationship to actual turnover. Critically,
+as noted earlier, intention to stay and intention to leave
+are not mirror constructs, and retention is not the dual of
+turnover, but a framework incorporating intention to stay
+and intention to leave, as well as actual turnover and reten-
+tion, would represent a significant breakthrough in theory.
+So too would the explicit incorporation of micro, meso and
+macro levels of analysis. As this review has revealed, most
+turnover theory is directed to the individual (micro) level,
+even if organizational (meso) and wider economic (macro)
+factors are mentioned. Tentative first steps in the direction
+of a more holistic turnover theory, taking a strategically
+differentiated, multi-level, longitudinal approach, are pre-
+sented in Figure 5.
+At this stage, the differentiated model is little more than
+a heuristic device suggesting ways that a more compre-
+hensive theory could be used to structure research and
+combine different elements. Starting with strategic differ-
+entiation, the idea is from the outset to explore turnover
+and retention for different groups according to value and
+scarcity, as well as dimensions like avoidability and func-
+tionality. The factors and antecedents are examples of what
+is likely to be relevant at the macro, meso and micro lev-
+els and are not intended to be comprehensive. What hap-
+pens in the black box includes interactions of variables,
+moderation and mediation effects, conjecture over which
+is beyond the scope of this review. Crucially, the outcomes
+that need to be included in a holistic model are inten-
+tions, as stated at time t1, and behaviours, at later time t2;
+those intentions and behaviours being to leave or to stay.
+Future research must address the relationship between
+intentions and behaviours and include the four possibili-
+ties of intention and behaviour in this respect. While much
+of turnover theory is predicated on the idea that individ-
+uals’ behaviours match their intentions, whether stayers
+or leavers, robust explanations are elusive for cases where
+behaviour is the opposite of stated intention. A starting
+point would be systematically to identify the proportions
+in the four categories. Finally, the impact of outcomes—
+those who do leave or do stay—can only be meaning-
+fully assessed using a differentiated approach that identi-
+fies functional and dysfunctional, avoidable and unavoid-
+able, turnover and retention.
+Implications for research methods
+One challenge of working on actual turnover behaviour
+is the difficulty of accessing people who have left the
+organization, so turnover intention offers methodological
+expediency in data collection even if the theoretical jus-
+tification is weak. Achieving an adequate sample size to
+permit statistical significance is also difficult when rela-
+tively few employees leave an organization voluntarily. A
+large sample of turnover intention data can be collected
+at once, whereas a longitudinal or retrospective approach
+necessary for studying actual turnover takes longer and
+is more difficult to organize. The conceptual problem of
+using turnover intention as a proxy for turnover behaviour,
+and the methodological difficulty of researching actual
+turnover, possibly explain the renewed interest in study-
+ing retention. However, retention is an entirely different
+construct from turnover. High retention does not indi-
+cate low turnover, since the ‘churn’ of employees may be
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 16 ---
+570
+BOLT et al.
+F I G U R E 5
+A differentiated model of turnover and retention
+concentrated in one section of the workforce, and if
+those involved are of strategic importance and difficult to
+replace, the organization has a problem.
+Despite its limitations, turnover intention is likely to
+become even more prominent over the next few years if
+unemployment associated with the COVID-19 pandemic
+reduces the likelihood of actual turnover and employees
+with turnover intentions stay because of the scarcity of
+alternative opportunities. The pandemic may exacerbate
+distance between turnover intention and actual turnover,
+but present opportunities to investigate reluctant stayers
+and reluctant leavers as discussed by Hom et al. (2012),
+thereby improving understanding of functional versus dys-
+functional turnover (Dalton et al., 1981).
+Methodological advance could address three areas: lon-
+gitudinal studies, qualitative methods and multi-level
+analyses. The practical utility of cross-sectional turnover
+studies is limited, since they provide only a snapshot,
+and this review reveals that antecedents vary over time,
+which warrants a longitudinal approach. Longitudinal
+studies through, for example, regular saturation surveys—
+including the full range of antecedents—would be a useful
+way forward, as others have noted (Hom et al., 2017, 2020).
+Longitudinal study designs with multiple time intervals
+(Chen et al., 2011; Liu et al., 2012) require deeper engage-
+ment with organizations to track turnover trends.
+Echoing Allen et al. (2014), this review of methodolog-
+ical approaches shows increased use of highly sophis-
+ticated measurement and data analysis techniques in
+studying turnover. This sophistication was evident from
+early discussions on the use of survival analysis (Van
+der Merwe & Miller, 1971), to correcting turnover cor-
+relations (Williams & Peters, 1998) and increased use
+of model-testing techniques such as structural equation
+modelling and path analysis (Allen et al., 2014). How-
+ever, such approaches focus on prediction and control
+rather than more nuanced understanding, and separate the
+employee from the employment context, thereby leaving
+out important details of the ‘realities of the employment
+relation[ship]’ (Godard, 2014, p. 10).
+Qualitative methodologies offer more scope for explor-
+ing individual motives and meanings through interviews,
+while focus groups can reveal team and unit-level issues
+affecting turnover. Ethnographic methods could provide
+new ways of uncovering nuanced reasons for leaving or
+staying in specific contexts.
+Multi-level analyses (suggested by Holtom et al., 2008),
+involving individual, group and establishment studies,
+could advance understanding of contextual factors and
+issues that can be influenced by management. There is a
+bigger picture to labour turnover, but because psycholo-
+gists have contributed disproportionately to its research,
+turnover studies are often abstracted from their wider con-
+text. The psychological focus has emphasized individuals
+at the micro level, where ‘it is easier to test parsimonious
+theories’ (Vincent et al., 2020, p. 473). This is consistent
+with general observations that in organizational behaviour
+and human resource management (HRM), psychological
+approaches have displaced approaches with a ‘more socio-
+logical and ethnographic orientation’ (Godard, 2014, p. 2).
+As Cullinane and Dundon (2006, p. 124) noted in rela-
+tion to the psychological contract, this individualization
+‘obscures rather than illuminates the fundamental ques-
+tions surrounding the employment relationship’. The psy-
+chologization of turnover research has led to a ‘hollowing
+out’ of turnover as a concept, dissociating it from the wider
+political economy of the labour process in which such
+employment issues are embedded. Mobilizing theories
+and methods from economics and sociology in turnover
+research would facilitate a multi-level approach involv-
+ing factors at workgroup, establishment and organization
+levels and their wider socioeconomic context. Increased
+emphasis on multi-level approaches in the broader orga-
+nizational literature suggests such an approach could be
+fruitful for turnover research (Kozlowski & Klein, 2000;
+Moliterno & Ployhart, 2016).
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 17 ---
+A CENTURY OF LABOUR TURNOVER RESEARCH
+571
+That bigger picture suggests a need to move beyond
+psychological concerns of individual antecedents to con-
+sider more structural and systemic explanations for varia-
+tions in turnover at establishment level. Recent theoretical
+advances in HRM, such as HR architecture (Lepak & Snell,
+2002) and HR system strength (Ostroff & Bowen, 2016),
+could form the basis for such a reorientation of turnover
+theories towards the organizational level, rather than sim-
+ply exploring how organizational factors moderate indi-
+vidual turnover behaviour. Such empirical research should
+involve case studies in which researchers conduct inter-
+views with managers and focus groups with employees
+to explore different perceptions of drivers of turnover and
+retention (Gaio Santos & Martins, 2021; Hausknecht et al.,
+2009).
+Some of the implications for practice of this review are
+outlined below, which also suggests ways further research
+could be made more relevant to organizations. This review
+has not directly addressed implications for policy, but by
+extension some of the issues highlighted are relevant for
+national and sector policy. Further research could explore
+the role of turnover and retention in national policies
+designed to promote post-pandemic economic recovery.
+Similarly, at sector level, further research is needed to
+explore how employment and training policies interact
+with turnover and retention of key occupational groups,
+such as hospital nurses. Research addressing national and
+sectoral policies would better advance theory and under-
+standing by involving international comparisons, consid-
+ering contextual differences in institutions and culture.
+Implications for practice
+Literally hundreds of variables have been found to pre-
+dict turnover, and the large range of factors influencing
+quit or stay decisions makes it difficult for organizations to
+develop retention strategies (Boxall et al., 2003). Purl et al.
+(2016), using the turnover events and shocks scale (Griffeth
+et al., 2008), found all 55 elements included in the study
+related to turnover intention, whereas only 13 related to
+actual turnover a year later. Thus, conclusions of studies
+using turnover intention as the only outcome variable may
+result in organizations wasting resources addressing issues
+that are irrelevant to actual turnover. These findings also
+suggest the need for further exploration of moderating and
+mediating variables between turnover intention and actual
+turnover.
+Turnover theories validated empirically can provide
+conceptual underpinning for management interventions
+to address dysfunctional turnover and promote skill reten-
+tion, as Hom et al. (2020) have argued. Linking turnover
+data with the results of regular workforce surveys could
+illuminate differences between stayers and leavers and
+identify issues in areas where turnover is concentrated.
+Such insights could be used to develop appropriate
+turnover and retention strategies focusing on issues man-
+agers might expect to influence, such as HR systems and
+processes (Bowen & Ostroff, 2004; Ostroff & Bowen, 2016).
+To assess the impact of turnover, it is important to
+explore which individuals are leaving, their strategic
+importance to the organization, their relative performance
+and how easily they can be replaced, if indeed they need
+to be replaced (Hausknecht & Holwerda, 2013; Shaw
+et al., 2009). This would reveal the (dys)functionality of
+turnover, and provide insights into functional and dys-
+functional retention, a concept that has received lim-
+ited research attention to date. Dysfunctional retention is
+likely to be a problem in highly regulated labour markets,
+where it is costly for organizations to terminate under-
+performing employees. Empirical studies could be con-
+ducted to distinguish organizational practices that influ-
+ence retention versus turnover, for example institutional
+voice (Croucher et al., 2011). Turnover research should be
+repositioned in the context of changing employment rela-
+tionships and flexible careers that render loyalty and com-
+mitment largely redundant.
+In developing practical guidance for managing turnover,
+Eberly et al. (2009) contrast four approaches to under-
+standing turnover: focusing on who quits and why (con-
+tent and process); how they leave (unfolding model); why
+some stay (job embeddedness); and management perspec-
+tives on functionality and avoidability. Context is key, espe-
+cially in relation to relative skill levels and time to achieve
+competent performance. High labour turnover appears
+endemic to certain sectors and associated occupations,
+including hospitality (waiting staff), clothing manufacture
+(sewing machinists) and hospitals (nurses). However, the
+average training time for these three occupations is around
+1 week, 6 weeks and 3 years, respectively, so the cost impli-
+cations of turnover are quite different. If theory is to be
+useful for practice, it must incorporate contextual macro
+issues at the level of sectors and occupations.
+Heterogeneous employee groups within an organiza-
+tion react differently to organizational initiatives (Caffer-
+key et al., 2020; Lepak & Snell, 1999, 2002; Wallace, 2009),
+which can affect turnover behaviour. Further empirical
+studies are needed on ‘boomerang employees’ (Shipp et al.,
+2014, p. 421) and the extent to which re-engagement can
+have positive organizational effects. Turnover and reten-
+tion should be explored at a disaggregated level, consider-
+ing the importance of different groups to the organization,
+using value/uniqueness after Lepak and Snell (2002).
+The practical value of studying turnover at establish-
+ment and organization level is in identifying factors over
+which managers have more influence, including the ways
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 18 ---
+572
+BOLT et al.
+they manage. One study, exploring low-turnover firms in
+the high-turnover British clothing industry, demonstrated
+how managers can ‘pro-actively structure job embedded-
+ness to deter turnover’ (Taplin & Winterton, 2007, p. 15),
+providing some endorsement for the conventional view
+that ‘employees leave their managers rather than their
+companies’ (Reina et al., 2018, p. 15). Management can
+influence turnover and retention by adopting, or failing to
+adopt, good practice in people management, which could
+prove far more important in practice than individual fac-
+tors.
+This review and analysis of labour turnover research
+has shown that, after a century of research, much remains
+to be explained. We hope that further work will advance
+understanding by deploying theories and methods from
+beyond the dominant paradigm, as well as empirical work
+in emerging economies that can illuminate the role of cul-
+ture and context in the widest sense.
+R E F E R E N C E S
+*Abelson, M.A. (1987) Examination of avoidable and unavoidable
+turnover. Journal of Applied Psychology, 72, 382–386.
+*Abrahamson, E. (1997) The emergence and prevalence of employee
+management rhetorics: the effects of long waves, labor unions, and
+turnover, 1875 to 1992. Academy of Management Journal, 40, 491–
+533.
+Adams, J.S. (1965) Inequity in social exchange. Advances in Experi-
+mental Social Psychology, 2, 267–299.
+Allen, D.G. (2004) Explaining the link between turnover intentions
+and turnover. In: Griffeth, R. & Hom, P. (Eds.) Innovative The-
+ory and Empirical Research on Employee Turnover. Greenwich, CT:
+Information Age Publishing, pp. 35–53.
+Allen, D.G., Bryant, P.C. & Vardaman, J.M. (2010) Retaining tal-
+ent: replacing misconceptions with evidence-based strategies.
+Academy of Management Perspectives, 24, 48–64.
+*Allen, D.G., Hancock, J.I., Vardaman, J.M. & McKee, D.N. (2014)
+Analytical mindsets in turnover research. Journal of Organiza-
+tional Behavior, 35, 61–86.
+*Allen, D.G., Renn, R.W., Moffitt, K.R. & Vardaman, J.M. (2007) Risky
+business: the role of risk in voluntary turnover decisions. Human
+Resource Management Review, 17, 305–318.
+Armitage, C.J. & Conner, M. (2001) Efficacy of the theory of planned
+behaviour: a meta-analytic review. British Journal of Social Psy-
+chology, 40, 471–499.
+Arthur, J.B. (1994) Effects of human resource systems on manufactur-
+ing performance and turnover. Academy of Management Journal,
+37, 670–687.
+Becker, G. (1964) Human Capital: A Theoretical and Empirical Anal-
+ysis, with Special Reference to Education. Chicago, IL: University of
+Chicago Press.
+*Bills, M.A. (1925) Social status of the clerical worker and his perma-
+nence on the job. Journal of Applied Psychology, 9, 424–427.
+Blau, P.M. (1964) Exchange and Power in Social Life. New Brunswick,
+NJ: Transaction Publishers.
+*Bluedorn, A.C. (1982) Managing turnover strategically. Business
+Horizons, 25, 6–12.
+Boswell, W.R., Boudreau, J.W. & Tichy, J. (2005) The relation-
+ship between employee job change and job satisfaction: the
+honeymoon-hangover effect. Journal of Applied Psychology, 90,
+882–892.
+Bowen, D.E. & Ostroff, C. (2004) Understanding HRM–firm perfor-
+mance linkages: the role of ‘strength’ of the HRM system. Academy
+of Management Review, 29, 203–221.
+Boxall, P., Macky, K. & Rasmussen, E. (2003) Labour turnover and
+retention in New Zealand: the causes and consequences of leav-
+ing and staying with employers. Asia Pacific Journal of Human
+Resources, 41, 196–214.
+*Bozeman, D.P. & Perrewé, P.L. (2001) The effect of item content over-
+lap on organizational commitment questionnaire–turnover cogni-
+tions relationships. Journal of Applied Psychology, 86, 161–173.
+Braverman, H. (1974) Labor and Monopoly Capital: The Degradation
+of Work in the Twentieth Century. New York, NY: Monthly Review
+Press.
+Brissenden, P.F. & Frankel, E. (1921) Causes of Labor Turnover. New
+York, NY: Ronald Press.
+Brissenden, P.F. & Frankel, E. (1922) Labor Turnover in Industry: A
+Statistical Analysis. New York, NY: Macmillan.
+Cafferkey, K., Dundon, T., Winterton, J. & Townsend, K. (2020) Dif-
+ferent strokes for different folks: group variation in employee out-
+comes to human resource management. Journal of Organizational
+Effectiveness: People and Performance, 7, 1–19.
+Call, M.L., Nyberg, A.J., Ployhart, R.E. & Weekley, J. (2015) The
+dynamic nature of turnover and unit performance: the impact of
+time, quality, and replacements. Academy of Management Journal,
+58, 1208–1232.
+Cammann, C., Fichman, M., Jenkins, D. & Klesh, J. (1979) The Michi-
+gan Organizational Assessment Questionnaire. Ann Arbor, MI:
+University of Michigan.
+Campbell, B.A., Coff, R. & Kryscynski, D. (2012) Rethinking sus-
+tained competitive advantage from human capital. Academy of
+Management Review, 37, 376–395.
+*Campion, M.A. (1991) Meaning and measurement of turnover:
+comparison of alternative measures and recommendations for
+research. Journal of Applied Psychology, 76, 199–212.
+*Cardy, R.L. & Lengnick-Hall, M.L. (2011) Will they stay or will they
+go? Exploring a customer-oriented approach to employee reten-
+tion. Journal of Business Psychology, 26, 213–217.
+Carillo-Tudela, C. & Coles, M. (2016) Quit turnover and the business
+cycle: a survey. In: Saridakis, G. & Cooper, C.L. (Eds.) Research
+Handbook on Employee Turnover. London: Routledge, pp. 247–273.
+Chartered Association of Business Schools (2018) Academic Jour-
+nal Guide 2018. Available at https://charteredabs.org/academic-
+journal-guide-2018-view/ [accessed 20 July 2019].
+*Chen, G., Ployhart, R.E., Thomas, H.C., Anderson, N. & Bliese, P.D.
+(2011) The power of momentum: a new model of dynamic rela-
+tionships between job satisfaction change and turnover intentions.
+Academy of Management Journal, 54, 159–181.
+*Cheng, A. & Brown, A. (1998) HRM strategies and labour turnover in
+the hotel industry: a comparative study of Australia and Singapore.
+The International Journal of Human Resource Management, 9, 136–
+154.
+Chiu, R.K., Luk, V.W.-M. & Tang, T.L.-P. (2002) Retaining and moti-
+vating employees: compensation preferences in Hong Kong and
+China. Personnel Review, 31, 402–431.
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 19 ---
+A CENTURY OF LABOUR TURNOVER RESEARCH
+573
+*Clarke, J.L., Arnold, J., Coombs, C. & Hartley, R. (2010) Retention,
+turnover and return – a longitudinal study of allied health pro-
+fessionals in Britain. Human Resource Management Journal, 20,
+391–406.
+Colvin, F.H. (1919) Labor Turnover, Loyalty and Output. New York,
+NY: McGraw-Hill.
+Croucher, R., Wood, G., Brewster, C. & Brookes, M. (2011) Employee
+turnover, HRM and institutional contexts. Economic and Indus-
+trial Democracy, 33, 605–620.
+Cullinane, N. & Dundon, T. (2006) The psychological contract: a crit-
+ical review. International Journal of Management Reviews, 8, 113–
+129.
+*Dalton, D.R., Johnson, J.L. & Daily, C.M. (1999) On the use of ‘Intent
+to...’ variables in organizational research: an empirical and cau-
+tionary assessment. Human Relations, 52, 1337–1350.
+*Dalton, D.R., Krackhardt, D.M. & Porter, L.W. (1981) Functional
+turnover: an empirical assessment. Journal of Applied Psychology,
+66, 716–721.
+*Dalton, D.R. & Todor, W.D. (1979) Turnover turned over: an
+expanded positive perspective. Academy of Management Review,
+4, 225–235.
+*Dalton, D.R., Todor, W.D. & Krackhardt, D.M. (1982) Turnover over-
+stated: the functional taxonomy. Academy of Management Review,
+7, 117–123.
+Dansereau, F., Graen, G. & Haga, W.J. (1975) A vertical dyad link-
+age approach to leadership within formal organizations: a longi-
+tudinal investigation of the role making process. Organizational
+Behavior and Human Performance, 13, 46–78.
+Demerouti, E., Bakker, A.B., Nachreiner, F. & Schaufeli, W.B. (2001)
+The job-demands resources model of burnout. Journal of Applied
+Psychology, 86, 499–512.
+Denyer, D. & Tranfield, D. (2009) Producing a systematic review. In:
+Buchanan, D.A. & Bryman, A. (Eds.) The SAGE Handbook of Orga-
+nizational Research Methods. London: Sage, pp. 671–689.
+Dess, G.G. & Shaw, J.D. (2001) Voluntary turnover, social capital, and
+organizational performance. Academy of Management Review, 26,
+446–456.
+Diemer, H. (1917) Causes of ‘turnover’ among college faculties. The
+Annals of the American Academy of Political and Social Science, 71,
+216–224.
+*Donnelly, D.P. & Quirin, J. (2006) An extension of Lee and Mitchell’s
+unfolding model of voluntary turnover. Journal of Organizational
+Behavior, 27, 59–77.
+Eberly, M.B., Holtom, B.C., Mitchell, T.R. & Lee, T.W. (2009) Control
+voluntary turnover by understanding its causes. In: Locke, E.A.
+(Ed.), Handbook of Principles of Organizational Behavior. Chich-
+ester: Wiley, pp. 123–142.
+Eisenberger, R., Huntington, R., Hutchinson, S. & Sowa, D. (1986)
+Perceived organizational support. Journal of Applied Psychology,
+71, 500–507.
+Emmet, B. (1919) The Turnover of Labor. New York, NY: Macmillan.
+*Farrell, D. & Rusbult, C.E. (1981) Exchange variables as predictors
+of job satisfaction, job commitment, and turnover: the impact
+of rewards, costs, alternatives, and investments. Organizational
+Behavior and Human Performance, 28, 78–95.
+*Farris, G.F. (1971) A predictive study of turnover. Personnel Psychol-
+ogy, 24, 311–328.
+Fish, E.H. (1922) Personnel and Labor Turnover. New York, NY: Insti-
+tute of Business Science.
+Fishbein, M. & Ajzen, I. (1975) Belief, Attitude, Intention, and
+Behaviour: An Introduction to Theory and Research. Reading, MA:
+Addison-Wesley.
+Fisher, B. (1917) How to reduce labor turnover. The Annals of the
+American Academy of Political and Social Science, 17, 10–32.
+Friese, S., Spratto, J. & Pires, D. (2018) Carrying out a computer-aided
+thematic content analysis with ATLAS.ti (IMWI Working Paper).
+*Gaertner, K.N. & Nollen, S.D. (1992) Turnover intentions and desire
+among executives. Human Relations, 45, 447–465.
+Gagné, M. & Deci, E.L. (2005) Self-determination theory and work
+motivation. Journal of Organizational Behavior, 26, 331–362.
+*Gaio Santos, G. & Martins, D. (2021) Linking career success motives
+and career boundaries to repatriates’ turnover intentions: a case
+study. The International Journal of Human Resource Management,
+32, 3458–3501.
+Glebbeek, A.C. & Bax, E.H. (2004) Is high employee turnover really
+harmful? An empirical test using company records. Academy of
+Management Journal, 47, 277–286.
+Godard, J. (2014) The psychologization of employment relations?
+Human Resource Management Journal, 24, 1–18.
+Griffeth, R.W. & Hom, P. (2001) Retaining Valued Employees. Thou-
+sand Oaks, CA: Sage Publications.
+Griffeth, R.W., Hom, P.W., Allen, D.G., Morse, B. & Weinhardt, J.
+(2008) Shock-driven turnover: development and validation of a
+multidimensional measure of the turnover events and shocks scale
+(TESS). Paper presented at the Annual Meeting of the Academy of
+Management, Anaheim, CA.
+*Griffeth, R.W., Hom, P.W. & Gaertner, S. (2000) A meta-analysis of
+antecedents and correlates of employee turnover: update, modera-
+tor tests, and research implications for the next millennium. Jour-
+nal of Management, 26, 463–488.
+Hancock, J.I., Allen, D.G., Bosco, F.A., McDaniel, K.R. & Pierce, C.A.
+(2013) Meta-analytic review of employee turnover as a predictor of
+firm performance. Journal of Management, 39, 573–603.
+*Hancock, J.I., Allen, D.G. & Soelberg, C. (2017) Collective turnover:
+an expanded meta-analytic exploration and comparison. Human
+Resource Management Review, 27, 61–86.
+Harney, B. & Dundon, T. (2006) Capturing complexity: developing an
+integrated approach to analysing HRM in SMEs. Human Resource
+Management Journal, 16, 48–73.
+*Hausknecht, J.P. & Holwerda, J.A. (2013) When does employee
+turnover matter? Dynamic member configurations, productive
+capacity, and collective performance. Organization Science, 24,
+210–225.
+*Hausknecht, J.P. & Trevor, C.O. (2011) Collective turnover at the
+group, unit, and organizational levels: evidence, issues, and impli-
+cations. Journal of Management, 37, 352–388.
+*Hausknecht, J.P., Trevor, C.O. & Howard, M.J. (2009) Unit-level vol-
+untary turnover rates and customer service quality: implications of
+group cohesiveness, newcomer concentration, and size. Journal of
+Applied Psychology, 94, 1068–1075.
+*Heavey, A.L., Holwerda, J.A. & Hausknecht, J.P. (2013) Causes and
+consequences of collective turnover: a meta-analytic review. Jour-
+nal of Applied Psychology, 98, 412–453.
+Hobfoll, S.E. (1989) Conservation of resources: a new attempt at con-
+ceptualizing stress. American Psychologist, 44, 513–524.
+Holtom, B.C. & Inderrieden, E. (2006) Integrating the unfolding
+model and job embeddedness to better understand voluntary
+turnover. Journal of Managerial Issues, 18, 435–452.
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 20 ---
+574
+BOLT et al.
+*Holtom, B.C., Mitchell, T.R., Lee, T.W. & Inderrieden, E.J. (2005)
+Shocks as causes of turnover: what they are and how organizations
+can manage them. Human Resource Management, 44, 337–352.
+*Holtom, B.C., Mitchell, T.R., Lee, T.W. & Eberly, M.B. (2008)
+Turnover and retention research: a glance at the past, a closer
+review of the present, and a venture into the future. The Academy
+of Management Annals, 2, 231–274.
+Hom, P.W., Allen, D.G. & Griffeth, R.W. (2020) Employee Retention
+and Turnover. Why Employees stay or leave. New York, NY: Rout-
+ledge.
+*Hom, P.W. & Griffeth, R.W. (1991) Structural equations modelling
+test of a turnover theory: cross-sectional and longitudinal analy-
+ses. Journal of Applied Psychology, 76, 350–366.
+Hom, P.W., Griffeth, R.W. & Sellaro, C.L. (1984) The validity of Mob-
+ley’s (1977) model of employee turnover. Organizational Behavior
+and Human Performance, 34, 141–174.
+*Hom, P.W., Lee, T.W., Shaw, J.D. & Hausknecht, J.P. (2017) One hun-
+dred years of employee turnover theory and research. Journal of
+Applied Psychology, 102, 530–545.
+*Hom, P.W., Mitchell, T.R., Lee, T.W. & Griffeth, R.W. (2012) Review-
+ing employee turnover: focusing on proximal withdrawal states
+and an expanded criterion. Psychological Bulletin, 138, 831–858.
+*Hulin, C.L. (1968) Effects of changes in job-satisfaction levels on
+employee turnover. Journal of Applied Psychology, 52, 122–126.
+*Huselid, M.A. (1995) The impact of human resource management
+practices on turnover, productivity, and corporate financial perfor-
+mance. Academy of Management Journal, 38, 635–672.
+*Jackofsky, E.F. (1984) Turnover and job performance: an integrated
+process model. The Academy of Management Review, 9, 74–83.
+*Jiang, K., Liu, D., McKay, P.F., Lee, T.W. & Mitchell, T.R. (2012)
+When and how is job embeddedness predictive of turnover? A
+meta-analytic investigation. Journal of Applied Psychology, 97,
+1077–1096.
+*Jo, J. & Ellingson, J.E. (2019) Social relationships and turnover: a
+multidisciplinary review and integration. Group & Organization
+Management, 44, 247–287.
+*Kammeyer-Mueller, J.D., Wanberg, C.R., Glomb, T.M. & Ahlburg,
+D. (2005) The role of temporal shifts in turnover processes: it’s
+about time. Journal of Applied Psychology, 90, 644–658.
+Kaufman, B.E. (2020) The real problem: the deadly combination of
+psychologisation, scientism, and normative promotionalism takes
+strategic human resource management down a 30-year dead end.
+Human Resource Management Journal, 30, 49–72.
+*Kephart, N.C. (1948) Visual skills and labor turnover. Journal of
+Applied Psychology, 32, 51–55.
+*Kirschenbaum, A. & Weisberg, J. (1990) Predicting worker turnover:
+an assessment of intent on actual separations. Human Relations,
+43, 829–847.
+*Klotz, A.C. & Bolino, M.C. (2016) Saying goodbye: the nature,
+causes, and consequences of employee resignation styles. Journal
+of Applied Psychology, 101, 1386–1404.
+Kozlowski, S.W.J. & Klein, K.J. (2000) A multilevel approach to the-
+ory and research in organizations: contextual, temporal, and emer-
+gent processes. In: Klein, K.J. & Kozlowski, S.W.J. (Eds.) Multi-
+level Theory, Research, and Methods in Organizations: Foundations,
+Extensions, and New Directions. San Francisco, CA: Jossey-Bass,
+pp. 3–90.
+*Kriedt, P.H. & Gadel, M.S. (1953) Prediction of turnover among cler-
+ical workers. Journal of Applied Psychology, 37, 338–340.
+*Kuvaas, B. (2006) Performance appraisal satisfaction and employee
+outcomes: mediating and moderating roles of work motivation.
+The International Journal of Human Resource Management, 17,
+504–522.
+*Lee, T.W. & Mitchell, T.R. (1994) An alternative approach: the
+unfolding model of voluntary employee turnover. Academy of
+Management Review, 19, 51–89.
+*Lee, T.W., Mitchell, T.R., Holtom, B.C., McDaniel, L.S. & Hill,
+J.W. (1999) The unfolding model of voluntary turnover: a repli-
+cation and extension. Academy of Management Journal, 42,
+450–462.
+Lepak, D.P. & Snell, S.A. (1999) The human resource architecture:
+toward a theory of human capital allocation and development.
+Academy of Management Review, 24, 31–48.
+Lepak, D.P. & Snell, S.A. (2002) Examining the human resource
+architecture: the relationships among human capital, employ-
+ment, and human resource configurations. Journal of Manage-
+ment, 28, 517–543.
+Li, H.J., Yu, K., Huang, Y. & Jin, X. (2019) Not all leaving is cre-
+ated equal: differentiating the factors of organizational and occu-
+pational turnover intentions. Journal of Personnel Psychology, 18,
+10–22.
+*Liu, D., Mitchell, T.R., Lee, T.W., Holtom, B.C. & Hinkin, T.R. (2012)
+When employees are out of step with coworkers: how job satisfac-
+tion trajectory and dispersion influence individual- and unit-level
+voluntary turnover. Academy of Management Journal, 55, 1360–
+1380.
+Macpherson, A. & Jones, O. (2010) Editorial: Strategies for
+the
+development
+of
+International Journal of Management
+Reviews. International Journal of Management Reviews, 12, pp.
+107–113.
+*Maertz, Jr. C.P. & Campion, M.A. (2004) Profiles in quitting: inte-
+grating process and content turnover theory. Academy of Manage-
+ment Journal, 47, 566–582.
+*Maertz, Jr. C.P. & Griffeth, R.W. (2004) Eight motivational forces and
+voluntary turnover: a theoretical synthesis with implications for
+research. Journal of Management, 30, 667–683.
+March, J. & Simon, H. (1958) Organizations. New York, NY: Wiley.
+*Marsh, R.M. & Mannari, H. (1977) Organizational commitment and
+turnover: a prediction study. Administrative Science Quarterly, 22,
+57–75.
+*Meyer, J.P., Stanley, D.J., Herscovitch, L. & Topolnytsky, L.
+(2002) Affective, continuance, and normative commitment
+to the organization: a meta-analysis of antecedents, corre-
+lates, and consequences. Journal of Vocational Behavior, 61,
+20–52.
+*Mitchell, T.R., Holtom, B.C., Lee, T.W., Sablynski, C.J. & Erez,
+M. (2001) Why people stay: using job embeddedness to pre-
+dict voluntary turnover. Academy of Management Journal, 44,
+1102–1121.
+*Mitchell, T.R. & Lee, T.W. (2001) The unfolding model of voluntary
+turnover and job embeddedness: foundations for a comprehen-
+sive theory of attachment. Research in Organizational Behavior, 23,
+189–246.
+*Mobley, W.H. (1977) Intermediate linkages in the relationship
+between job satisfaction and employee turnover. Journal of
+Applied Psychology, 62, 237–240.
+Mobley, W.H. (1982) Employee Turnover: Causes, Consequences and
+Control. Reading, MA: Addison-Wesley.
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 21 ---
+A CENTURY OF LABOUR TURNOVER RESEARCH
+575
+*Mobley, W.H., Griffeth, R.W., Hand, H.H. & Meglino, B.M. (1979)
+Review and conceptual analysis of the employee turnover process.
+Psychological Bulletin, 86, 493–522.
+*Mobley, W.H., Horner, S.O. & Hollingsworth, A.T. (1978) An eval-
+uation of precursors of hospital employee turnover. Journal of
+Applied Psychology, 63, 408–414.
+Moliterno, T.P. & Ployhart, R.E. (2016) Multilevel models for strat-
+egy research: an idea whose time (still) has come. In: Cinici, C. &
+Dagnino, G.B. (Eds.) Research Methods for Strategic Management.
+New York, NY: Routledge, pp. 51–77.
+*Morrell, K., Loan-Clarke, J., Arnold, J. & Wilkinson, A. (2008) Map-
+ping the decision to quit: a refinement and test of the unfolding
+model of voluntary turnover. Applied Psychology: An International
+Review, 57, 128–150.
+*Morrell, K., Loan-Clarke, J. & Wilkinson, A. (2001) Unweaving
+leaving: the use of models in the management of employee
+turnover. International Journal of Management Reviews, 3,
+pp. 219–244.
+*Mosel, J.N. & Wade, R.R. (1951) A weighted application blank for
+reduction of turnover in department store sales clerks. Personnel
+Psychology, 4, 177–184.
+*Mossholder, K.W., Settoon, R.P. & Henagan, S.C. (2005) A relational
+perspective on turnover: examining structural, attitudinal, and
+behavioral predictors. Academy of Management Journal, 48, 607–
+618.
+*Muchinsky, P.M. & Morrow, P.C. (1980) A multidisciplinary model
+of voluntary employee turnover. Journal of Vocational Behavior,
+17, 263–290.
+*Ng, T.W. & Feldman, D.C. (2007) Organizational embeddedness and
+occupational embeddedness across career stages. Journal of Voca-
+tional Behavior, 70, 336–351.
+*Niederman, F., Sumner, M. & Maertz, Jr. C.P. (2007) Testing and
+extending the unfolding model of voluntary turnover to IT profes-
+sionals. Human Resource Management, 46, 331–347.
+*Nyberg, A.J. & Ployhart, R.E. (2013) Context-emergent turnover
+(CET) theory: a theory of collective turnover. The Academy of
+Management Review, 38, 109–131.
+Ostroff, C. & Bowen, D.E. (2016) Reflections on the 2014 decade
+award: is there strength in the construct of HR system strength?
+Academy of Management Review, 41, 196–214.
+Park, T.-Y. & Shaw, J.D. (2013) Turnover rates and organizational per-
+formance: a meta-analysis. Journal of Applied Psychology, 98, 268–
+309.
+Pickering, C.M. & Byrne, J. (2014) The benefits of publishing system-
+atic quantitative literature reviews for PhD candidates and other
+early career researchers. Higher Education Research and Develop-
+ment, 33, 534–548.
+*Porter, L.W. & Steers, R.M. (1973) Organizational, work, and per-
+sonal factors in employee turnover and absenteeism. Psychological
+Bulletin, 80, 151–176.
+*Porter, L.W., Steers, R.M., Mowday, R.T. & Boulian, P.V. (1974) Orga-
+nizational commitment, job satisfaction, and turnover among psy-
+chiatric technicians. Journal of Applied Psychology, 59, 603–609.
+*Price, J.L. (1975) The measurement of turnover. Industrial Relations
+Journal, 6, 33–46.
+Price, J.L. (1977) The Study of Turnover. Ames, IA: Iowa State Press.
+Price, J.L. & Bluedorn, A.C. (1980) Test of a causal model of turnover
+from organizations. In: Dunkerley, D. & Salaman, G. (Eds.) The
+International Yearbook of Organizational Studies 1979. London:
+Routledge & Kegan Paul, pp. 217–236.
+Price, J.L. & Mueller, C.W. (1981a) A causal model of turnover for
+nurses. Academy of Management Journal, 24, 543–565.
+Price, J.L. & Mueller, C.W. (1981b) Professional Turnover: The Case of
+Nurses. Jamaica, NY: Spectrum.
+Price, J.L. & Mueller, C.W. (1986) Absenteeism and Turnover of Hos-
+pital Employees. Greenwich, CT: JAI Press.
+Purl, J., Hall, K.E. & Griffeth, R.W. (2016) A diagnostic methodology
+for discovering the reasons for employee turnover using shocks
+and events. In: Saridakis, G. & Cooper, C. (Eds.) Research Hand-
+book on Employee Turnover. Cheltenham: Edward Elgar, pp. 213–
+246.
+Rashman, L., Withers, E. & Hartley, J. (2009) Organizational learn-
+ing and knowledge in public service organizations: a system-
+atic review of the literature. International Journal of Management
+Reviews, 11, 463–494.
+Reina, C.S., Rogers, K.M., Peterson, S.J., Byron, K., & Hom, P.W.
+(2018) Quitting the boss? The role of manager influence tactics and
+employee emotional engagement in voluntary turnover. Journal of
+Leadership and Organizational Studies, 25, 5–18.
+Rojon, C., Okupe, A. & McDowall, A. (2021) Utilization and devel-
+opment of systematic reviews in management research: what do
+we know and where do we go from here? International Journal of
+Management Reviews, 23, 191–223.
+*Rubenstein, A.L., Eberly, M.B., Lee, T.W. & Mitchell, T.R. (2018)
+Surveying the forest: a meta-analysis, moderator investigation,
+and future-oriented discussion of the antecedents of voluntary
+employee turnover. Personnel Psychology, 71, 23–65.
+Shankar, K. & Ghosh, S. (2013) A theory of labour turnover and
+knowledge transfer in high-technology industries. Journal of
+Human Capital, 7, 107–129.
+Shaw, J.D., Dineen, B.R., Fang, R. & Vellella, R.F. (2009) Employee–
+organization exchange relationships, HRM practices, and quit
+rates of good and poor performers. Academy of Management Jour-
+nal, 52, 1016–1033.
+*Sheridan, J.E. & Abelson, M.A. (1983) Cusp catastrophe model of
+employee turnover. Academy of Management Journal, 26, 418–436.
+*Shipp, A.J., Furst-Holloway, S., Harris, T.B. & Rosen, R. (2014)
+Gone today but here tomorrow: extending the unfolding model of
+turnover to consider boomerang employees. Personnel Psychology,
+67, 421–462.
+Slichter, S.H. (1919) The Turnover of Factory Labor. New York, NY: D.
+Appleton & Co.
+*Snow, A.J. (1923) Labor turnover and mental alertness test scores.
+Journal of Applied Psychology, 7, 285–290.
+*Steel, R.P. (2002) Turnover theory at the empirical interface: prob-
+lems of fit and function. Academy of Management Review, 27, 346–
+360.
+Steers, R.M. & Mowday, R.T. (1981) Employee turnover and postdeci-
+sion accommodation processes. In: Cummings, L.T. & Staw, R.M.
+(Eds.) Research in Organizational Behavior. Greenwich, CT: JAI
+Press, pp. 235–282.
+*Sturman, M.C., Shao, L. & Katz, J.H. (2012) The effect of culture on
+the curvilinear relationship between performance and turnover.
+Journal of Applied Psychology, 97, 46–62.
+Swider, B.W., Liu, J.T., Harris, T.B. & Gardner, R.G. (2017) Employ-
+ees on the rebound: extending the careers literature to include
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+--- Page 22 ---
+576
+BOLT et al.
+boomerang employment. Journal of Applied Psychology, 102, 890–
+909.
+Tajfel, H. & Turner, J. (1986) The social identity theory of intergroup
+behavior. In: Worchel, S. & Austin, W.G. (Eds.) Psychology of Inter-
+group Relations. Chicago, IL: Nelson-Hall, pp. 7–24.
+*Tang, T.L.-P., Kim, J.K. & Tang, D.S.-H. (2000) Does attitude
+toward money moderate the relationship between intrinsic
+job satisfaction and voluntary turnover? Human Relations, 53,
+213–245.
+Taplin, I. & Winterton, J. (2007) The importance of management style
+in labour retention. International Journal of Sociology and Social
+Policy, 27, 5–18.
+*Taplin, I., Winterton, J. & Winterton, R. (2003) Understanding
+labour turnover in a labour-intensive industry: evidence from the
+clothing industry. Journal of Management Studies, 40, 1021–1046.
+Taylor, F.W. (1911) The Principles of Scientific Management. New York,
+NY: Harper & Brothers.
+*Tett, R.P. & Meyer, J.P. (1993) Job satisfaction, organizational com-
+mitment, turnover intention, and turnover: path analysis based on
+meta-analytic findings. Personnel Psychology, 46, 259–293.
+Thomas, L.D.W. & Tee, R. (2021) Generativity: a systematic review
+and conceptual framework. International Journal of Management
+Reviews. https://doi.org/10.1111/ijmr.12277
+Thompson, P. (2013) Financialization and the workplace: extending
+and applying the disconnected capitalism thesis. Work, Employ-
+ment and Society, 27, 472–488.
+*Trevor, C.O. & Nyberg, A.J. (2008) Keeping your headcount when all
+about you are losing theirs: downsizing, voluntary turnover rates,
+and the moderating role of HR practices. Academy of Management
+Journal, 51, 259–276.
+*Vande Griek, O.H., Clauson, M.G. & Eby, L.T. (2020) Organizational
+career growth and proactivity: a typology for individual career
+development. Journal of Career Development, 47, 344–357.
+*Van der Merwe, R. & Miller, S. (1971) The measurement of labour
+turnover. Human Relations, 24, 233–253.
+*Vandenberg, R.J. & Nelson, J.B. (1999) Disaggregating the motives
+underlying turnover intentions: when do intentions predict
+turnover behavior? Human Relations, 52, 1313–1336.
+*Vardaman, J.M., Allen, D.G., Renn, R.W. & Moffitt, K.R. (2008)
+Should I stay or should I go? The role of risk in employee turnover
+decisions. Human Relations, 61, 1531–1563.
+Vincent, S., Bamber, G.J., Delbridge, R., Doellgast, V., Grady, J. &
+Grugulis, I. (2020) Situating human resource management in
+the political economy: multilevel theorising and opportunities for
+kaleidoscopic imagination. Human Resource Management Jour-
+nal, 30, 461–477.
+Vroom, C.H. (1964) Work and Motivation. New York, NY: Wiley.
+*Wallace, P. (2009) Reasons women chartered accountants leave pub-
+lic accounting firms prior to achieving partnership status: a qual-
+itative analysis. Canadian Journal of Administrative Sciences, 26,
+179–196.
+Wayne, S.J., Shore, L.M. & Liden, R.C. (1997) Perceived organizational
+support and leader–member exchange: a social exchange perspec-
+tive. Academy of Management Journal, 40, 82–111.
+WEF (2020) Jobs of Tomorrow. Mapping Opportunity in the New Econ-
+omy. Geneva: World Economic Forum.
+*Williams, R.C. & Peters, L.H. (1998) Correcting turnover correla-
+tions: a critique. Organizational Research Methods, 1, 88–103.
+*Winterton, J. (2004) A conceptual model of labour turnover and
+retention. Human Resource Development International, 7, 371–390.
+*Woo, S.E. & Allen, D.G. (2014) Toward an inductive theory of stayers
+and seekers in the organization. Journal of Business Psychology, 29,
+683–703.
+*Indicates these were among the 1,375 articles included in the
+syatematic literature review. A full bibliogrpahy of the 1,375 arti-
+cles can be obtained from the authors on request.
+S U P P O RT I N G I N FO R M AT I O N
+Additional supporting information may be found in the
+online version of the article at the publisher’s website.
+How to cite this article: Bolt, E.E.T., Winterton,
+J. & Cafferkey, K. (2022) A century of labour
+turnover research: A systematic literature review.
+International Journal of Management Reviews, 24,
+555–576. https://doi.org/10.1111/ijmr.12294.
+ 14682370, 2022, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ijmr.12294 by Egyptian National Sti. Network (Enstinet), Wiley Online Library on [03/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

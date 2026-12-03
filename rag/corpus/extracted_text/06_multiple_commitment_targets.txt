@@ -1,0 +1,3393 @@
+
+--- Page 1 ---
+Vol.:(0123456789)
+Management Review Quarterly (2026) 76:993–1038
+https://doi.org/10.1007/s11301-025-00500-0
+ORIGINAL PAPER
+Implications of multiple commitment targets for turnover 
+intentions and actual turnover: a systematic literature 
+review
+Maximilian Kellerer1   · Stefan Süß1 
+Received: 22 May 2024 / Accepted: 26 February 2025 / Published online: 24 March 2025 
+© The Author(s) 2025
+Abstract
+Organizational commitment is widely recognized as a reliable indicator of employ-
+ees’ intentions to remain with their organization and their actual turnover behavior. 
+However, employees have commitments to multiple targets, including organizational 
+commitments, interpersonal commitments, and action commitments. The presence 
+of multiple commitments in the workplace requires a scientific overview on which 
+targets of commitment are predictive of employee turnover and how their effects 
+combine. By conducting a systematic literature review, this study aims to examine 
+the implications of multiple commitment targets for employee turnover and sug-
+gest avenues for future research. Leveraging a search across three databases, 86 rel-
+evant articles were identified and synthesized to provide insights into our research 
+questions. The findings of this study not only shed light on the importance of vari-
+ous commitment targets for turnover but also reveal potential directions for future 
+research in this domain.
+Keywords  Multiple commitment targets · Organizational commitment · Employee 
+turnover · Employee retention · Systematic literature review
+JEL Classification  J6 · M5
+1  Introduction
+Decades of research show that organizational commitment is a reliable predictor 
+of employee turnover (Porter et al. 1974; Tett and Meyer 1993; Meyer et al. 2002; 
+Cooper-Hakim and Viswesvaran 2005; Güzeller and Celiker 2020). However, 
+ *	 Stefan Süß 
+	
+Stefan.Suess@hhu.de
+1	
+Chair of Business Administration, in Particular Work, Human Resource Management 
+and Organization Studies, Faculty of Business Administration and Economics, Heinrich Heine 
+University Düsseldorf, Düsseldorf, Germany
+
+
+--- Page 2 ---
+994
+	
+M. Kellerer, S. Süß 
+commitment in the workplace is not limited to the organization, as employees can be 
+committed to multiple targets (Becker 2016; Klein et al. 2022). For example, employ-
+ees may exhibit commitment to their occupations, unions, clients or customers, work-
+groups, and supervisors (Stinglhamber et al. 2002; Morin et al. 2011; Meyer et al. 
+2021). Research increasingly emphasizes that considering multiple commitments 
+provides a more accurate reflection of contemporary workplace realities and predicts 
+relevant outcome variables more precisely (Reichers 1985; Becker 1992; Klein et al. 
+2012). This includes the most prominent outcome in commitment research, namely 
+employee turnover (Mowday et al. 1982; Riketta 2002; Vandenberghe 2009).
+The concept of multiple commitments has a long academic history (Reichers 
+1985; Becker 2016), with notable growth in scholarly interest in recent years (van 
+Rossenberg et al. 2018; Meyer 2021; Klein et al. 2022), resulting in an accumu-
+lation of substantial evidence on multiple commitments’ impact on turnover inten-
+tions and actual turnover (e.g., Stinglhamber et al. 2002; Vandenberghe and Bentein 
+2009; Askew et al. 2013; Yalabik et al. 2017). However, the field remains narrowly 
+concentrated, as the dominant focus on organizational commitment means that the 
+exploration of other commitment targets has been limited, leading to an incomplete 
+and compartmentalized understanding of the broader construct (Becker 2016; van 
+Rossenberg et al. 2022). Much of the existing research has focused on the nature 
+of commitment, rather than its targets. This can be attributed in part to Meyer and 
+Allen’s (1991) influential three-component model, which differentiates between 
+affective (want to), continuance (need to), and normative (ought to) commitment. 
+Although this model has been pivotal in shaping the study of commitment, it com-
+plicates studying multiple commitments, as each commitment needs to be examined 
+through the lens of these three dimensions. To address this challenge, Klein et al. 
+(2012) reintroduced a unidimensional conceptualization, emphasizing target-neu-
+trality to simplify the study of multiple commitments. Despite these advancements, 
+research on multiple commitments remains scattered within the broader commit-
+ment literature. The increasing scholarly interest in this topic, combined with the 
+heightened sensitivity of more recent conceptualizations of commitment to its appli-
+cability to multiple targets (e.g., Meyer and Herscovitch 2001; Klein et al. 2012) call 
+for systematic aggregation and synthesis of the accumulated evidence.
+Prior literature reviews studying the relationship between commitment and turnover 
+have focused on organizational commitment only (e.g., Steel and Ovalle 1984; Wag-
+ner 2007; Chemolli 2010; Gellatly and Hedberg 2016; Güzeller and Celiker 2020), 
+thereby overlooking other potential targets of commitment. This narrow focus results 
+in an incomplete understanding, since organizational commitment is not generizable 
+to other targets (Klein et al. 2012) and since other targets may be more salient or even 
+more influential depending on the work context (Becker et al. 1996; van Rossenberg 
+et al. 2022). Furthermore, the majority of existing literature reviews on commitment 
+and employee turnover focus either on turnover intentions (e.g., Güzeller and Celiker 
+2020), or actual turnover (e.g., Wagner 2007), or they fail to differentiate between the 
+two (e.g., Gellatly and Hedberg 2016). Examining both constructs provides a broader 
+understanding of the turnover process, spanning cognitive deliberation and behavioral 
+execution, and addresses a limitation in prior research, where one construct is often 
+studied in isolation (Griffeth et al. 2000; Rubenstein et al. 2015).
+
+
+--- Page 3 ---
+995
+Implications of multiple commitment targets for turnover…
+Against this background, this systematic literature review aims to analyze the 
+implications of multiple commitment targets for turnover intentions and actual turn-
+over and to disclose future research avenues. By considering both turnover inten-
+tions as well as actual turnover, we broaden insights into the turnover process (Mob-
+ley 1977; Steers and Mowday 1981) and assess how the effects may differ when 
+distinguishing between intent and behavior (Sheeran and Webb 2016). This review 
+also contributes to the ongoing discourse on the phenomenon of multiple commit-
+ments (e.g., Becker 2016; van Rossenberg et al. 2018; Klein et al. 2022) by syn-
+thesizing existing research on their relationship with turnover outcomes. It provides 
+a comprehensive overview of current knowledge on how multiple commitments 
+influence the turnover process, particularly by elucidating how these commitments 
+interact—addressing a key gap in understanding whether and when they produce 
+synergistic or conflicting effects (Klein et al. 2022). Furthermore, it provides practi-
+cal guidance for organizations on how various combinations of commitments can 
+support workforce retention while also outlining avenues for future research in this 
+field.
+2  Conceptual foundations
+2.1  Targets of commitment
+Although various definitions exist, commitment is commonly understood as “a force 
+that binds an individual to a course of action of relevance to a target” (Meyer and 
+Herscovitch 2001, p. 299) or “a volitional psychological bond reflecting dedication 
+to and responsibility for a particular target” (Klein et al. 2012, p. 137). These defini-
+tions underscore the notion that commitment is directed toward targets, also known 
+as foci (Meyer and Allen 1997) or units (Mueller and Lawler 1999), indicating a 
+specific focal point to which an individual’s commitment is directed. The concept 
+of commitment to multiple targets is attributed to Reichers (1985), who built upon 
+the foundational work of Gouldner (1958) and Mowday et al. (1982). Over time, the 
+notion of multiple commitments emerged as a central theme in commitment research 
+(Becker 2009, 2016; Becker et al. 2018). In contemporary work contexts, a variety 
+of targets that encompass diverse entities (e.g., organizations or unions), social con-
+tacts inside or outside the organization (e.g., coworkers or customers), goals (e.g., 
+career), and even abstract conceptions (e.g., organizational change) are possible.
+To classify the employees’ multifaceted targets of commitment, Klein et  al. 
+(2009) propose three primary categories: (1) Organizational commitments, (2) inter-
+personal commitments, and (3) action commitments.
+(1) Organizational commitments are those that extend across all macro-level 
+organizations, including the employing organization, its subsidiaries (Presbitero 
+et al. 2019), unions, agencies and client organizations for temporary agency work-
+ers (Cicellin et al. 2022; Menatta et al. 2022). Besides, organizational commitments 
+also include commitments that are linked to professional dimensions, such as com-
+mitment to one’s occupation or career (Vandenberghe 2009; Meyer and Espinoza 
+2016).
+
+
+--- Page 4 ---
+996
+	
+M. Kellerer, S. Süß 
+(2) Interpersonal Commitments, which are also referred to as social commitments 
+(Vandenberghe 2016), are the commitments individuals have to various stakeholders 
+in the workplace, including commitments to workgroups, supervisors, and custom-
+ers (Becker 2009; Vandenberghe 2016). Commitment to customers can be subsumed 
+under the broader category of beneficiary commitment (e.g., Valéau et  al. 2013; 
+Alfes et al. 2015), which encompasses not just customers, but anyone who benefits 
+from one’s work. This inclusive approach ensures coverage of commitments beyond 
+traditional customer relationships. Some scholars have implicitly applied this logic. 
+For instance, Meyer et  al. (2021) operationalize commitment to police employ-
+ees’ customers by considering citizens who are the beneficiaries of police work as 
+customers. Another example is from Courcy et al. (2019), who measure university 
+employees’ commitment to students as customers.
+(3) Finally, action commitments pertain to practical objectives, such as projects, 
+goals, and organizational change initiatives (Neubert and Wu 2009; Meyer and 
+Anderson 2016). While organizational and interpersonal commitments may influ-
+ence the development of action commitments, action commitments can exist inde-
+pendent of organizational or interpersonal targets. Action commitments can also 
+be conceptualized and measured at a collective level (e.g., team goal commitment; 
+Aubé and Rousseau 2005).
+Table 1 provides an overview of the targets that fall within the outlined catego-
+ries, along with a column that lists closely related targets. The latter is because some 
+targets are labeled varyingly, despite high contentual overlap.
+2.2  Turnover intentions and actual turnover
+Employee turnover, defined as the voluntary separation initiated by an employee 
+(Hom and Griffeth 1995), has been a cornerstone of organizational behav-
+ior research over the last decades (Hom et al. 2017). It excludes other forms of 
+exit, such as layoffs, dismissals, or retirements (Hom and Griffeth 1995). This 
+concept has garnered extensive attention due to its profound implications for 
+Table 1   Categorization of commitment targets
+Categories
+Targets
+Closely related targets
+Organizational commitments Organization
+Employer, firm, parent company, local company (Nguyen 
+et al. 2015)
+Occupation
+Profession, job, work, career (Lee et al. 2000)
+Union
+–
+Interpersonal commitments
+Workgroup
+Coworkers, team, department (Wombacher and Felfe 
+(2017)
+Supervisor
+–
+Beneficiaries Customers, clients (Valeáu et al. 2013)
+Action commitments
+Tasks
+Projects, objectives (Schaffer and Manegold 2018)
+Goals
+Organizational change, change initiatives (Herscovitch and 
+Meyer 2002)
+
+
+--- Page 5 ---
+997
+Implications of multiple commitment targets for turnover…
+organizations, encompassing financial costs, operational disruptions, and work-
+force morale (Oh and Chhinzer 2021; George 2022). In examining turnover, 
+scholars have highlighted two key constructs: (1) turnover intentions and (2) 
+actual turnover. Together, these constructs provide complementary insights into 
+the turnover process, spanning the psychological decision-making phase and the 
+behavioral act of leaving.
+(1) Turnover intentions refer to an employee’s conscious decision to leave 
+their current organization within a defined period (Mobley et al. 1979). As the 
+most proximal predictor of actual turnover, turnover intentions reflect the cul-
+mination of cognitive and affective evaluations, including dissatisfaction, per-
+ceived alternatives, and the costs of quitting (Steers and Mowday 1981). Mob-
+ley’s (1977) process model of turnover, one of the most influential contributions 
+in this domain (Hom et al. 2017; Lee et al. 2017), positioned turnover intentions 
+as a pivotal intermediary between distal factors—such as job dissatisfaction—and 
+actual turnover. The model outlines a linear sequence in which dissatisfaction 
+prompts thoughts of quitting, followed by job search behaviors, the evaluation 
+of alternatives, and ultimately, the formation of turnover intentions, which then 
+leads to actual turnover.
+Steers and Mowday (1981) emphasized that turnover intentions encapsulate the 
+final stage of the decision-making process, making them the most reliable predictor 
+of turnover. Meta-analytic evidence supports this view, demonstrating that turnover 
+intentions exhibit stronger correlations with actual turnover than any other anteced-
+ent, including job satisfaction or alternative evaluations (Steel and Ovalle 1984; 
+Griffeth et al. 2000). Consequently, turnover intentions often serve as a proxy for 
+actual turnover in studies where quit behavior data are unavailable (Jiang et  al. 
+2012). Despite their predictive power, turnover intentions are inherently distinct 
+from actual turnover, as numerous contextual and personal factors—such as eco-
+nomic conditions or family obligations—can prevent employees from translating 
+intentions into behavior (Hom et al. 2012; Ramesh and Gelfand 2010; Rubenstein 
+et al. 2015).
+(2) Actual turnover represents the definitive act of an employee leaving his/her 
+organization. Unlike turnover intentions, which reflect the decision-making phase, 
+actual turnover captures the final behavioral outcome. Theoretical models, including 
+Mobley’s (1977) process model and later extensions (e.g., Lee and Mitchell 1994; 
+Steel 2002), underscore the importance of studying both constructs to understand 
+the full spectrum of employee withdrawal. While turnover intentions provide insight 
+into employees’ motivations and cognitive processes, actual turnover offers a con-
+crete measure of organizational exit.
+In this systematic literature review, turnover intentions and actual turnover are 
+examined as distinct but interrelated outcomes of commitment. Turnover intentions 
+capture the psychological antecedents of withdrawal, while actual turnover reflects 
+the definitive act of employee departure (Mobley 1977; Steers and Mowday 1981).
+This dual focus also allows exploration of how antecedents of turnover, such as 
+multiple commitments, influence the psychological and behavioral phases of turno-
+ver. By integrating these constructs, this review provides a comprehensive frame-
+work for understanding and addressing employee retention.
+
+
+--- Page 6 ---
+998
+	
+M. Kellerer, S. Süß 
+3  Research questions
+Given the coexistence of multiple commitments, the question arises how they 
+jointly affect turnover outcomes. Specific combinations could create synergistic 
+effects that amplify their impact or compensatory effects where stronger com-
+mitments offset weaker ones (Johnson et al. 2009; Tsoumbris and Xenikou 2010; 
+Klein et al. 2022). Other commitments may be in conflict with each other because 
+they might place incompatible demands on employees due to limited resources 
+like time and attention (Reichers 1986; Kinnie and Swart 2012; van Rossenberg 
+et al. 2018).
+One attempt to explain how specific commitments relate to outcome variables 
+is the matching hypothesis, which is grounded in Fishbein and Ajzen’s (1975) 
+principle of compatibility. Drawing on the matching hypothesis, scholars reason 
+that organizational commitment should be the primary predictor of employee 
+turnover (Vandenberghe et al. 2004; Van Steenbergen and Ellemers 2009; Schoe-
+mmel and Jønsson 2014). This is because leaving the organization is a behavior 
+that is directed to the organization, which makes commitment to the organization 
+the best aligned predictor, thus creating a compatible match between the attitudi-
+nal and behavioral target (Becker 1992; Lavelle et al. 2007). However, turnover 
+could be seen as a behavior that is not only directed to the organization per se, 
+as it might also have broader implications for other targets within or outside the 
+organization (Paillé et al. 2011; Sahoo et al. 2024). For example, an employee 
+may be conscious of the fact that departure from the organisation may result in 
+a shortage of personnel within the workgroup, necessitating a redistribution of 
+responsibilities by the supervisor and potentially requiring customers to adapt to 
+a new representative or business partner. Conversely, employees might consider 
+leaving the organization, if they feel disconnected from their occupation, even if 
+they are committed to the organization. Hence, while the act of turnover is organ-
+izational in nature, strong commitment to other targets may be just as relevant for 
+turnover intentions and actual turnover, especially if the targets of commitment 
+are perceived as being impacted by the decision to leave the organization (Paillé 
+et al. 2011).
+This reasoning aligns with Lewin’s (1943) field theory, which emphasizes psy-
+chological proximity—the idea that the most immediate and salient elements in 
+an employee’s environment are likely to have the strongest impact on their behav-
+ior. For instance, commitments to supervisors or workgroups may be more prox-
+imal to employees, influencing their day-to-day experiences more directly than 
+their overall organizational commitment (Becker et  al. 1996). Therefore, while 
+the organization as a whole might be perceived as more distant or abstract, more 
+immediate commitments could exert stronger influences on turnover decisions.
+Considering the interplay between broader organizational commitment and 
+more psychologically proximal targets, it is essential to investigate how various 
+commitments—beyond organizational commitment alone—influence turnover 
+intentions and actual turnover (Wasti and Can 2008). Specifically, it is important 
+to analyze how the effects of commitments, such as organizational commitment, 
+
+
+--- Page 7 ---
+999
+Implications of multiple commitment targets for turnover…
+may shift when other commitments are considered simultaneously. This approach 
+allows for a more nuanced examination of the mediating and moderating effects 
+of commitments on turnover outcomes, thereby facilitating a more comprehen-
+sive understanding of the extent to which turnover intentions and actual turnover 
+are influenced by specific combinations of commitments. In light of this, we pro-
+pose the following research question:
+RQ1  To what degree are turnover intentions and actual turnover affected by the 
+interplay between multiple commitments?
+Identifying concrete gaps within the expansive research on commitment and turn-
+over outcomes presents a considerable challenge (Becker 2016). This is particularly 
+true for studies on multiple commitments, as they remain scattered in the large body 
+of research, due to the heavy focus on organizational commitment (Becker 2016; 
+van Rossenberg et al. 2018). Pinpointing areas for essential new research requires 
+a comprehensive and systematic assessment of the field’s current status (McKin-
+ley et al. 1999; Grant and Booth 2009). By synthesizing the existing body of work, 
+researchers can gain a clearer understanding of the limitations within the literature 
+and uncover unexplored areas that warrant further investigation.
+This review takes on the vital task of inspecting, analyzing, and synthesiz-
+ing the recommendations for future research provided by the studies in our sam-
+ple. By systematically aggregating insights and suggestions from these works, we 
+bridge existing knowledge with untapped opportunities for advancement (Grant and 
+Booth 2009; Munn et al. 2018). This approach not only highlights specific, action-
+able research avenues but also reveals overarching patterns and thematic priorities 
+within the commitment literature. These findings provide the foundation for advanc-
+ing theoretical and empirical exploration, contributing meaningfully to the ongoing 
+discourse on multiple commitments (van Rossenberg et al. 2018; Klein et al. 2022) 
+and their implications for turnover outcomes (Yalabik et al. 2017).
+Furthermore, this review goes beyond identifying individual research gaps by 
+offering an integrated perspective on the future directions that the field might 
+take. For instance, it examines the need for comparative studies that explore the 
+interaction and relative importance of different commitment targets, the develop-
+ment of target-neutral frameworks, and the investigation of contextual factors that 
+moderate the effects of multiple commitments. In doing so, this review provides a 
+roadmap for scholars to deepen our understanding of how multiple commitments 
+influence employee behavior in increasingly complex organizational settings.
+By systematically synthesizing these insights, this review not only enriches our 
+understanding of multiple commitments and their implications but also equips 
+researchers with a targeted agenda for future inquiry. These efforts underscore the 
+broader value of this review in its potential to shape future research, particularly 
+within the context of turnover—a critical outcome for organizations (Holtom 
+et al. 2008; Cloutier et al. 2015).
+Accordingly, our second research question is designed to synthesize these 
+insights into actionable contributions:
+
+
+--- Page 8 ---
+1000
+	
+M. Kellerer, S. Süß 
+RQ2  What are avenues for future research?
+4  Methods
+4.1  Identification of articles
+To identify relevant articles for our review, we conducted a database-driven 
+approach. This was decided to provide a wider coverage than a search strategy that 
+is restricted to a selected list of journals (Hiebl 2021). To ensure a comprehensive 
+search, we chose three academic databases (Green et al. 2006; Vassar et al. 2017), 
+based on their respective size and relevance to management- and psychology-related 
+research (Hiebl 2021; Kunisch et al. 2023): Web of Science, Scopus, PsycINFO. We 
+filtered for articles written in English in databases that had options for filtering for 
+language and otherwise excluded articles written in foreign languages during the 
+primary screening. English is widely considered as the lingua franca of global sci-
+ence (Drubin and Kellogg 2012), and the majority of publications in leading inter-
+national journals are in English (Flowerdew and Habibie 2021).
+Both authors collaboratively and iteratively developed a search string aimed at 
+identifying articles focused on multiple commitments and their relationship with 
+turnover intentions or actual turnover. The search string was structured in two parts: 
+The first part included the terms (1) multiple commitments, (2) workplace commit-
+ments, (3) commitment foci, and (4) commitment target* to capture studies address-
+ing multiple commitments. These terms were separated by the operator OR, so that 
+any single term could yield relevant articles. The selection of terms aimed to maxi-
+mize the chances of identifying studies on multiple commitments, incorporating 
+terms like foci and targets, which are often used interchangeably in the literature 
+(van Dick et al. 2006; Klein et al. 2014).
+The second part of the search string focused on terms related to turnover, includ-
+ing (1) turnover, (2) retention, (3) attrition, (4) intention to leave, (5) intention to 
+stay, (6) job search, (7) quit*, (8) resign*, and (9) withdraw*. These terms were 
+chosen to reflect the various ways turnover-related constructs are labeled in the liter-
+ature (Thin et al. 2022; Tolksdorf et al. 2022). The wildcard symbol (*) was applied 
+to capture all possible word endings, including suffixes or plural forms. The com-
+plete search string is provided in Table 3 of the Appendix.
+The search was set to apply to article titles, abstracts, and keywords. In Web of 
+Science, this corresponded to the Topic field, which includes the title, abstract, key-
+word plus, and author keywords. For Scopus, the search was applied to article title, 
+abstract, keywords, while for PsycINFO, the search fields included title, abstract, 
+heading word, and key concepts.
+Conducted comprehensively across the selected databases through the end of 
+December 2024, the search yielded a total of 1,923 articles. The removal of dupli-
+cates was facilitated by using Rayyan, an artificial-intelligence-based tool tailored 
+for use in systematic reviews (Ouzzani et  al. 2016; Olofsson et  al. 2017). After 
+
+
+--- Page 9 ---
+1001
+Implications of multiple commitment targets for turnover…
+duplicate removal, a refined set of 1,891 articles remained eligible for the subse-
+quent screening process.
+4.2  Screening process
+During the primary and secondary screening of articles, any uncertainties or 
+cases of doubt were openly discussed in the author team. The full screening pro-
+cess is visualized in a PRISMA flow diagram in Fig. 1.
+Primary screening was conducted by reading the articles’ abstracts. To qualify 
+for secondary screening, articles had to satisfy certain inclusion criteria (Sny-
+der 2019; Hiebl 2021): First, they had to have been published in a peer-reviewed 
+journal. We relied on Beall’s (2021) list of predatory publishers to exclude arti-
+cles that were published in open-access journals with problematic peer-review 
+processes. Second, articles had to address employee-related commitments, as 
+other scientific disciplines explore relationships between commitment and turno-
+ver beyond the scope of employment, such as the relationship between therapy 
+commitment and drop-out rates (Ong et al. 2018). Third, as our study examines 
+Fig. 1   PRISMA flow diagram
+
+
+--- Page 10 ---
+1002
+	
+M. Kellerer, S. Süß 
+multiple commitments, articles had to address at least two commitment targets. 
+Most of the articles failed this inclusion criterion, because they focus only on 
+organizational commitment. In sum, 1792 articles did not meet the inclusion cri-
+teria and were removed as a result of primary screening, leaving 101 articles for 
+secondary screening.
+The secondary screening phase involved full-text assessments to ensure that the 
+remaining articles aligned with the inclusion criteria and would contribute to the 
+purpose of our literature review. This process uncovered instances of articles that 
+did not directly address relationships between commitments and turnover (e.g., 
+Demir et al. 2009). In other cases, the context of work or employment was not suf-
+ficient (e.g., Kunnen 2009), mostly because articles did not capture employee com-
+mitments. For instance, a study by Ashill et  al. (2008) was excluded because it 
+measures how employees perceive their management’s commitment and not their 
+own commitment. Twentynine articles were excluded as a result of the secondary 
+screening process, leaving 72 articles.
+As a final step, we applied forward and backward searches of the 72 articles that 
+remained after primary and secondary screening to identify additional articles and 
+minimize the chances of bias tied to our search string (Adams et al. 2017; Hiebl 
+2021). These searches yielded an addition of 14 articles—6 gained from forward 
+searches and 8 from backward searches—leaving a final sample of 86 articles for our 
+literature review.
+To extract and synthesize relevant information from the research articles, we fol-
+lowed Webster and Watson’s (2002) concept-centric approach. This process involved 
+creating a concept matrix to systematically organize the data from each article. For 
+every article in the sample, we recorded key details such as the title, authors, year of 
+publication, journal, number and types of commitment targets addressed, commit-
+ment definitions, and methodological information (including study design, measure-
+ment scales, and sample characteristics). We also collected information on key vari-
+ables, main findings, limitations, and suggestions for future research (Snyder 2019). 
+Once all relevant information was extracted, we categorized the findings according 
+to each research question (Booth et al. 2016). We then analyzed the aggregated find-
+ings, identifying recurring themes and concepts within the literature to construct our 
+answers to the research questions (Kunisch et al. 2023). Throughout the synthesis 
+process, open discussions among the author team ensured a thorough and consistent 
+interpretation of the data.
+4.3  Disclosure of the review sample
+The final sample consisted of 86 articles that were published across 54 journals. The 
+Journal of Vocational Behavior was the most frequent publisher (11 articles), fol-
+lowed by The International Journal of Human Resource Management (8 articles). 
+The remaining articles were spread among other journals, with several journals 
+appearing only once. The full list of journals is shown in Table 4 in the Appendix.
+
+
+--- Page 11 ---
+1003
+Implications of multiple commitment targets for turnover…
+The identified articles span a 39-year period, starting with Reichers (1985). As 
+shown in Fig. 2, the publication trend fluctuates over the years but demonstrates an 
+overall linear increase, reaching its peak in 2015 with nine publications. This growth 
+may reflect varying levels of scholarly interest, potentially influenced by events such as 
+the Ohio State Conference on Commitment, which received a record number of sub-
+missions in November 2014 (Klein 2016), likely contributing to the peak number of 
+publications in the following year.
+The articles explore a variety of combinations of commitment targets, as summa-
+rized in Table 2. The most frequently studied combination is commitment to the organi-
+zation paired with commitment to the occupation, reflecting the strong theoretical 
+and practical interest in understanding how these two commitments jointly influence 
+employee behavior.
+The articles showcase a wide geographical distribution of samples, featuring coun-
+tries from North America (35%), Europe (31%), Asia (25%), Africa (3%), and six arti-
+cles with a global focus (8%). Frequent samples are employees from healthcare (e.g., 
+Mueller et al. 1992; Cohen 2000, 2005; Du et al. 2019), educational institutes (e.g., 
+Yousaf et al. 2015; Cooper et al. 2016) and corporate organizations (e.g., Ingram and 
+Lee 1990; Tetteh et al. 2020).
+With regard to methodology, 70 articles use cross-sectional research designs, while 
+11 articles employ longitudinal designs and 5 articles are of conceptual nature. The 
+articles’ data collections processes rely primarily on questionnaires (75 articles) and 
+interviews (6 articles). Twelve articles conduct latent profile analyses and 3 articles use 
+psychometric approaches.
+The full list of articles is presented in Table 4 in the Appendix.
+Fig. 2   Publication development
+
+
+--- Page 12 ---
+1004
+	
+M. Kellerer, S. Süß 
+5  How are turnover intentions and actual turnover affected 
+by the interplay between multiple commitments? (Results RQ1)
+5.1  The interplay between occupational commitment and organizational 
+commitment
+Within our literature review, the most frequently studied combination of commit-
+ments is occupational commitment and organizational commitment (Table 2). His-
+torically, these two commitments were seen as inherently incompatible (Gouldner 
+1958). For a long time, it was believed that individuals could psychologically attach 
+themselves either to their occupation or their organization, with increased attach-
+ment in one area leading to decreased attachment in the other. However, this view 
+has evolved, as recent studies demonstrate a positive relationship between occupa-
+tional and organizational commitment (Ingram and Lee 1990; Desrochers and Dahir 
+2000; Schoemmel et  al. 2015; Yousaf et  al. 2015). Person-centered research fur-
+ther supports this, showing that employees can be strongly committed to both their 
+occupation and organization simultaneously (Morin et al. 2015; Cooper et al. 2016; 
+Meyer et al. 2019). The extent to which employees dually commit to their occu-
+pation and organization is contingent upon contextual factors, including the type 
+of profession, labor market dynamics, the hierarchical status within the organiza-
+tional structure, and the form of employment (Cohen 2007; Kim and Mueller 2011; 
+Cooper et al. 2016).
+Table 2   Identified combinations of commitment targets
+*In one article the targets could not be categorized due to their methodological nature with a rather 
+exploratory focus on commitment targets
+Commitment targets
+Frequency
+Organization and occupation
+36
+Organization and supervisor
+9
+Organization, supervisor, workgroup
+7
+Organization, occupation, beneficiaries, supervisor, workgroup
+5
+Organization and beneficiaries
+4
+Organization and union
+4
+Organization and workgroup
+4
+Organization, occupation, beneficiaries, workgroup
+3
+Organization, occupation, workgroup
+3
+Organization, top management, supervisor, workgroup
+3
+Organization, occupation, supervisor, workgroup
+2
+Organization, beneficiaries, supervisor, workgroup
+1
+Organization, occupation, beneficiaries
+1
+Organization, occupation, supervisor
+1
+Organization, union, work ethic
+1
+Parent company and local operation
+1
+Total
+85*
+
+
+--- Page 13 ---
+1005
+Implications of multiple commitment targets for turnover…
+Several studies reveal that both occupational and organizational commitment are 
+directly negatively related to turnover intentions (Vandenberghe et al. 2001; Chang 
+et al. 2006; Yousaf et al. 2015; Paillé et al. 2016; Desselle et al. 2022), suggesting 
+that occupational commitment explains variance in turnover intentions beyond what 
+organizational commitment alone can account for (Tsoumbris and Xenikou 2010). 
+In fact, Yousaf et al. (2015) found the effect of occupational commitment on turno-
+ver intentions to be stronger than that of organizational commitment. Conversely, 
+some studies found significant negative correlations between organizational commit-
+ment and turnover intentions, but non-significant ones for occupational commitment 
+(Veurink and Fischer 2011; Schoemmel et al. 2015; Rošková et al. 2024). In two 
+articles, the authors obtained even positive correlations (Kim and Chang 2014; Yala-
+bik et al. 2017). Some of these studies report that occupational commitment predicts 
+the intention to change the occupation, but not the intention to change the organiza-
+tion (Ingram and Lee 1990; Turner and Chelladurai 2005; Chang et al. 2006; Som-
+ers et al. 2020). As a result, examining direct effects leads to conflicting conclusions.
+In light of these contradictory findings, exploring the interactive effects between 
+occupational and organizational commitment may offer valuable insights by under-
+standing their combined impact. Person-centered studies consistently show that 
+employees who are highly committed to both their occupation and organization 
+exhibit the lowest turnover intentions (Morin et al. 2015; Cooper et al. 2016; Meyer 
+et  al. 2019). Similarly, variable-centered studies find that the negative relation-
+ship between organizational commitment and turnover intentions is stronger when 
+occupational commitment is high (Kim and Chang 2014; Yousaf et al. 2015). This 
+suggests that when occupational commitment is high, turnover intentions fluctuate 
+more based on changes in organizational commitment, whereas when occupational 
+commitment is low, this fluctuation is less pronounced. Yalabik et al. (2017) explain 
+this by stating that employees strongly committed to their occupation are often 
+actively enhancing their skills to meet professional standards and engage in network-
+ing activities, which boosts their employability and increases their career options, 
+especially when their skills are transferable across organizations or industries. As 
+a result, these employees tend to be less dependent on their current employer and 
+may develop turnover intentions more quickly unless they also feel committed to the 
+organization.
+To cultivate organizational commitment among highly occupationally committed 
+employees, organizations need to create an environment that allows them to apply 
+and further develop their professional skills. This involves recognizing the profes-
+sional goals and expectations of these employees (Jørgensen and Becker 2015), pro-
+viding stimulating assignments and projects (Allen et al. 1999; Olsen et al. 2016), 
+and implementing HR practices that enhance commitment (Yousaf et  al. 2018; 
+Valéau et al. 2021b), such as offering opportunities for skill development, internal 
+promotions, and financial support for further education (Yalabik et al. 2017; Yousaf 
+et al. 2018; Du et al. 2019). By fostering an environment that supports the profes-
+sional growth of highly occupationally committed employees, organizations are 
+more likely to cultivate a workforce that is dually committed—both to their occupa-
+tion as well as to their organization (Yousaf et al. 2018). While this dual commit-
+ment reduces the likelihood of turnover intentions, it remains relatively ambiguous 
+
+
+--- Page 14 ---
+1006
+	
+M. Kellerer, S. Süß 
+how both commitments jointly affect actual turnover, with the study of Van Steen-
+bergen and Ellemers (2009) being an exception. Their results indicate that only con-
+tinuance organizational commitment predicts actual turnover.
+5.2  The interplay between workgroup commitment and/or supervisor 
+commitment and organizational commitment
+While organizational commitment has traditionally been considered the primary 
+predictor of turnover intentions and actual turnover, several studies in our sample 
+of articles highlight the importance of employees’ commitment to their supervi-
+sors and workgroups in explaining turnover outcomes. For instance, Vandenberghe 
+and Bentein (2009) found that commitment to supervisors significantly predicted 
+both turnover intentions and actual turnover, independent of organizational com-
+mitment. Commitment to the workgroup can play an equally significant role in 
+predicting turnover outcomes, as studies demonstrate that workgroup commitment 
+can explain variance in turnover intentions beyond what could be accounted for by 
+organizational commitment alone (Meyer et al. 2015; Saboe et al. 2015; Wombacher 
+and Felfe 2017). In the study of Schoemmel and Jønsson (2014), which sampled 
+healthcare employees, commitment to the workgroup even emerged as the strong-
+est predictor of quitting intentions, compared to occupational and organizational 
+commitment.
+A cross-national comparison by Felfe and Yan (2009) found that the correlation 
+between workgroup commitment and turnover intentions in China to be significantly 
+more negative than in an individualistic national context, suggesting that workgroup 
+commitment are particularly potent in a collectivistic context. However, Vance et al. 
+(2020) found in an US sample that employees who felt a strong sense of attach-
+ment to their workgroup were less likely to leave the organization, regardless of their 
+overall commitment to the organization. These findings align with Lewin’s field the-
+ory and the salience hypothesis, which posit that immediate and proximal relation-
+ships exert greater influence on employees’ decision to stay or leave (Mathieu 1991; 
+Becker et al. 1996). Accordingly, the effects of workgroup commitment and super-
+visor commitment on turnover outcomes are often attributed to the proximity and 
+direct impact on day-to-day work experiences of these targets (Askew et al. 2013; 
+Schoemmel and Jønsson 2014).
+Moreover, commitment to the workgroup or supervisor can provide a buffer 
+against turnover, even when organizational commitment is low. This means that 
+when organizational commitment falters, commitment to the workgroup (Huyghe-
+baert et al. 2019) or the supervisor (Lapointe et al. 2013; Huyghebaert et al. 2019) 
+can compensate by reducing the likelihood of turnover intentions. This suggests 
+that employees with strong ties to their workgroups or supervisors are less likely to 
+leave, particularly in cases where organizational commitment is weak.
+Further analysis on interactive effects by person-centered studies show that 
+employees with dual commitments to both their team and the organization exhibited 
+the lowest turnover intentions (Wombacher and Felfe 2017). This suggests that the 
+combination of strong interpersonal bonds with colleagues and a sense of loyalty 
+
+
+--- Page 15 ---
+1007
+Implications of multiple commitment targets for turnover…
+to the organization can significantly reduce the intention to leave. Similarly, Meyer 
+et al. (2015) showed that employees with high levels of commitment to both their 
+supervisors and the organization have the lowest rates of actual turnover, as these 
+dual commitments reinforced their attachment to the workplace. This is confirmed 
+by variable-centered studies where commitment to the organization, workgroup, and 
+supervisor had incremental synergistic effects, where the combination of commit-
+ments reduced turnover intentions more effectively than any single commitment tar-
+get alone (Askew et al. 2013; Holzwarth et al. 2021). This highlights the importance 
+of viewing turnover outcomes through the lens of multiple commitments and under-
+standing how they interact to shape employee retention.
+5.3  The interplay between union commitment and organizational commitment
+Early theories, such as those by Gouldner (1958), proposed that union and organiza-
+tional commitment were inherently incompatible. This “zero-sum” view suggested 
+that employees could not maintain strong commitments to both entities—com-
+mitment to one would weaken commitment to the other. However, contemporary 
+research has largely refuted this assumption, showing that employees can indeed be 
+committed to the union and the organization simultaneously. Studies suggest that 
+the relationship between these commitments can be positive, particularly in envi-
+ronments where the industrial relations climate is cooperative (Kim and Rowley 
+2006; Robinson et  al. 2012)​. In such contexts, employees are able to view their 
+union and organization as complementary, fostering a mutually supportive environ-
+ment where dual commitments can coexist. Redman and Snape (2016) found that in 
+workplaces with positive union-management relations, employees were more likely 
+to be strongly committed to both their union and employer. Thus, while adversarial 
+climates may provoke tension between the two commitments, cooperative industrial 
+relations environments can encourage a harmonious balance, allowing both commit-
+ments to thrive without conflict.
+Union commitment adds complexity to the relationship between organizational 
+commitment and turnover outcomes. Employees who are committed to both the 
+union and the organization generally exhibit lower turnover intentions compared to 
+those committed to just one entity (Robinson et al. 2012). This suggests that strong 
+union support, when aligned with organizational goals, can buffer against turnover 
+intentions by reinforcing an employee’s overall attachment to their workplace (Xu 
+and Hu 2018). However, studies indicate that combining high union commitment 
+with low organizational commitment results in increased turnover intentions (Kim 
+and Chang 2014; Redman and Snape 2016)​. This could occur when employees feel 
+more aligned with union objectives, particularly in conflictual industrial relations 
+environments, which might prompt them to leave the organization if they perceive it 
+to be working against union goals (Snape et al. 2000). Thus, the interaction between 
+union and organizational commitment can either reduce or heighten turnover inten-
+tions depending on the broader context in which these commitments are situated.
+When considering actual turnover, dual commitment to the union and the 
+organization tends to be associated with lower rates of departure. Employees 
+
+
+--- Page 16 ---
+1008
+	
+M. Kellerer, S. Süß 
+who maintain strong ties to both their union and their organization are gener-
+ally less likely to quit, as they benefit from the support of both entities (Fulla-
+gar and Barling 1991). However, when union and organizational commitments 
+are misaligned, high union commitment may fail to deter actual turnover, par-
+ticularly if employees feel that the union cannot protect their interests within the 
+organization.
+5.4  The interplay between commitment to beneficiaries and organizational 
+commitment
+Beneficiaries, such as customers or clients, are a highly salient target of commitment 
+(Valéau et al. 2021a). However, commitment to beneficiaries does not generally pre-
+dict turnover intentions when considered alongside organizational commitment, as 
+observed across various contexts, including auditors’ commitment to clients (Valéau 
+et al. 2021a), voluntary workers’ commitment to people in need (Alfes et al. 2015), 
+and hospital employees’ commitment to patients (Stinglhamber et al. 2002). Inter-
+estingly, Yalabik et  al. (2017) even hypothesized a positive relationship between 
+beneficiary commitment and turnover intentions, which contrasts the common view 
+that any workplace commitment is negatively related to turnover outcomes (Klein 
+and Park 2020). They suggest that employees in professional service roles may 
+extend their social networks through collaborations with external clients, potentially 
+blurring organizational boundaries and thus facilitating turnover (Swart et al. 2014). 
+However, their findings do not support this hypothesis, as they find no significant 
+relationship between beneficiary commitment and turnover intentions.
+Research on the interaction between organizational commitment and beneficiary 
+commitment reveals both complementary and conflicting dynamics. For instance, 
+Meyer et al. (2021) found that employees who feel moderately to highly committed 
+to both their organization and clients have lower turnover intentions and higher job 
+satisfaction. This suggests that a dual commitment to the organization and benefi-
+ciaries can yield synergistic effects, thereby reducing turnover when both commit-
+ments are aligned (Houle et al. 2023). Valéau et al. (2013; 2021a) add that—with 
+the direct effect of commitment to beneficiaries on turnover intentions being insig-
+nificant—its interaction with organizational commitment shows that the influence of 
+commitment to beneficiaries on turnover intentions intensifies when organizational 
+commitment is low (Valéau et al. 2013; Valéau et al. 2021a, b). It needs to be noted 
+though that in the sample of these studies the relationship with the beneficiaries was 
+nested within the organization, which means that the beneficiaries where embedded 
+in the organization, which may facilitate alignment between organizational commit-
+ment and commitment to beneficiaries. However, organizational demands can con-
+flict with client-focused values, which can increase the likelihood of turnover due to 
+role conflict (Naik and Srinivasan 2016). Meyer et al. (2021) illustrate this using a 
+person-centered approach with a study on police officers, showing that some officers 
+were committed to citizens but not the organization and those where the ones exhib-
+iting the highest turnover intentions among their six identified commitment profiles.
+
+
+--- Page 17 ---
+1009
+Implications of multiple commitment targets for turnover…
+5.5  Insights from combining five or more commitments
+The results presented so far lead to the assumption that combining organizational 
+commitment with other workplace commitments invariably leads to improved 
+employee retention. This raises the critical question of whether an increasing num-
+ber of commitments within an organization inherently increases employees’ inten-
+tion of staying. Empirical evidence from the reviewed studies with five or more 
+commitments provides insights into this multifaceted issue.
+For instance, Morin et al. (2011) suggest that employees who demonstrate mul-
+tiple strong commitments, such as to their organization, customers, supervisor, and 
+workgroup, tend to exhibit lower turnover intentions due to the synergistic effects 
+of these alignments. This aligns with the notion that a broader sense of attachment 
+might increase psychological investment in the organization, reducing turnover 
+intentions.
+However, the findings are not uniformly straightforward. Perreira et al. (2018) 
+caution that the cumulative effect of multiple commitments is not always additive. 
+When commitments conflict, as is sometimes the case with high commitment to spe-
+cific targets like supervisors or workgroups (Cohen 2003), employees may experi-
+ence role conflict or competing loyalties. These dynamics can potentially negate the 
+positive effects of multiple commitments and even increase the likelihood of turno-
+ver. Similarly, Courcy et al. (2019) observed that workplace stressors could diminish 
+the protective effect of high commitment levels to multiple targets, suggesting that 
+contextual factors play a moderating role.
+Furthermore, Stinglhamber et al. (2002) provide evidence that affective commit-
+ment to various workplace targets, including the occupation, organization, work-
+group, customers and supervisors, contributes significantly to predicting turnover 
+intentions. Yet, this predictive power diminishes when the commitment to one tar-
+get, such as the organization, is disproportionately weak. This observation under-
+scores the importance of balanced commitments; an overemphasis on one target 
+might lead to imbalances that exacerbate turnover intentions.
+Synthesizing these perspectives, the evidence suggests that while multiple com-
+mitments can enhance retention, the relationship is complex and influenced by the 
+nature of the commitments, their alignment, and the surrounding work environment. 
+An increasing number of commitments does not automatically decrease turnover; 
+instead, the quality, compatibility, and context of these commitments determine their 
+effectiveness in fostering employee retention (Houle et al. 2023).
+6  What are avenues for future research? (Results RQ3)
+6.1  Considering individuality among employees
+Studying the intricate relationships among multiple commitments and their impact 
+on turnover outcomes is a complex yet imperative endeavor that necessitates an 
+approach that can capture the dynamic interactions and conflicts among commit-
+ment targets (Johnson et al. 2009; Wombacher and Felfe 2017). In response to this, 
+
+
+--- Page 18 ---
+1010
+	
+M. Kellerer, S. Süß 
+articles from our sample frequently call to intensify person-centered approaches 
+to study multiple commitments (e.g., Becker 1992; Morin et al. 2015; Meyer et al. 
+2019). The goal of person-centered research is to identify subpopulations of individ-
+uals based on within-group similarites (Woo et al. 2024), which can be classified as 
+commitment profiles (e.g., Becker and Billings 1993; Tsoumbris and Xenikou 2010; 
+Caliskan et al. 2024). The approach relaxes the assumption of homogeneity in the 
+sampled population by acknowledging the potential for heterogeneity in how targets 
+(but also mindsets; Meyer et al. 2013) of commitment combine across subpopula-
+tions (Meyer and Morin 2016). This approach accommodates the possibility that 
+competing theoretical propositions regarding how commitments combine and relate 
+to other variables may hold true for different subpopulations. By embracing this 
+approach, researchers may be able to unravel the heterogeneous nature of configura-
+tions of commitments and their implications for employee turnover. Person-centered 
+approaches require a paradigmatic shift in how research questions are framed, mov-
+ing away from a correlational approach that centers on variables to a configurational 
+approach that centers on persons (Delbridge and Fiss 2013; Morin 2016).
+In addition to person-centered approaches, qualitative research offers a promising 
+way to study multiple commitments. So far, few studies such as those by Bennett 
+et al. (2009) and Jørgensen and Becker (2015) delve into the qualitative aspects of 
+multiple commitments, how employees experience them and how these experiences 
+are connected to turnover intentions. Exploring employees’ experiences through 
+interviews can unveil nuanced commitment targets that current research may over-
+look. Investigating how employees subjectively define and conceptualize their 
+organizations could provide deeper insights into organizational commitment from 
+a subjective standpoint (Maertz et al. 2002). Such qualitative approaches can enrich 
+our understanding of the intricate interplay between commitments and turnover, 
+offering valuable perspectives on this complex relationship.
+6.2  Bridging the gap between intentions and behavior
+Measuring actual turnover is challenging for several reasons. First, organizations 
+may hesitate to share turnover data due to confidentiality concerns or fear of repu-
+tational damage (Hom and Griffeth 1995). Unlike self-reported turnover intentions, 
+actual turnover data often require formal collaboration with companies, making it 
+less accessible. Second, the measure of actual turnover usually requires longitudi-
+nal research designs. Panaccio and Vandenberghe (2011) recommend long time lags 
+between measurements to facilitate examinations of the long-term effects of com-
+mitment on turnover and how commitments interact over time (Stinglhamber and 
+Vandenberghe 2003; Vance et al. 2020). However, such studies are resource-inten-
+sive, requiring significant time, funding, and logistical support to monitor whether 
+employees leave their organization after initial data collection (Mitchell and Lee 
+2001). Third, once employees leave, either the employees are hard to find or their 
+response rates to surveys are usually low (Johnsrud and Rosser 2002; Tsaousoglou 
+et al. 2022).
+
+
+--- Page 19 ---
+1011
+Implications of multiple commitment targets for turnover…
+Given these obstacles, it is understandable that nearly 80% of articles in our 
+sample investigate only turnover intentions. Despite considerable acknowledgment 
+in the literature that turnover intentions are the best immediate predictor of actual 
+turnover (Mobley 1977), intentions remain fundamentally different from behavior. 
+Employee turnover is best understood as a dynamic process that is susceptible to 
+various intervening factors (Mobley 1977). For instance, lack of recognition for 
+good performance, conflicts with supervisors, and rumors regarding organizational 
+changes like mergers or plans to downsize may result in the intention to leave an 
+organization (Kirschenbaum and Weisberg 1990). Yet, the translation from inten-
+tion into action is often dependent on other factors, such as macroeconomic condi-
+tions (Selden and Moynihan 2000), health status (Price 2004), family responsibili-
+ties (Porter and Steers 1973), and limited alternative job opportunities (Hom et al. 
+1992).
+Although measuring turnover intentions is a pragmatic approach, it is only the 
+measure of actual turnover that can yield objective insights. Consequently, the oper-
+ationalisation of turnover intentions as the primary outcome measure of turnover in 
+the study design is constrained by limitations, as frequently reported by articles in 
+our sample (e.g., Cohen 2000; Tsoumbris and Xenikou 2010; Meyer et al. 2021). 
+In instances where the collection of data on actual turnover is unfeasible due to the 
+presence of associated challenges, it is recommended to consider the incorporation 
+of alternative indicators of turnover in conjunction with turnover intentions. For 
+example, Somers et al. (2000, 2020) measure job search behaviour as a behavioural 
+indicator of turnover.
+6.3  Diversifying research contexts
+Our sample of articles encompasses employees across diverse occupations, indus-
+tries, and countries, underscoring that the relationship between commitment and 
+turnover is highly context-dependent. The predictive power of specific commit-
+ment targets varies depending on the occupational and cultural setting. For instance, 
+workgroup commitment has been found to be a stronger predictor of turnover than 
+organizational commitment among nurses (Stinglhamber et  al. 2002; Schoemmel 
+and Jønsson 2014; Somers et al. 2020). This finding likely stems from the central 
+role of teamwork in nursing, where strong collaboration among team members is 
+crucial to daily operations and professional success. In such contexts, workgroup 
+dynamics may have a more immediate and tangible influence on retention decisions 
+than organizational loyalty.
+However, the ways in which the effects of commitment differ across cultural set-
+tings remain less clear. For example, studies examining individualist and collectivist 
+cultures suggest that the role of specific commitment targets might vary significantly 
+based on broader cultural values (Felfe and Yan 2009; Wasti et al. 2016). While 
+individualist cultures might prioritize personal achievements and autonomy, collec-
+tivist cultures often emphasize group harmony and shared goals, potentially alter-
+ing the relative influence of workgroup or organizational commitment. Despite these 
+
+
+--- Page 20 ---
+1012
+	
+M. Kellerer, S. Süß 
+theoretical propositions, empirical evidence on these cultural differences is limited 
+and warrants further exploration.
+A significant number of studies in our sample emphasize the need to broaden 
+research contexts to address these gaps and advance the understanding of commit-
+ment and turnover (Cohen 2000; Stinglhamber et al. 2002; Ciftcioglu et al. 2011; 
+Paillé et al. 2016; Meyer et al. 2019; Somers et al. 2020; Holzwarth et al. 2021). 
+Expanding research contexts can uncover patterns or dynamics that are currently 
+overlooked. For example, our review entails many studies that sample white-collar 
+workers, but an absence of studies examining blue-collar workers, a population that 
+represents a substantial segment of the workforce. Studying their experiences could 
+offer unique insights into the interplay between commitment and turnover, as their 
+working conditions, career paths, and organizational relationships often differ mark-
+edly from those of white-collar employees.
+Furthermore, Askew et al. (2013) argue that contextual exploration should not 
+be limited to broad categorizations such as occupations, industries, or countries. 
+Instead, it should include more precise contextual measurements that can illuminate 
+underlying dynamics. For example, researchers investigating workgroup commit-
+ment should consider variables such as group cohesion or interdependence among 
+team members, which can significantly shape the strength and impact of workgroup 
+commitment. Similarly, organizational size may influence the salience of different 
+commitment targets, as employees in smaller organizations might develop closer 
+bonds with coworkers, whereas those in larger organizations may feel more aligned 
+with departmental or organizational goals (Kim and Chang 2014).
+6.4  Considering context‑relevant commitment targets
+Diversifying research contexts holds promise for revealing hidden targets of com-
+mitment (Cooper-Hakim and Viswesvaran 2005; Askew et al. 2013; Jørgensen and 
+Becker 2015; Meyer et  al. 2021). Albeit, distinctions among commitment targets 
+must be both conceptually meaningful and supported empirically. Early studies 
+establish discriminant validity among targets of commitment (Becker et al. 1996; 
+Bishop and Scott 2000), with subsequent research bolstering this evidence. Con-
+firmatory factor analyses consistently support the parallel existence of distinct com-
+mitment targets and confirm that these targets often have divergent antecedents and 
+consequences (Becker and Kernan 2003; Vandenberghe and Bentein 2009; Panaccio 
+and Vandenberghe 2011).
+Commitment targets external of organizational boundaries, such as those with a 
+non-work focus, are promising for further exploration. For instance, commitment to 
+family members or leisure activities are recognized in the social psychology domain 
+but remain largely unexplored in management research (Robinson et  al. 2012), 
+despite their growing significance in the workplace (Borgmann et al. 2019). Bennett 
+et al. (2009) is the only study in our sample that delves into personal commitments 
+
+
+--- Page 21 ---
+1013
+Implications of multiple commitment targets for turnover…
+by demonstrating their relevance to retirement intentions among nurses age 45 and 
+above.
+Thus, examining only organizational commitment often does not fully capture the 
+rich contexts in which employees are embedded. In some cases, it is not even clear 
+to whom organizational commitment refers to, given, for instance, temporary agency 
+workers or expatriates, who are likely to commit to more than one organization at 
+once (Felfe et al. 2008; Nguyen et al. 2015; Menatta et al. 2022).
+7  Limitations
+Our literature review is subject to several limitations, which may influence the 
+robustness and generalizability of our findings. First, the selection and analysis of 
+the literature relied on subjective judgments by the researchers. Although we sought 
+to enhance reliability by employing explicit inclusion criteria and following a sys-
+tematic and transparent approach, subjective interpretation inevitably introduces 
+potential biases. These biases could affect the comprehensiveness of the sample and 
+the conclusions drawn, particularly if key studies were inadvertently excluded or 
+marginally relevant studies were overrepresented.
+Second, the scope of our search was constrained by the subjective nature of our 
+search string. Despite iterative refinement through consultations with experts in 
+commitment research, the retrieval of an additional 14 articles through forward and 
+backward searches indicates that the search string may be somewhat restrictive. This 
+limitation raises the possibility that other relevant studies, which might have altered 
+or enriched our findings, were missed. The incomplete retrieval of relevant articles 
+could result in a narrower understanding of the relationship between multiple com-
+mitments and turnover outcomes.
+Third, our review was restricted to articles published in English, which may have 
+limited the inclusiveness of our findings. While we acknowledge that foreign-lan-
+guage studies often include English abstracts, this approach does not fully mitigate 
+the exclusion of potentially valuable non-English studies. For example, one article 
+in French (Vandenberghe 2015) was excluded despite meeting the inclusion criteria 
+based on its abstract. The exclusion of non-English studies may skew findings by 
+favoring research traditions and perspectives predominantly represented in English-
+language publications.
+Fourth, our review focused exclusively on the concept of commitment and did 
+not consider related constructs such as employee engagement (Albrecht and Dineen 
+2016), identification (van Dick 2016), attachments (Gagné and Howard 2016), or 
+psychological contracts (Hansen and Griep 2016). While this decision ensured depth 
+in our analysis of commitment, it may have overlooked important complementary 
+constructs that also influence turnover outcomes. The exclusion of these constructs 
+might have limited the breadth of our conclusions and omitted interactions that 
+could refine our understanding of turnover processes (Fisch and Block 2018).
+
+
+--- Page 22 ---
+1014
+	
+M. Kellerer, S. Süß 
+Fifth, there was considerable heterogeneity in how commitment and turnover 
+were defined and measured across studies in our sample. Within our sampled arti-
+cles, definitions included unidimensional (e.g., Porter et al. 1974; Klein et al. 2012) 
+and multidimensional (e.g., Meyer and Allen 1991; Meyer and Herscovitch 2001) 
+conceptions of commitment. Additionally, some studies applied different definitions 
+depending on the target of commitment (e.g., Boshoff and Mels 2000; Shim and 
+Rohrbaugh 2011; Koslowsky et al. 2012), while a few did not provide a clear defini-
+tion at all (e.g., Wombacher and Felfe 2017; Desselle et al. 2022). Such variation has 
+significant implications for our findings. For instance, multidimensional definitions 
+inherently suggest behavioral consequences, implying that committed employees 
+are less likely to leave their organizations (Desselle et al. 2022). The diverse defi-
+nitions also resulted in the use of at least ten different scales to measure organiza-
+tional commitment, with some studies focusing solely on the affective component 
+while neglecting the normative and continuance dimensions (e.g., Saboe et al. 2015; 
+Courcy et al. 2019; Tetteh et al. 2020). Similarly, variability in how turnover was 
+measured, specifically the intention to leave the organization, introduces the risk 
+of measurement bias. This poses a risk to the synthesis and interpretation of our 
+results, as it could obscure the true relationships between multiple commitments and 
+turnover outcomes or lead to inconsistent findings (Pettigrew and Roberts 2006). 
+Consequently, while our review provides valuable insights, its conclusions must be 
+interpreted with caution, as they are contingent on the diverse methodologies and 
+definitions employed in the reviewed studies.
+8  Conclusion
+This systematic review offers a comprehensive exploration of how multiple commit-
+ments influence turnover outcomes, particularly turnover intentions and actual turn-
+over. The findings challenge the traditional focus on organizational commitment as 
+the sole determinant of turnover, demonstrating that other workplace commitments 
+contribute uniquely to understanding employee retention (Becker and Kernan 2003; 
+Vandenberghe and Bentein 2009). These commitments, whether of professional, 
+relational, or task-oriented nature, collectively shape employees’ decisions to stay or 
+leave, highlighting the necessity of adopting a multifocal approach in commitment 
+research (Klein et al. 2012; Morin et al. 2015).
+The interplay between different commitment targets emerges as a crucial area of 
+investigation. Synergistic effects are observed when employees exhibit strong com-
+mitment to multiple targets (Askew et al. 2013). The findings of this review sug-
+gest that employees with a broad and robust network of commitments across their 
+workplace are more inclined to remain with their organization. Particularly, because 
+research indicates that strong commitments to certain targets can offset lower levels 
+of commitment to other targets (e.g., Lapointe et al. 2013; Huyghebaert et al. 2019). 
+
+
+--- Page 23 ---
+1015
+Implications of multiple commitment targets for turnover…
+However, commitments can come into conflict, depending on the context and indi-
+vidual (Meyer et al. 2021). When commitments are misaligned, the likelihood of 
+turnover increases (Houle et al. 2023). Overall, these findings highlight the benefits 
+of organizations fostering environments that support the integration and compability 
+of various commitments.
+The review also highlights gaps in the current research landscape. A predominant 
+focus on turnover intentions rather than actual turnover limits the generalizability 
+of findings (Griffeth et al. 2000; Rubenstein et al. 2015). While turnover intentions 
+provide valuable insights into the psychological aspects of withdrawal, they do not 
+capture the complexities of actual employee departures, which are influenced by 
+external and situational factors. Future research should prioritize examining actual 
+turnover using longitudinal designs and innovative methodologies to address the 
+inherent challenges of measuring this outcome (Hom and Griffeth 1995; Panaccio 
+and Vandenberghe 2011; Vandenberghe et al. 2017).
+There is also a need to explore commitments and their effects across diverse 
+workplace contexts, as the dynamics of multiple commitments and their turno-
+ver implications can vary between them (Felfe and Yan 2009; Askew et al. 2013). 
+Broadening research contexts can uncover patterns that enhance theoretical under-
+standing and inform practical strategies for employee retention. Studies that address 
+varying organizational sizes, industries, and cultural settings are crucial for cap-
+turing the full spectrum of commitment and turnover dynamics (Wasti et al. 2016; 
+Meyer et al. 2019). This may also help to identify underexplored commitment tar-
+gets and to integrate them into future studies. Commitments to family, leisure, or 
+other personal interests, while recognized in social psychology (Cohen 2003), have 
+been largely absent from turnover research in organizational settings (Robinson 
+et al. 2012). As remote work and flexible arrangements blur traditional boundaries 
+between work and personal life, investigating these targets becomes increasingly rel-
+evant for understanding modern employee behavior.
+From a practical standpoint, organizations stand to benefit greatly from insights 
+into the interplay of multiple commitments. In particular, by cultivating commit-
+ment to multiple targets within their workforce, organizations can enhance their 
+probability of retaining valued employees (Yalabik et al. 2017). Therefore, initia-
+tives such as targeted HR strategies and leadership development programs that har-
+monize organizational objectives with employees’ broader commitments can play a 
+crucial role in reducing turnover risks (Olsen et al. 2016; Valéau et al. 2021a).
+In conclusion, this review emphasizes the necessity of understanding turnover 
+through the lens of multiple commitments, shedding light on their nuanced interplay 
+and collective impact on intentions to leave the organization and the actual act of 
+leaving. By synthesizing findings across 86 articles of diverse research contexts, this 
+study contributes to the understanding of the commitment-turnover relationship and 
+provides avenues for future research that can further enrich this field.
+
+
+--- Page 24 ---
+1016
+	
+M. Kellerer, S. Süß 
+Appendix
+See Tables 3, 4 and 5.
+Table 3   Search string
+Searched concept
+Search terms
+Search fields
+Commitment
+“multiple commitments” OR “workplace 
+commitments” OR commitment foci OR 
+commitment target*
+Title, abstract, and keywords
+Turnover outcomes
+turnover OR retention OR attrition OR 
+intention to leave OR intention to stay 
+OR job search OR quit* OR resign* OR 
+withdraw*
+Title, abstract, and keywords
+Table 4   Bibliographic sources of articles
+Journal name
+n
+Impact factor
+Journal of Vocational Behavior
+11
+11.1
+The International Journal of Human Resource Management
+8
+5.6
+Asia Pacific Business Review
+3
+2.9
+British Journal of Management
+3
+5.6
+Human Performance
+3
+2.2
+Academy of Management Review
+2
+16.4
+Canadian Journal of Behavioural Science
+2
+2.5
+International Journal of Manpower
+2
+3.3
+Journal of Applied Psychology
+2
+9.9
+Journal of Organizational Behavior
+2
+6.8
+Personnel Review
+2
+3.2
+Psychological Bulletin
+2
+22.4
+Social Behavior and Personality
+2
+1.2
+Academy of Management Journal
+1
+10.5
+American Journal of Health System Pharmacy
+1
+2.7
+Comptabilité-Contrôle-Audit
+1
+0.2
+Educational and Psychological Measurement
+1
+2.1
+Employee Relations
+1
+2.2
+European Journal of Psychological Assessment
+1
+2.5
+European Journal of Tourism Research
+1
+2.9
+European Journal of Work and Organizational Psychology
+1
+4.0
+European Management Journal
+1
+7.5
+Human Relations
+1
+5.7
+Human Resource Management Journal
+1
+5.8
+Human Resource Management Review
+1
+8.2
+Industrial Marketing Management
+1
+8.9
+
+
+--- Page 25 ---
+1017
+Implications of multiple commitment targets for turnover…
+Table 4   (continued)
+Journal name
+n
+Impact factor
+Industrial Relations
+1
+1.4
+International Journal of Contemporary Hospitality Management
+1
+11.6
+International Journal of Organizational Analysis
+1
+n.a
+Journal of Advanced Nursing
+1
+3.1
+Journal of Business and Psychology
+1
+3.7
+Journal of Chinese Human Resource Management
+1
+2.3
+Journal of Cross-Cultural Psychology
+1
+2.4
+Journal of Interpersonal Violence
+1
+2.6
+Journal of Leadership and Organizational Studies
+1
+5.0
+Journal of Management
+1
+9.3
+Journal of Managerial Psychology
+1
+3.6
+Journal of Nursing Management
+1
+4.7
+Journal of Occupational and Organizational Psychology
+1
+6.2
+Journal of Personnel Psychology
+1
+1.6
+Journal of Psychology in Africa
+1
+1.2
+Journal of Research in Nursing
+1
+3.1
+Journal of Sport Management
+1
+3.5
+New Zealand Journal of Psychology
+1
+0.6
+Organizational Research Methods
+1
+9.5
+Perceptual and Motor Skills
+1
+1.6
+Public Personnel Management
+1
+3.0
+Total
+86
+5.8 (average)
+
+
+--- Page 26 ---
+1018
+	
+M. Kellerer, S. Süß 
+Table 5   Full list of articles in the review sample
+No
+Author(s)
+Year of 
+Public
+Methodology
+Commitment targets
+Definition/
+measurement of 
+commitment
+Sample
+National context
+Turnover outcomes
+Organizational commit-
+ments
+Interpersonal com-
+mitments
+Action com-
+mitments
+1
+Alfes et al
+2015
+Quantitative, cross-
+sectional
+Organization
+Beneficiaries
+Meyer et al. (2006)
+534 volunteers
+United Kingdom
+Turnover intentions
+2
+Allen et al
+1999
+Quantitative, cross-
+sectional
+Occupation, organization
+Mowday et al. 
+(1982)
+476 alumini women’s 
+liberal art college
+USA
+Actual turnover
+3
+Askew et al
+2013
+Quantitative, cross-
+sectional
+Organization
+Workgroup, 
+supervisor
+Meyer and Allen 
+(1997), Stingl-
+hamber et al. 
+(2002)
+279 working students
+USA
+Turnover intentions
+4
+Baruch and 
+Winkelmann-
+Gleed
+2002
+Quantitative, cross-
+sectional
+Occupation, organization
+Porter et al. (1974)
+92 Community Health 
+Service employees
+United Kingdom
+Turnover intentions
+5
+Becker
+1992
+Mixed methods, 
+longitudinal
+Top management, organi-
+zation
+Workgroup, 
+supervisor
+O’Reilly and Chat-
+man (1986)
+Time 1: 763 employees 
+of military supply 
+company
+Time 2: 440 employees 
+of military supply 
+company
+USA
+Turnover intentions
+6
+Becker and Bill-
+ings
+1993
+Quantitative, cross-
+sectional
+Top management, organi-
+zation
+Workgroup, 
+supervisor
+O’Reilly and Chat-
+man (1986)
+763 employees of military 
+supply company (only 
+time 1 data)
+USA
+Turnover intentions
+7
+Bennett et al
+2009
+Qualitative, cross-
+sectional
+Occupation, organization
+Morrow (1983) 
+Baruch and 
+Winkelmann-
+Gleed (2002)
+37 nurses over age 45
+United Kingdom
+Turnover intentions
+8
+Boshoff and Mels
+2000
+Quantitative, cross-
+sectional
+Organization
+Workgroup, 
+supervisor
+Mowday et al. 
+(1979)
+382 accountants/teachers/
+office administrative 
+personnel
+South Africa
+Turnover intentions
+9
+Boswell et al
+2012
+Quantitative, cross-
+sectional
+Dual organization
+Meyer et al. (1993, 
+affective only)
+623 contract workers
+USA
+Turnover intentions
+10
+Carmeli and 
+Gefen
+2005
+Quantitative, cross-
+sectional
+Occupation, organization
+Morrow (1983), 
+Allen and 
+Meyer (1990)
+228 social workers from 
+healthcare institutions
+Israel
+Turnover intentions
+
+
+--- Page 27 ---
+1019
+Implications of multiple commitment targets for turnover…
+Table 5   (continued)
+No
+Author(s)
+Year of 
+Public
+Methodology
+Commitment targets
+Definition/
+measurement of 
+commitment
+Sample
+National context
+Turnover outcomes
+Organizational commit-
+ments
+Interpersonal com-
+mitments
+Action com-
+mitments
+11
+Chan et al
+2011
+Quantitative, cross-
+sectional
+Organization
+Workgroup, 
+supervisor
+Vandenberghe 
+et al. (2004; 
+affective)
+252 employees from a 
+joint venture company
+China
+Turnover intentions
+12
+Chang et al
+2006
+Quantitative, cross-
+sectional
+Occupation, organization
+Blau (1989), 
+Meyer et al. 
+(1993), Morrow 
+(1983)
+340 nurses
+Taiwan
+Turnover intentions
+13
+Cohen
+1996
+Quantitative, cross-
+sectional
+Occupation, organization
+Porter et al. 
+(1974), Blau 
+(1985), Allen 
+and Meyer 
+(1990)
+238 nurses
+Canada
+Turnover intentions
+14
+Cohen
+2000
+Quantitative, cross-
+sectional
+Occupation, organization
+Workgroup
+Porter et al. 
+(1974), Blau 
+(1986), Randall 
+and Cote (1991)
+283 nurses
+Israel
+Actual turnover and 
+turnover inten-
+tions
+15
+Cohen
+2005
+Quantitative, cross-
+sectional
+Union, organization
+Gordon et al. 
+(1980), Meyer 
+and Allen 
+(1991)
+489 nurses
+Israel
+Turnover intentions
+16
+Cohen
+2007
+Review
+Occupation,organization
+Multiple defini-
+tions discussed
+/
+Global
+Actual turnover
+17
+Cohen and Freund
+2005
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer and Allen 
+(1984), Blau 
+(1985)
+327 community center 
+managers
+Israel
+Turnover intentions
+18
+Cooper et al
+2016
+Quantitative, cross-
+sectional
+Occupation, organization
+Supervisor
+Klein et al. (2012)
+468 university employees 
+(half of them with 
+short-term contracts)
+Finland
+Turnover intentions
+19
+Cooper-Hakim 
+and Viswes-
+varan
+2005
+Review
+Union, occupation, 
+organization
+Work ethic
+Porter et al. (1974)
+997 articles
+Global
+Actual turnover and 
+turnover inten-
+tions
+
+
+--- Page 28 ---
+1020
+	
+M. Kellerer, S. Süß 
+Table 5   (continued)
+No
+Author(s)
+Year of 
+Public
+Methodology
+Commitment targets
+Definition/
+measurement of 
+commitment
+Sample
+National context
+Turnover outcomes
+Organizational commit-
+ments
+Interpersonal com-
+mitments
+Action com-
+mitments
+20
+Courcy et al
+2019
+Quantitative, cross-
+sectional
+Occupation, organization
+Beneficiaries, 
+workgroup, 
+supervisor
+Morin et al. (2009, 
+2013)
+1228 university 
+employees
+Canada
+Turnover intentions
+21
+Desrochers and 
+Dahir
+2000
+Quantitative, cross-
+sectional
+Occupation, organization
+Morrow (1983)
+210 employees
+USA
+Turnover intentions
+22
+Desselle et al
+2022
+Quantitative, cross-
+sectional
+Occupation, organization
+None
+384 pharmacy technicians
+USA
+Turnover intentions
+23
+Du et al
+2019
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer et al. (1993)
+692 healthcare workers
+Taiwan
+Turnover intentions
+24
+Felfe and Yan
+2009
+Quantitative, cross-
+sectional
+Organization
+Workgroup
+Meyer et al. 
+(1993), Stingl-
+hamber et al. 
+(2002)
+235 clerical workers
+Germany & China
+Turnover intentions
+25
+Freund
+2017
+Quantitative, cross-
+sectional
+Occupation, organization
+Blau (1989), 
+Becker et al. 
+(2009)
+202 managers in 
+community-based 
+organizations
+Israel
+Turnover intentions
+26
+Holzwarth et al
+2021
+Quantitative, cross-
+sectional
+Organization
+Workgroup, 
+supervisor
+Allen and Meyer 
+(1990)
+3317 employees from a 
+multinational industrial 
+company from the 
+automotive sector
+Global
+Turnover intentions
+27
+Houle et al
+2023
+Quantitative, cross-
+sectional
+Occupation, organization
+Beneficiaries, 
+workgroup, 
+supervisor
+Meyer and Her-
+scovitch (2001), 
+Perreira etal. 
+(2018)
+443 newcomers (ten-
+ure < 12 months)
+Canada
+Turnoverintentions
+28
+Huang et al
+2007
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer and Allen 
+(1993)
+326 auditors
+Taiwan
+Turnover intentions
+29
+Huyghebaert et al
+2019
+Quantitative, cross-
+sectional
+Organization
+Supervisor
+Meyer and 
+Herscovitch 
+(2001), Bentein 
+et al. (2005), 
+Vandenberghe 
+and Bentein 
+(2009)
+244 nurses
+France
+Turnover intentions
+
+
+--- Page 29 ---
+1021
+Implications of multiple commitment targets for turnover…
+Table 5   (continued)
+No
+Author(s)
+Year of 
+Public
+Methodology
+Commitment targets
+Definition/
+measurement of 
+commitment
+Sample
+National context
+Turnover outcomes
+Organizational commit-
+ments
+Interpersonal com-
+mitments
+Action com-
+mitments
+30
+Ingram and Lee
+1990
+Quantitative, cross-
+sectional
+Occupation, organization
+Porter et al. (1974)
+235 salespeople from 
+industrial firms
+USA
+Turnover intentions
+31
+Johnson et al
+2010
+Review
+Klein et al. (2012)
+not applicable
+Global
+Actual turnover and 
+turnover inten-
+tions
+32
+Jørgensen and 
+Becker
+2015
+Qualitative, cross-
+sectional
+Occupation, organization
+None
+3 HR managers & 15 
+operational employees 
+in professional service 
+firms
+Denmark
+Actual turnover and 
+turnover inten-
+tions
+33
+Ju
+2020
+Quantitative, cross-
+sectional
+Occupation, organization
+Mowday et al. 
+(1979), Blau 
+(1985), Meyer 
+and Allen 
+(1990)
+475 safety professionals
+China
+Turnover intentions
+34
+Kim and Chang
+2014
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer and Allen 
+(1991)
+209 permanent sport 
+centre employees
+South Korea
+Turnover intentions
+35
+Kim and Rowley
+2006
+Quantitative, cross-
+sectional
+Union, organization
+Sherer and 
+Morishima 
+(1989)
+291 employees from a 
+textile manufacturing 
+company
+South Korea
+Turnover intentions
+36
+Koslowsky et al
+2012
+Quantitative, cross-
+sectional
+Occupation, organization
+Mowday et al. 
+(1979, 1982), 
+Blau (1989)
+340 knowledge workers
+Israel
+Turnover intentions
+37
+Lapointe et al
+2013
+Quantitative, longi-
+tudinal
+Organization
+Supervisor
+Stinglhamber et al. 
+(2002), Bentein 
+et al. (2005), 
+van Knip-
+penberg and 
+Sleebos (2006), 
+Becker (2009)
+224 newcomers
+Canada
+Turnover intentions
+38
+Loscher et al
+2023
+Quantitative, cross-
+sectional
+Occupation, organization
+Allen and Meyer 
+(1990), Meyer 
+et al. (1993)
+303 military reservists
+Germany
+
+
+--- Page 30 ---
+1022
+	
+M. Kellerer, S. Süß 
+Table 5   (continued)
+No
+Author(s)
+Year of 
+Public
+Methodology
+Commitment targets
+Definition/
+measurement of 
+commitment
+Sample
+National context
+Turnover outcomes
+Organizational commit-
+ments
+Interpersonal com-
+mitments
+Action com-
+mitments
+39
+Maertz et al
+2002
+Quantitative, longi-
+tudinal
+Top management, organi-
+zation
+Workgroup, 
+supervisor
+Mowday et al. 
+(1979)
+388 employees of military 
+supply company
+USA
+Turnover intentions
+40
+Meyer et al
+2015
+Quantitative, cross-
+sectional
+Organization
+Supervisor
+Meyer et al. 
+(1993), Stingl-
+hamber et al. 
+(2002)
+Study 1: 481 alumni
+Study 2: 264 engineering 
+alumni
+Belgium
+Actual turnover
+41
+Meyer et al
+2019
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer et al. (1993)
+336 teachers
+Canada
+Turnover intentions
+42
+Meyer et al
+2021
+Quantitative, cross-
+sectional
+Organization
+Beneficiaries, 
+workgroup, 
+supervisor
+Meyer and Her-
+scovitch (2001), 
+Morin et al. 
+(2009), Perreira 
+et al. (2018)
+2090 police employees
+Canada
+Turnover intentions
+43
+Morin et al
+2011
+Quantitative, cross-
+sectional
+Occupation, organization
+Beneficiaries, 
+workgroup, 
+supervisor
+Porter et al. 
+(1974), Morin 
+et al. (2009)
+270 workers from 3 ser-
+vice organizations
+Canada
+Turnover intentions
+44
+Morin et al
+2015
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer et al. (1993)
+1096 teachers
+Hong Kong
+Turnover intentions
+45
+Mueller et al
+1992
+Quantitative, longi-
+tudinal
+Occupation, organization
+None
+DS1: 327 health care 
+veterans
+DS2: 478 hospital 
+employees
+DS3: 320 female nurses
+USA
+Actual turnover and 
+turnover inten-
+tions
+46
+Nguyen et al
+2015
+Quantitative, cross-
+sectional
+Dual organization
+Meyer and Allen 
+(1991), Felfe 
+et al. (2006, 
+2008)
+471 Western expatri-
+ates in Vietnamese 
+subsidiaries
+Vietnam
+Actual turnover
+47
+Paillé et al
+2011
+Quantitative, cross-
+sectional
+Organization
+Workgroup, 
+supervisor
+Bentein et al. 
+(2002), Stingl-
+hamber and 
+Vandenberghe 
+(2003)
+294 truckers
+Canada
+Turnover intentions
+
+
+--- Page 31 ---
+1023
+Implications of multiple commitment targets for turnover…
+Table 5   (continued)
+No
+Author(s)
+Year of 
+Public
+Methodology
+Commitment targets
+Definition/
+measurement of 
+commitment
+Sample
+National context
+Turnover outcomes
+Organizational commit-
+ments
+Interpersonal com-
+mitments
+Action com-
+mitments
+48
+Paillé et al
+2016
+Quantitative, cross-
+sectional
+Occupation, organization
+Blau (1985), 
+Herscovitch and 
+Meyer (2001), 
+Bentein et al. 
+(2002)
+329 occupational 
+therapists
+Canada
+Turnover intentions
+49
+Panaccio and 
+Vandenberghe
+2011
+Quantitative, cross-
+sectional
+Organization
+Supervisor
+Meyer and Allen 
+(1991), Stingl-
+hamber et al. 
+(2002)
+311 employees from dif-
+ferent organizations
+Canada & France
+Turnover intentions
+50
+Park and Jung
+2015
+Quantitative,cross-
+sectional
+Occupation, organization
+Porter et al. 
+(1974), Blau 
+(1985)
+555 full-time employees 
+from various industries
+South Korea
+Turnover intentions
+51
+Perreira et al
+2018
+Quantitative, cross-
+sectional
+Occupation, organization
+Beneficiaries, 
+workgroup, 
+supervisor
+Tasks
+Meyer and Her-
+scovitch (2001), 
+Klein et al. 
+(2012)
+1409 healthcare 
+employees
+Canada
+Turnover intentions
+52
+Peyrat-Guillard 
+et al
+2023
+Qualitative, cross-
+sectional
+Klein et al. (2012)
+12 flight attendants and 
+28 pilots
+France & India
+Actual turnover and 
+turnover inten-
+tions
+53
+Redman and 
+Snape
+2016
+Quantitative, cross-
+sectional
+Union, organization
+Gordon et al. 
+(1980), Meyer 
+and Allen 
+(1997, affective)
+707 hospital employees
+United Kingdom
+Turnover intentions
+54
+Reichers
+1985
+Review
+Occupation, organization
+Beneficiaries, 
+workgroup
+None
+not applicable
+Global
+Actual turnover and 
+turnover inten-
+tions
+55
+Riketta and Van 
+Dick
+2005
+Review
+Organization
+Workgroup
+None
+40 articles
+Global
+Turnover intentions
+56
+Robinson et al
+2012
+Quantitative, cross-
+sectional
+Union, organization
+Porter et al. 
+(1974), Gordon 
+et al. (1980)
+2568 unionized electron-
+ics employees
+South Korea
+Turnover intentions
+57
+Roskova et al
+2024
+Quantitative, cross-
+sectional
+Occupation, organization
+Klein et al. (2012)
+478 professionals
+Slovakia
+Turnover intentions
+
+
+--- Page 32 ---
+1024
+	
+M. Kellerer, S. Süß 
+Table 5   (continued)
+No
+Author(s)
+Year of 
+Public
+Methodology
+Commitment targets
+Definition/
+measurement of 
+commitment
+Sample
+National context
+Turnover outcomes
+Organizational commit-
+ments
+Interpersonal com-
+mitments
+Action com-
+mitments
+58
+Saboe et al
+2015
+Quantitative, cross-
+sectional
+Organization
+Supervisor
+Meyer and Allen 
+(1997), Stingl-
+hamber et al. 
+(2002)
+107 matched employees, 
+supervisors, and 
+coworkers
+USA
+Turnover intentions
+59
+Schoemmel and 
+Jønsson
+2014
+Quantitative, cross-
+sectional
+Occupation, organization
+Workgroup
+Allen and Meyer 
+(1990), Meyer 
+and Allen 
+(1991, 1997), 
+Schoemmel 
+et al. (2014)
+496 healthcare employees
+Denmark
+Turnover intentions
+60
+Schoemmel et al
+2015
+Quantitative, cross-
+sectional
+Occupation, organization
+Workgroup
+None
+496 healthcare employees
+Denmark
+Turnover intentions
+61
+Shim and Rohr-
+baugh
+2011
+Quantitative, cross-
+sectional
+Occupation, organization
+Mowday et al. 
+(1979)
+385government 
+employees
+USA
+Turnover intentions
+62
+Snape et al
+2006
+Quantitative, cross-
+sectional
+Organization
+Workgroup, 
+supervisor
+Vandenberghe 
+et al. (2004, 
+affective)
+223 employees from 
+manufacturing 
+company
+China
+Turnover intentions
+63
+Somers and 
+Birnbaum
+2000
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer and Allen 
+(1990), Blau 
+et al. (1993)
+175 hospital employees
+USA
+Turnover intentions
+64
+Stinglhamber and 
+Vandenberghe
+2003
+Quantitative, longi-
+tudinal
+Organization
+Supervisor
+Meyer et al. 
+(1993), Stingl-
+hamber et al. 
+(2002)
+238 university alumini
+Belgium
+Actual turnover
+65
+Stinglhamber et al
+2002
+Mixed methods, 
+longitudinal
+Occupation, organization
+Beneficiaries, 
+workgroup, 
+supervisor
+Meyer et al. (1993)
+478 university alumini
+186 hospital nurses
+Belgium
+Actual turnover and 
+turnover inten-
+tions
+66
+Tetteh et al
+2020
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer and Allen 
+(1991), Meyer 
+and Herscovitch 
+(2001), Blau 
+(2003)
+407 employees from a 
+mining company
+Ghana
+Turnover intentions
+
+
+--- Page 33 ---
+1025
+Implications of multiple commitment targets for turnover…
+Table 5   (continued)
+No
+Author(s)
+Year of 
+Public
+Methodology
+Commitment targets
+Definition/
+measurement of 
+commitment
+Sample
+National context
+Turnover outcomes
+Organizational commit-
+ments
+Interpersonal com-
+mitments
+Action com-
+mitments
+67
+Tsaousoglou et al
+2022
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer and Allen 
+(1991), Meyer 
+(2009)
+665 hospitality workers
+Greece
+Turnover intentions
+68
+Tsoumbris and 
+Xenikou
+2010
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer and Allen 
+(1991), Meyer 
+et al. (1993)
+157 employees from vari-
+ous organizations
+Greece
+Turnover intentions
+69
+Turner and Chel-
+ladurai
+2005
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer et al. (1993)
+328 head coaches
+USA
+Turnover intentions
+70
+Valéau et al
+2013
+Quantitative, cross-
+sectional
+Organization
+Beneficiaries
+Stinglhamber et al. 
+(2002), Bentein 
+et al. (2005)
+343 volunteers from vari-
+ous organizations
+France
+Turnover intentions
+71
+Valéau et al
+2021
+Quantitative, cross-
+sectional
+Occupation, organization
+Beneficiaries
+Meyer et al. 
+(1993), Klein 
+et al. (2012)
+281 auditors
+France
+Turnover intentions
+72
+Valéau et al
+2021
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer et al. 
+(1993), Klein 
+et al. (2012)
+265 auditors in public 
+accountancy firms
+France
+Turnoverintentions
+73
+van Rossenberg 
+et al
+2023
+Quantitative, cross-
+sectional
+Organization
+Beneficiaries
+Gellatly et al. 
+(2006)
+591 ProClient employees
+United Kingdom
+Turnover intentions
+74
+Van Steenbergen 
+and Ellemers
+2009
+Quantitative, longi-
+tudinal
+Organization
+Workgroup
+Allen and Meyer 
+(1990), Meyer 
+et al. (1993), 
+Klein et al. 
+(2001)
+Study 1: 16,389 employ-
+ees from a financial 
+service organization
+Study 2: 482 sales force 
+employees
+Netherlands
+Actual turnover and 
+turnover inten-
+tions
+75
+Vance et al
+2020
+Quantitative, longi-
+tudinal
+Organization
+Workgroup, 
+supervisor
+Becker (1992), 
+Meyer et al. 
+(1993), Klein 
+et al. (2012, 
+2014)
+Sample 1: 260 employees 
+in assisted living 
+company
+Sample 2: 314 working 
+adults
+Sample 3: 479 employees 
+from an energy indus-
+try company
+USA
+Actual turnover and 
+turnover inten-
+tions
+
+
+--- Page 34 ---
+1026
+	
+M. Kellerer, S. Süß 
+Table 5   (continued)
+No
+Author(s)
+Year of 
+Public
+Methodology
+Commitment targets
+Definition/
+measurement of 
+commitment
+Sample
+National context
+Turnover outcomes
+Organizational commit-
+ments
+Interpersonal com-
+mitments
+Action com-
+mitments
+76
+Vandenberghe and 
+Bentein
+2009
+Quantitative, longi-
+tudinal
+Organization
+Supervisor
+Meyer et al. 
+(1993), Meyer 
+and Herscovitch 
+(2001), Van-
+denberghe et al. 
+(2004)
+Sample 1: 172 pharma-
+ceutical employees
+Sample 2: 186 nurses
+Sample 3: 1277 alumini 
+students
+Belgium
+Actual turnover and 
+turnover inten-
+tions
+77
+Vandenberghe 
+et al
+2001
+Quantitative, cross-
+sectional
+Occupation, organization
+Beneficiaries, 
+workgroup
+Meyer and Allen 
+(1990), Meyer 
+et al. (1993)
+580 employees of the 
+European Commission
+European coun-
+tries
+Turnover intentions
+78
+Vandenberghe 
+et al
+2004
+Quantitative, longi-
+tudinal
+Organization
+Workgroup, 
+supervisor
+Meyer et al. 
+(1993), Meyer 
+and Herscovitch 
+(2001)
+Study 1: 199 university 
+alumini
+Study 2: 316 universitry 
+alumini
+Study 3: 194 nurses
+Belgium
+Actual turnover and 
+turnover inten-
+tions
+79
+Vandenberghe 
+et al
+2017
+Quantitative, longi-
+tudinal
+Organization
+Supervisor
+Meyer et al. (1993)
+T1: 578 university alumni
+T2: 483 university alumni
+T3: 439 university alumni
+Belgium
+Actual turnover
+80
+Veurink and 
+Fischer
+2011
+Quantitative, cross-
+sectional
+Occupation, organization
+Workgroup, 
+supervisor
+Porter et al. (1974)
+145 volunteers
+New Zealand
+Turnover intentions
+81
+Wasti and Can
+2008
+Quantitative, cross-
+sectional
+Organization
+Workgroup, 
+supervisor
+Meyer and 
+Allen(1991)
+430 employees of an 
+automotive retailer
+Turkey
+Turnover intentions
+82
+Wombacher and 
+Felfe
+2017
+Quantitative, cross-
+sectional
+Organization
+Workgroup
+Allen and Meyer 
+(1990)
+1362 military members
+Germany
+Turnover intentions
+83
+Wong and Wong
+2013
+Quantitative,cross-
+sectional
+Organization
+Supervisor
+Mowday et al. 
+(1982), Allen 
+and Meyer 
+(1990)
+255 employees and their 
+86 direct supervisors 
+in 2 international joint 
+ventures
+China
+Turnover intentions
+
+
+--- Page 35 ---
+1027
+Implications of multiple commitment targets for turnover…
+Table 5   (continued)
+No
+Author(s)
+Year of 
+Public
+Methodology
+Commitment targets
+Definition/
+measurement of 
+commitment
+Sample
+National context
+Turnover outcomes
+Organizational commit-
+ments
+Interpersonal com-
+mitments
+Action com-
+mitments
+84
+Yalabik et al
+2017
+Mixed methods, cross-
+sectional
+Occupation, organization
+Beneficiaries, 
+workgroup
+Meyer and Allen 
+(1991)
+282 employees in a pro-
+fessional service firm 
+(+ 34 interviews)
+United Kingdom
+Turnover intentions
+85
+Yousaf et al
+2015
+Quantitative, cross-
+sectional
+Occupation, organization
+Allen and Meyer 
+(1990), Meyer 
+et al. (1993)
+153 university employees
+Netherlands
+Turnover intentions
+86
+Yousaf et al
+2018
+Quantitative, cross-
+sectional
+Occupation, organization
+Meyer et al. (1993)
+143 restaurant chefs
+Indonesia
+Turnover intentions
+
+
+--- Page 36 ---
+1028
+	
+M. Kellerer, S. Süß 
+Author contributions  Conceptualization: M.K., S.S.; Sampling: M.K.; Analysis: M.K.; Writing original 
+draft: M.K.; Review and editing: S.S.; Visualization: M.K.; Supervision: S.S. Both authors have read and 
+agreed to this version of the manuscript.
+Funding  Open Access funding enabled and organized by Projekt DEAL. No funding was received for 
+conducting this study.
+Data availability  All relevant datasets generated or analyzed during this study are included in this manu-
+script and its appendix. Further datasets generated or analyzed during this study are available from the 
+corresponding author on reasonable request.
+Declarations 
+Competing interests  The authors have no relevant financial or non-financial interest to disclose.
+Open Access  This article is licensed under a Creative Commons Attribution 4.0 International License, 
+which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long 
+as you give appropriate credit to the original author(s) and the source, provide a link to the Creative 
+Commons licence, and indicate if changes were made. The images or other third party material in this 
+article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line 
+to the material. If material is not included in the article’s Creative Commons licence and your intended 
+use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permis-
+sion directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/
+licenses/by/4.0/.
+References
+Adams RJ, Smart P, Huff AS (2017) Shades of grey: guidelines for working with the grey literature in 
+systematic reviews for management and organizational studies. Int J Manag Rev 19:432–454. 
+https://​doi.​org/​10.​1111/​ijmr.​12102
+Albrecht SL, Dineen OJ (2016) Organizational commitment and employee engagement: ten key ques-
+tions. In: Meyer JP (ed) Handbook of employee commitment. Edward Elgar Pub, Northampton, pp 
+70–89. https://​doi.​org/​10.​4324/​97814​10607​423
+*Alfes K, Shantz A, Saksida T (2015) Committed to whom? Unraveling how relational job design influ-
+ences volunteers’ turnover intentions and time spent volunteering. Voluntas 26:2479–2499. https://​
+doi.​org/​10.​1007/​s11266-​014-​9526-2
+Allen NJ, Meyer JP (1990) Organizational socialization tactics: a longitudinal analysis of links to 
+newcomers’commitment and role orientation. Acad Manage J 33:847–858. https://​doi.​org/​10.​2307/​
+256294
+*Allen WR, Drevs RA, Ruhe JA (1999) Reasons why college-educated women change employment. J 
+Bus Psychol 14:77–93. https://​doi.​org/​10.​1023/A:​10229​58417​765
+Ashill NJ, Rod M, Carruthers J (2008) The effect of management commitment to service quality on front-
+line employees’ job attitudes, turnover intentions and service recovery performance in a new public 
+management context. J Strateg Mark 16:437–462. https://​doi.​org/​10.​1080/​09652​54080​24809​44
+*Askew K, Taing MU, Johnson RE (2013) The effects of commitment to multiple foci: an analysis of 
+relative influence and interactions. Hum Perform 26:171–190. https://​doi.​org/​10.​1080/​08959​285.​
+2013.​795571
+Aubé C, Rousseau V (2005) Team goal commitment and team effectiveness: the role of task interdepend-
+ence and supportive behaviors. Group Dyn Theory Res Pract 9:189–204. https://​doi.​org/​10.​1037/​
+1089-​2699.9.​3.​189
+*Baruch Y, Winkelmann-Gleed A (2002) Multiple commitments: a conceptual framework and empirical 
+investigation in a community health service trust. Br J Manag 13:337–357. https://​doi.​org/​10.​1111/​
+1467-​8551.​00250
+
+
+--- Page 37 ---
+1029
+Implications of multiple commitment targets for turnover…
+Beall J (2021) Beall’s list of potential predatory journals and publishers. https://​beall​slist.​net/
+*Becker TE (1992) Foci and bases of commitment: are they distinctions worth making? Acad Manag J 
+35:232–244. https://​doi.​org/​10.​5465/​256481
+Becker TE (2009) Interpersonal Commitments. In: Klein HJ, Becker TE, Meyer JP (eds) Commitment in 
+organizations: accumulated wisdom and new directions. Routledge/ Psychology Press, New York, 
+pp 157–198. https://​doi.​org/​10.​4324/​97802​03882​122
+Becker TE (2016) Multiple foci of workplace commitments. In: Meyer JP (ed) Handbook of employee 
+commitment. Edward Elgar Pub, Northampton, pp 43–56. https://​doi.​org/​10.​4324/​97814​10607​423
+*Becker TE, Billings RS (1993) Profiles of commitment: an empirical test. J Organ Behav 14:177–190. 
+https://​doi.​org/​10.​1002/​job.​40301​40207
+Becker TE, Kernan MC (2003) Matching commitment to supervisors and organizations to in-role and 
+extra-role performance. Hum Perform 16:327–348. https://​doi.​org/​10.​1207/​s1532​7043h​up1604_1
+Becker TE, Billings RS, Eveleth DM, Gilbert NL (1996) Foci and bases of employee commitment: impli-
+cations for job performance. Acad Manag J 39:464–482. https://​doi.​org/​10.​5465/​256788
+Becker TE, Kernan MC, Clark KD, Klein HJ (2018) Dual commitments to organizations and professions: 
+different motivational pathways to productivity. J Manag 44:1202–1225. https://​doi.​org/​10.​1177/​
+01492​06315​602532
+Bentein K, Stinglhamber F, Vandenberghe C (2002) Organization-, supervisor-, and workgroup-directed 
+commitments and citizenship behaviours: A comparison of models. Eur J Work Organ Psychol 
+11:341–362.https://​doi.​org/​10.​1080/​13594​32024​40002​01
+Bentein K, Vandenberghe C, Vandenberg R, Stinglhamber F (2005) The role of change in the relationship 
+betweencommitment and turnover: a latent growth modeling approach. J Appl Psychol 90:468–
+482.https://​doi.​org/​10.​1037/​0021-​9010.​90.3.​468
+*Bennett J, Davey B, Harris R (2009) Commitment expressions of nurses aged 45 and over: organisa-
+tional, professional and personal factors. J Res Nurs 14:391–401. https://​doi.​org/​10.​1177/​17449​
+87108​096966
+Bishop JW, Scott KD (2000) An examination of organizational and team commitment in a self-directed 
+team environment. J Appl Psychol 85:439–450. https://​doi.​org/​10.​1037/​0021-​9010.​85.3.​439
+Blau GJ (1985) The measurement and prediction of career commitment. J Occup Psychol 58:277–
+288.https://​doi.​org/​10.​1111/j.​2044-​8325.​1985.​tb002​01.x
+Blau GJ (1986) Job involvement and organizational commitment as interactive predictors of tardiness and 
+absenteeism. J Manage 12:577–584. https://​doi.​org/​10.​1177/​01492​06386​01200​412
+Blau G (1989) Testing the generalizability of a career commitment measure and its impact on employee 
+turnover. J Vocat Behav 35:88–103. https://​doi.​org/​10.​1016/​0001-​8791(89)​90050-X
+Blau G, Paul A, St. John N (1993) On developing a general index of work commitment. J Vocat Behav 
+42:298–314.https://​doi.​org/​10.​1006/​jvbe.​1993.​1021
+Blau G (2003) Testing for a four-dimensional structure of occupational commitment. J Occup Organ Psy-
+chol 76:469–488. https://​doi.​org/​10.​1348/​09631​79033​22591​596
+Booth A, Sutton A, Clowes M, Martyn-St. James JM (2016) Systematic approaches to a successful litera-
+ture review. SAGE Publications, London
+Borgmann L, Rattay P, Lampert T (2019) Health-related consequences of work-family conflict from a 
+European perspective: results of a scoping review. Front Public Health 7:189. https://​doi.​org/​10.​
+3389/​fpubh.​2019.​00189
+*Boshoff C, Mels G (2000) The impact of multiple commitments on intentions to resign: an empirical 
+assessment. Br J Manag 11:255–272. https://​doi.​org/​10.​1111/​1467-​8551.​00165
+*Boswell WR, Baskerville Watkins M, Triana MC, Zardkoohi A, Ren R, Umphress EE (2012) Second-
+class citizen? Contract workers’ perceived status, dual commitment, and intent to quit. SSRN Elec-
+tron J 80:454–463. https://​doi.​org/​10.​2139/​ssrn.​26274​01
+Caliskan S, Unler E, Tatoglu E (2024) Commitment profiles for employee voice: dual target and dominant 
+commitment mindsets. Curr Psychol 43:1696–1714. https://​doi.​org/​10.​1007/​s12144-​023-​04430-6
+*Carmeli A, Gefen D (2005) The relationship between work commitment models and employee with-
+drawal intentions. J Manag Psychol 20:63–86. https://​doi.​org/​10.​1108/​02683​94051​05797​31
+*Chan AW, Snape E, Redman T (2011) Multiple foci and bases of commitment in a Chinese workforce. 
+Int J Hum Resour Manag 22:3290–3304. https://​doi.​org/​10.​1080/​09585​192.​2011.​586866
+*Chang C-S, Du P-L, Huang I-C (2006) Nurses’ perceptions of severe acute respiratory syndrome: rela-
+tionship between commitment and intention to leave nursing. J Adv Nurs 54:171–179. https://​doi.​
+org/​10.​1111/j.​1365-​2648.​2006.​03796.x
+Chemolli E (2010) Organizational commitment: a literature review. Giornale di Psicologia 4:59–69
+
+
+--- Page 38 ---
+1030
+	
+M. Kellerer, S. Süß 
+Cicellin M, Tomo A, Consiglio S, Moschera L, Aria M (2022) Temporary and permanent agency work-
+ers. a study of perceived organizational support and dual commitment. Employ Relat 44:1157–
+1178. https://​doi.​org/​10.​1108/​ER-​06-​2021-​0243
+Ciftcioglu A, Arsoy AP, Sipahi B (2011) Investigating accountants’ occupational commitment and occu-
+pational turnover intention: evidence from Turkish accountants. Int J Account Finance 3:165–176. 
+https://​doi.​org/​10.​1504/​IJAF.​2011.​043846
+Cloutier O, Felusiak L, Hill C, Pemberton-Jones EJ (2015) The importance of developing strategies for 
+employee retention. J Leadersh Account Ethics 12:119–129
+*Cohen A (1996) On the discriminant validity of the Meyer and Allen measure of organizational com-
+mitment: How does it fit with the work commitment construct? Educ Psychol Meas 56:494–503. 
+https://​doi.​org/​10.​1177/​00131​64496​05600​3011
+*Cohen A (2000) The relationship between commitment forms and work outcomes: a comparison of 
+three models. Hum Relat 53:387–417. https://​doi.​org/​10.​1177/​00187​26700​533005
+Cohen A (2003) Multiple commitments in the workplace: an integrative approach. Psychology Press, 
+New York
+*Cohen A (2005) Dual commitment to the organization and the union. Relat Ind 60:432–454. https://​doi.​
+org/​10.​7202/​01215​4ar
+*Cohen A (2007) Dynamics between occupational and organizational commitment in the context of flex-
+ible labor markets: a review of the literature and suggestions for a future research agenda. ITB-
+Forschungsberichte 26:2–22
+*Cohen A, Freund A (2005) A longitudinal analysis of the relationship between multiple commitments 
+and withdrawal cognitions. Scand J Manag 21:329–351. https://​doi.​org/​10.​1016/j.​scaman.​2004.​06.​
+004
+*Cooper JT, Stanley LJ, Klein HJ, Tenhiälä A (2016) Profiles of commitment in standard and fixed-term 
+employment arrangements: implications for work outcomes. Eur J Work Organ Psychol 25:149–
+165. https://​doi.​org/​10.​1080/​13594​32X.​2014.​990443
+*Cooper-Hakim A, Viswesvaran C (2005) The construct of work commitment: testing an integrative 
+framework. Psychol Bull 131:241–259. https://​doi.​org/​10.​1037/​0033-​2909.​131.2.​241
+*Courcy F, Morin AJS, Madore I (2019) The effects of exposure to psychological violence in the work-
+place on commitment and turnover intentions: the moderating role of social support and role stress-
+ors. J Interpers Violence 34:4162–4190. https://​doi.​org/​10.​1177/​08862​60516​674201
+Delbridge R, Fiss PC (2013) Styles of theorizing and the social organization of knowledge. Acad Manag 
+Rev 38:325–331. https://​doi.​org/​10.​5465/​amr.​2013.​0085
+Demir C, Sahin B, Teke K, Ucar M, Kursun O (2009) Organizational commitment of military physicians. 
+Mil Med 174:929–935. https://​doi.​org/​10.​7205/​milmed-​d-​01-​7808
+*Desrochers S, Dahir V (2000) Ambition as a motivational basis of organizational and professional com-
+mitment: preliminary analysis of a proposed career advancement ambition scale. Percept Mot 
+Skills 91:563–570. https://​doi.​org/​10.​2466/​pms.​2000.​91.2.​563
+*Desselle SP, Wasem V, Hosseini S, Hohmeier KC, Woodyard A, McKeirnan KC (2022) Technicians‘ 
+perception of pharmacist leadership behaviors on their own commitment and turnover intention. 
+Am J Health Syst Pharm 79:2244–2252. https://​doi.​org/​10.​1093/​ajhp/​zxac2​68
+Drubin DG, Kellogg DR (2012) English as the universal language of science: opportunities and chal-
+lenges. Mol Biol Cell 23:1399–1604. https://​doi.​org/​10.​1091/​mbc.​E12-​02-​0108
+*Du P, Huang I, Huang Y, Chang C (2019) Dual normative commitments mediating the relationship 
+between perceived investment in employees’ development and intention to leave among the health-
+care workforce in underserviced areas of Taiwan. Rural Remote Health 19:1–8. https://​doi.​org/​10.​
+22605/​rrh48​37
+*Felfe J, Yan WH (2009) The impact of workgroup commitment on organizational citizenship behaviour, 
+absenteeism and turnover intention: the case of Germany and China. Asia Pac Bus Rev 15:433–
+450. https://​doi.​org/​10.​1080/​13602​38080​26674​11
+Felfe J, Schmook R, Six B (2006) Die Bedeutung kultureller Wertorientierungen für das Commitment 
+gegenüber der Organisation, dem Vorgesetzten, der Arbeitsgruppe und der eigenen Karriere. Z Per-
+sonalpsychol 5:94–107.https://​doi.​org/​10.​1026/​1617-​6391.5.​3.​94
+Felfe J, Schmook R, Schyns B, Six B (2008) Does the form of employment make a difference? Commit-
+ment of traditional, temporary, and self-employed workers. J Vocat Behav 72:81–94. https://​doi.​
+org/​10.​1016/j.​jvb.​2007.​10.​008
+Fisch C, Block J (2018) Six tips for your (systematic) literature review in business and management 
+research. Manag Rev Q 68:103–106. https://​doi.​org/​10.​1007/​s11301-​018-​0142-x
+
+
+--- Page 39 ---
+1031
+Implications of multiple commitment targets for turnover…
+Fishbein M, Ajzen I (1975) Belief, attitude, intention and behavior: an introduction to theory and 
+research. Addison-Wesley, Reading
+Flowerdew J, Habibie P (2021) Introducing English for research publication purposes. Routledge, Lon-
+don. https://​doi.​org/​10.​4324/​97804​29317​798
+*Freund A (2017) The fair sex and unfair treatment in management of community-based organizations. 
+Int J Manpow 38:518–532. https://​doi.​org/​10.​1108/​ijm-​08-​2015-​0122
+Fullagar C, Barling J (1991) Predictors and outcomes of different patterns of organizational and union 
+loyalty. J Occup Psychol 64:129–143. https://​doi.​org/​10.​1111/j.​2044-​8325.​1991.​tb005​48.x
+Gagné M, Howard J (2016) A motivational model of employee attachment to an organization. In: Meyer 
+JP (ed) Handbook of employee commitment. Edward Elgar Pub, Northampton, pp 59–69. https://​
+doi.​org/​10.​4337/​97817​84711​740.​00015
+Gellatly IR, Meyer JP, Luchak AA (2006) Combined effects of the three commitment components on 
+focal and discretionary behaviors: a test of Meyer and Herscovitch’s propositions. J Vocat Behav 
+69:331–345. https://​doi.​org/​10.​1016/j.​jvb.​2005.​12.​005
+Gellatly IR, Hedberg LM (2016) Employee turnover and absenteeism. In: Meyer JP (ed) Handbook of 
+employee commitment. Edward Elgar Pub, Northampton, pp 195–207. https://​doi.​org/​10.​4337/​
+97817​84711​740.​00015
+George K (2022) Competing in the new talent market. https://​hbr.​org/​2022/​10/​compe​ting-​in-​the-​new-​tal-
+ent-​market. Accessed 26 Jan 2024
+Gouldner AW (1958) Cosmopolitans and locals: toward an analysis of latent social roles II. Adm Sci Q 
+2:444–480. https://​doi.​org/​10.​2307/​23907​95
+Grant MJ, Booth A (2009) A typology of reviews: an analysis of 14 review types and associated method-
+ologies. Health Inf Libr J 26:91–108. https://​doi.​org/​10.​1111/j.​1471-​1842.​2009.​00848.x
+Gordon ME, Philpot JW, Burt RE, Thompson CA, Spiller WE (1980) Commitment to the union: develop-
+ment of ameasure and an examination of its correlates. J Appl Psychol 65:479–499. https://​doi.​org/​
+10.​1037/​0021-​9010.​65.4.​479
+Green BN, Johnson CD, Adams A (2006) Writing narrative literature reviews for peer-reviewed journals: 
+secrets of the trade. J Chiropr Med 5:101–117. https://​doi.​org/​10.​1016/​S0899-​3467(07)​60142-6
+Griffeth RW, Hom PW, Gaertner S (2000) A meta-analysis of antecedents and correlates of employee 
+turnover: update, moderator tests, and research implications for the next millennium. J Manag 
+26:463–488. https://​doi.​org/​10.​1016/​s0149-​2063(00)​00043-x
+Güzeller CO, Celiker N (2020) Examining the relationship between organizational commitment and turn-
+over intention via a meta-analysis. Int J Cult Tour Hosp Res 14:102–120. https://​doi.​org/​10.​1108/​
+ijcthr-​05-​2019-​0094
+Hansen SD, Griep Y (2016) Psychological contracts. In: Meyer JP (ed) Handbook of employee commit-
+ment. Edward Elgar Pub, Northampton, pp 119–132. https://​doi.​org/​10.​4337/​97817​84711​740
+Herscovitch L, Meyer JP (2002) Commitment to organizational change: extension of a three-component 
+model. J Appl Psychol 87:474–487. https://​doi.​org/​10.​1037/​0021-​9010.​87.3.​474
+Hiebl MRW (2021) Sample selection in systematic literature reviews of management research. Organ Res 
+Methods. https://​doi.​org/​10.​1177/​10944​28120​986851
+Holtom BC, Mitchell TR, Lee TW, Eberly MB (2008) Turnover and retention research: a glance at the 
+past, a closer review of the present, and a venture into the future. Acad Manag Ann 2:231–274. 
+https://​doi.​org/​10.​5465/​19416​52080​22115​52
+*Holzwarth S, Gunnesch-Luca G, Soucek R, Moser K (2021) How communication in organizations is 
+related to foci of commitment and turnover intentions. J Pers Psychol 20:27–38. https://​doi.​org/​10.​
+1027/​1866-​5888/​a0002​61
+Hom PW, Griffeth RW (1995) Employee turnover. South-Western College Publishing, Cincinatti
+Hom PW, Caranikas-Walker F, Prussia GE, Griffeth RW (1992) A meta-analytical structural equations 
+analysis of a model of employee turnover. J Appl Psychol 77:890–909. https://​doi.​org/​10.​1037/​
+0021-​9010.​77.6.​890
+Hom PW, Mitchell TR, Lee TW, Griffeth RW (2012) Reviewing employee turnover: focusing on proxi-
+mal withdrawal states and an expanded criterion. Psychol Bull 138:831–858. https://​doi.​org/​10.​
+1037/​a0027​983
+Hom PW, Lee TW, Shaw JD, Hausknecht JP (2017) One hundred years of employee turnover theory and 
+research. J Appl Psychol 102:530–545. https://​doi.​org/​10.​1037/​apl00​00103
+*Houle SA, Shafei A, Tóth-Királay I, Vandenberghe C, Morin AJ (2023) Newcomers’ profiles of work-
+place affective commitment. Can J Behav Sci. https://​doi.​org/​10.​1037/​cbs00​00386
+
+
+--- Page 40 ---
+1032
+	
+M. Kellerer, S. Süß 
+*Huang T-C, Lawler J, Lei C-Y (2007) The effects of quality of work life on commitment and turnover 
+intention. Soc Behav Pers 35:735–750. https://​doi.​org/​10.​2224/​sbp.​2007.​35.6.​735
+*Huyghebaert T, Gillet N, Audusseau O, Fouquereau E (2019) Perceived career opportunities, commit-
+ment to the supervisor, social isolation: their effects on nurses’ well-being and turnover. J Nurs 
+Manag 27:207–214. https://​doi.​org/​10.​1111/​jonm.​12666
+*Ingram TN, Lee KS (1990) Sales force commitment and turnover. Ind Mark Manag 19:149–154. https://​
+doi.​org/​10.​1016/​0019-​8501(90)​90039-X
+Jiang K, Liu D, McKay PF, Lee TW, Mitchell TR (2012) When and how is job embeddedness predictive 
+of turnover? A meta-analytic investigation. J Appl Psychol 97:1077–1096. https://​doi.​org/​10.​1037/​
+a0028​610
+Johnson RE, Groff KW, Taing MU (2009) Nature of the interactions among organizational commitments: 
+complementary, competitive or synergistic? Br J Manag 20:431–447. https://​doi.​org/​10.​1111/j.​
+1467-​8551.​2008.​00592.x
+*Johnson RE, Chang C-H, Yang L-Q (2010) Commitment and motivation at work: the relevance of 
+employee identity and regulatory focus. Acad Manag Rev 35:226–245. https://​doi.​org/​10.​5465/​
+AMR.​2010.​48463​332
+Johnsrud LK, Rosser VJ (2002) Faculty members’ morale and their intention to leave: a multilevel expla-
+nation. J High Educ 73:518–542. https://​doi.​org/​10.​1353/​jhe.​2002.​0039
+*Jørgensen F, Becker K (2015) Balancing organizational and professional commitments in professional 
+service firms: the HR practices that matter. Int J Human Resour Manag 26:23–41. https://​doi.​org/​
+10.​1080/​09585​192.​2014.​925947
+*Ju C (2020) Work motivation of safety professionals: a person-centred approach. Saf Sci 127:104697. 
+https://​doi.​org/​10.​1016/j.​ssci.​2020.​104697
+*Kim T, Chang K (2014) Turnover intentions and organizational citizenship behaviours in Korean firms: 
+the interactional effects of organizational and occupational commitment. Asia Pac Bus Rev 20:59–
+77. https://​doi.​org/​10.​1080/​13602​381.​2011.​640538
+Kim S, Mueller CW (2011) Occupational and organizational commitment in different occupational con-
+texts. Work Occup 38:3–36. https://​doi.​org/​10.​1177/​07308​88410​383367
+*Kim J, Rowley C (2006) Commitment to company and labour union: empirical evidence from South 
+Korea. Int J Hum Resour Manag 17:673–692. https://​doi.​org/​10.​1080/​09585​19060​05814​77
+Kinnie N, Swart J (2012) Committed to whom? Professional knowledge worker commitment in cross-
+boundary organisations. Hum Resour Manag J 22:21–38. https://​doi.​org/​10.​1111/j.​1748-​8583.​
+2011.​00172.x
+Kirschenbaum A, Weisberg J (1990) Predicting worker turnover: an assessment of intent on actual sepa-
+rations. Hum Relat 43:829–847. https://​doi.​org/​10.​1177/​00187​26790​04300​902
+Klein HJ (2016) Commitment in organizational contexts: introduction to the special issue. J Organ Behav 
+37:489–493. https://​doi.​org/​10.​1002/​job.​2103
+Klein HJ, Park HM (2020) Workplace Commitments. In: Sessa VI, Bowling NA (eds) Essentials of job 
+attitudes and other workplace psychological constructs. Routledge, New York, pp 151–179
+Klein HJ, Becker TE, Meyer JP (2009) Commitment in organizations: accumulated wisdom and new 
+directions. Routledge, New York. https://​doi.​org/​10.​4324/​97802​03882​122
+Klein HJ, Wesson MJ, Hollenbeck JR, Wright PM, DeShon RP (2001) The assessment of goal commit-
+ment: A measurement model meta-analysis. Organ Behav Hum Decis Process 85:32–55.https://​doi.​
+org/​10.​1006/​obhd.​2000.​2931
+Klein HJ, Molloy JC, Brinsfield CT (2012) Reconceptualizing workplace commitment to redress a 
+stretched construct: revisiting assumptions and removing confounds. Acad Manag Rev 37:130–
+151. https://​doi.​org/​10.​5465/​amr.​2010.​0018
+Klein HJ, Cooper JT, Molloy JC, Swanson JA (2014) The assessment of commitment: advantages of a 
+unidimensional, target-free approach. J Appl Psychol 99:222–238. https://​doi.​org/​10.​1037/​a0034​
+751
+Klein HJ, Solinger ON, Duflot V (2022) Commitment system theory: the evolving structure of commit-
+ments to multiple targets. Acad Manag Rev 47:116–138. https://​doi.​org/​10.​5465/​amr.​2018.​0031
+*Koslowsky M, Weisberg J, Yaniv E, Zaitman-Speiser I (2012) Ease of movement and sector affiliation 
+as moderators of the organizational and career commitment. Int J Manpow 33:822–839. https://​doi.​
+org/​10.​1108/​01437​72121​12683​48
+Kunisch S, Knyphausen-Aufsess D, Bapuji H, Aguinis H, Bansal T, Tsui AS, Pinto J (2023) Using review 
+articles to address societal grand challenges. Int J Manag Rev 25:240–250. https://​doi.​org/​10.​1111/​
+ijmr.​12335
+
+
+--- Page 41 ---
+1033
+Implications of multiple commitment targets for turnover…
+Kunnen ES (2009) Qualitative and quantitative aspects of commitment development in psychology stu-
+dents. J Adolesc 32:567–584. https://​doi.​org/​10.​1016/j.​adole​scence.​2008.​06.​002
+*Lapointe É, Vandenberghe C, Boudrias J-S (2013) Psychological contract breach, affective commit-
+ment to organization and supervisor, and newcomer adjustment: a three-wave moderated mediation 
+model. J Vocat Behav 83:528–538. https://​doi.​org/​10.​1016/j.​jvb.​2013.​07.​008
+Lavelle JJ, Rupp DE, Brockner J (2007) Taking a multifoci approach to the study of justice, social 
+exchange, and citizenship behavior: the target similarity model. J Manag 33:841–866. https://​doi.​
+org/​10.​1177/​01492​06307​307635
+Lawler EJ (1992) Affective attachments to nested groups: a choice-process theory. Am Sociol Rev 
+57:327–339. https://​doi.​org/​10.​2307/​20962​39
+Lee TW, Mitchell TR (1994) An alternative approach: the unfolding model of voluntary employee turno-
+ver. Acad Manag Rev 19:51–89. https://​doi.​org/​10.​5465/​amr.​1994.​94101​22008
+Lee K, Carswell JJ, Allen NJ (2000) A meta-analytic review of occupational commitment: relations with 
+person- and work-related variables. J Appl Psychol 85:799–811. https://​doi.​org/​10.​1037/​0021-​
+9010.​85.5.​799
+Lee TW, Hom PW, Eberly MB, Li J, Mitchell TR (2017) On the next decade of research in voluntary 
+employee turnover. Acad Manag Perspect 31:201–221. https://​doi.​org/​10.​5465/​amp.​2016.​0123
+Lewin K (1943) Defining the ‘field at a given time.’ Psychol Rev 50:292–310. https://​doi.​org/​10.​1037/​
+h0062​738
+*Loscher GJ, Ruhle SA, Kaiser S (2023) Serving two masters: commitment profiles of employees in the 
+German military reserve. Eur Manag J 41:404–414. https://​doi.​org/​10.​1016/j.​emj.​2022.​03.​006
+*Maertz CP, Mosley DC, Alford BL (2002) Does organizational commitment fully mediate constituent 
+commitment effects? A reassessment and clarification. J Appl Soc Psychol 32:1300–1313. https://​
+doi.​org/​10.​1111/j.​1559-​1816.​2002.​tb014​37.x
+Mathieu JE (1991) A cross-level nonrecursive model of the antecedents of organizational commitment 
+and satisfaction. J Appl Psychol 76:607–618. https://​doi.​org/​10.​1037/​0021-​9010.​76.5.​607
+McKinley W, Mone MA, Moon G (1999) Determinants and development of schools in organization the-
+ory. Acad Manag Rev 24:634–648. https://​doi.​org/​10.​5465/​amr.​1999.​25532​45
+Menatta P, Consiglio C, Borgogni L, Moschera L (2022) Dual commitment profiles and job satisfaction 
+among temporary agency workers. Appl Psychol 71:461–484. https://​doi.​org/​10.​1111/​apps.​12333
+Meyer JP (2021) Commitment at work: past, present, and future. In: Graf P, Dozois DJA (eds) Handbook 
+of the state of the art in applied psychology. Wiley Blackwell, New York, pp 19–49
+Meyer JP, Allen NJ (1984) Testing the "side-bet theory" of organizational commitment: some methodo-
+logical considerations. J Appl Psychol 69:372–378. https://​doi.​org/​10.​1037/​0021-​9010.​69.3.​372
+Meyer JP, Allen NJ, Smith CA (1993) Commitment to organizations and occupations: extension and test 
+of a threecomponent conceptualization. J Appl Psychol 78:538–551. https://​doi.​org/​10.​1037/​0021-​
+9010.​78.4.​538
+Meyer JP, Becker TE, Van Dick R (2006) Social identities and commitments at work: toward an integra-
+tive model. JOrgan Behav 27:665–683. https://​doi.​org/​10.​1002/​job.​383
+Meyer JP, Stanley LJ, Vandenberg RJ (2013) A person-centered approach to the study of commitment. 
+Hum ResourManag Rev 23:190–202. https://​doi.​org/​10.​1016/j.​hrmr.​2012.​07.​007
+Meyer JP, Allen NJ (1991) A three-component conceptualization of organizational commitment. Hum 
+Resour Manag Rev 1:61–89. https://​doi.​org/​10.​1016/​1053-​4822(91)​90011-Z
+Meyer JP, Anderson BK (2016) Action commitments. In: Meyer JP (ed) Handbook of employee commit-
+ment. Edward Elgar Pub, Northampton, pp 178–192. https://​doi.​org/​10.​4337/​97817​84711​740
+Meyer JP (2009) Commitment in a changing world of work. In: Klein HJ, Becker TE, Meyer JP (eds) 
+Commitment in organizations: Accumulated wisdom and new directions. Routledge,  37–68
+Meyer JP, Espinoza JA (2016) Occupational commitment. In: Meyer JP (ed) Handbook of employee com-
+mitment. Edward Elgar Pub, Northampton, pp 135–149. https://​doi.​org/​10.​4337/​97817​84711​740
+Meyer JP, Herscovitch L (2001) Commitment in the workplace: toward a general model. Hum Res Manag 
+Rev 11:299–326. https://​doi.​org/​10.​1016/​S1053-​4822(00)​00053-X
+Meyer JP, Morin AJ (2016) A person-centered approach to commitment research: theory, research, and 
+methodology. J Organ Behav 37:584–612. https://​doi.​org/​10.​1002/​job.​2085
+Meyer JP, Stanley DJ, Herscovitch L, Topolnytsky L (2002) Affective, continuance, and normative com-
+mitment to the organization: a meta-analysis of antecedents, correlates, and consequences. J Vocat 
+Behav 61:20–52. https://​doi.​org/​10.​1006/​jvbe.​2001.​1842
+*Meyer JP, Morin AJ, Vandenberghe C (2015) Dual commitment to organization and supervisor: a per-
+son-centered approach. J Vocat Behav 88:56–72. https://​doi.​org/​10.​1016/j.​jvb.​2015.​02.​001
+
+
+--- Page 42 ---
+1034
+	
+M. Kellerer, S. Süß 
+*Meyer JP, Morin AJ, Stanley LJ, Maltin ER (2019) Teachers’ dual commitment to the organization and 
+occupation: a person-centered investigation. Teach Teach Educ 77:100–111. https://​doi.​org/​10.​
+1016/j.​tate.​2018.​09.​009
+*Meyer JP, Morin AJ, Rousseau V, Boudrias JS, Brunelle E (2021) Profiles of global and target-specific 
+work commitments: why compatibility is better and how to achieve it. J Vocat Behav 128:103588. 
+https://​doi.​org/​10.​1016/j.​jvb.​2021.​103588
+Meyer JP, Allen NJ (1997) Meaning of commitment. In: Commitment in the workplace: theory, research 
+and application. Sage Publications, Inc, pp 8–22. https://​doi.​org/​10.​4135/​97814​52231​556
+Mitchell TR, Lee TW (2001) The unfolding model of voluntary turnover and job embeddedness: founda-
+tions for a comprehensive theory of attachment. Res Organ Behav 23:189–246. https://​doi.​org/​10.​
+1016/​s0191-​3085(01)​23006-8
+Mobley WH (1977) Intermediate linkages in the relationship between job satisfaction and employee turn-
+over. J Appl Psychol 62:237–240. https://​doi.​org/​10.​1037/​0021-​9010.​62.2.​237
+Mobley WH, Griffeth RW, Hand HH, Meglino BM (1979) Review and conceptual analysis of the 
+employee turnover process. Psychol Bull 86:493–522. https://​doi.​org/​10.​1037/​0033-​2909.​86.3.​493
+Morin AJ, Madore I, Morizot J, Boudrias J, Tremblay M (2009) Workplace affective commitment multi-
+dimensional questionnaire. PsycTESTS Dataset 59:45–75. https://​doi.​org/​10.​1037/​t68032-​000
+Morin AJ, Vandenberghe C, Turmel M, Madore I, Maïano C (2013) Probing into commitment’s nonlin-
+ear relationships towork outcomes. J Manag Psychol 28:202–223. https://​doi.​org/​10.​1108/​02683​
+94131​13007​39
+Morin AJ (2016) Person-centered research strategies in commitment research. In: Meyer JP (ed) Hand-
+book of employee commitment. Edward Elgar Publishing, Northhampton, pp 490–508. https://​doi.​
+org/​10.​4337/​97817​84711​740
+*Morin AJS, Morizot J, Boudrias J-S, Madore I (2011) A multifoci person-centered perspective on work-
+place affective commitment: a latent profile/factor mixture analysis. Organ Res Methods 14:58–90. 
+https://​doi.​org/​10.​1177/​10944​28109​356476
+*Morin AJ, Meyer JP, McInerney DM, Marsh HW, Ganotice FA Jr (2015) Profiles of dual commitment to 
+the occupation and organization: relations to well-being and turnover intentions. Asia Pac J Manag 
+32:717–744. https://​doi.​org/​10.​1007/​s10490-​015-​9411-6
+Mowday RT, Steers RM, Porter LW (1979) The measurement of organizational commitment. J Vocat 
+Behav 14:224–247. https://​doi.​org/​10.​1016/​B978-0-​12-​509370-​5.​50013-7
+Mowday RT, Porter LW, Steers RM (1982) Employee-organization linkages: the psychology of commit-
+ment, absenteeism and turnover. Organizational and occupational psychology. Academic Press, 
+New York. https://​doi.​org/​10.​1016/​C2013-0-​11207-X
+Morrow PC (1983) Concept redundancy in organizational research: The case of work commitment. Acad 
+Manage Rev8:486. https://​doi.​org/​10.​2307/​257837
+Mueller CW, Lawler EJ (1999) Commitment to nested organizational units: some basic principles and 
+preliminary findings. Soc Psychol Q 62:325. https://​doi.​org/​10.​2307/​26958​32
+*Mueller CW, Wallace JE, Price JL (1992) Employee commitment. Work Occup 19:211–236. https://​doi.​
+org/​10.​1177/​07308​88492​01900​3001
+Munn Z, Peters MDJ, Stern C, Tufanaru C, McArthur A, Aromataris E (2018) Systematic review or scop-
+ing review? Guidance for authors when choosing between a systematic or scoping review approach. 
+BMC Med Res Methodol 18:143. https://​doi.​org/​10.​1186/​s12874-​018-​0611-x
+Naik K, Srinivasan SR (2016) A study on impact of job role stressors on frontline employee role perfor-
+mance towards the customers. Int J Bus Econ Dev 4:85–98
+Neubert MJ, Wu C (2009) Action Commitments. In: Klein HJ, Becker TE, Meyer JP (eds) Commit-
+ment in organizations: accumulated wisdom and new directions. Routledge/Psychology Press, New 
+York, pp 199–233. https://​doi.​org/​10.​4324/​97802​03882​122
+*Nguyen P, Felfe J, Fooken I (2015) Interaction effects of dual organizational commitment on retention 
+in international assignments: the case of Western expatriates in Vietnam. Int J Hum Res Manag 
+26:1407–1427. https://​doi.​org/​10.​1080/​09585​192.​2014.​935456
+Oh J, Chhinzer N (2021) Is turnover contagious? The impact of transformational leadership and collec-
+tive turnover on employee turnover decisions. Leadersh Organ Dev J 42:1089–1103. https://​doi.​
+org/​10.​1108/​LODJ-​12-​2020-​0548
+Olofsson H, Brolund A, Hellberg C, Silverstein R, Stenström K, Österberg M, Dagerhamn J (2017) Can 
+abstract screening workload be reduced using text mining? User experiences of the tool Rayyan. 
+Res Synth Methods 8:275–280. https://​doi.​org/​10.​1002/​jrsm.​1237
+
+
+--- Page 43 ---
+1035
+Implications of multiple commitment targets for turnover…
+Olsen KM, Sverdrup T, Nesheim T, Kalleberg AL (2016) Multiple foci of commitment in a professional 
+service firm: Balancing complex employment relations. Hum Resour Manag J 26:390–407. https://​
+doi.​org/​10.​1111/​1748-​8583.​12109
+Ong CW, Lee EB, Twohig MP (2018) A meta-analysis of dropout rates in acceptance and commitment 
+therapy. Behav Res Ther 104:14–33. https://​doi.​org/​10.​1016/j.​brat.​2018.​02.​004
+Ouzzani M, Hammady H, Fedorowicz Z, Elmagarmid A (2016) Rayyan-a web and mobile app for sys-
+tematic reviews. Syst Rev 5:210. https://​doi.​org/​10.​1186/​s13643-​016-​0384-4
+*Paillé P, Fournier P, Lamontagne S (2011) Relationships between commitments to the organization, the 
+superior and the colleagues, and the intention to leave among truckers. Int J Organ Anal 19:92–
+108. https://​doi.​org/​10.​1108/​19348​83111​11350​56
+*Paillé P, Raineri N, Valéau P (2016) The effects of the psychological contract among professional 
+employees working in non-professional organizations. Ind Relat 71:521–543. https://​doi.​org/​10.​
+7202/​10376​63ar
+*Panaccio A, Vandenberghe C (2011) The relationships of role clarity and organization-based self-
+esteem to commitment to supervisors and organizations and turnover intentions. J Appl Soc Psy-
+chol 41:1455–1485. https://​doi.​org/​10.​1111/j.​1559-​1816.​2011.​00764.x
+*Park I-J, Jung H (2015) Relationships among future time perspective, career and organizational commit-
+ment, occupational self-efficacy, and turnover intention. Soc Behav Pers 43:1547–1561. https://​doi.​
+org/​10.​2224/​sbp.​2015.​43.9.​1547
+*Perreira TA, Morin AJ, Hebert M, Gillet N, Houle SA, Berta W (2018) The short form of the Workplace 
+Affective Commitment Multidimensional Questionnaire (WACMQ-S): a bifactor-ESEM approach 
+among healthcare professionals. J Vocat Behav 106:62–83. https://​doi.​org/​10.​1016/j.​jvb.​2017.​12.​
+004
+Pettigrew M, Roberts H (2006) Systematic reviews in the social sciences: a practical guide. Blackwell, 
+London
+*Peyrat-Guillard D, Grefe G, Subramanian J (2023) Understanding quondam commitments to retain 
+employees: insights from the case of flight attendants and pilots. Int J Contemp Hosp Manag 
+35:274–301. https://​doi.​org/​10.​1108/​ijchm-​02-​2022-​0211
+Porter LW, Steers RM (1973) Organizational, work, and personal factors in employee turnover and absen-
+teeism. Psychol Bull 80:151–176. https://​doi.​org/​10.​1037/​h0034​829
+Porter LW, Steers RM, Mowday RT, Boulian PV (1974) Organizational commitment, job satisfaction, 
+and turnover among psychiatric technicians. J Appl Psychol 59:603–609. https://​doi.​org/​10.​1037/​
+h0037​335
+Presbitero A, Newman A, Le H, Jiang Z, Zheng C (2019) Organizational commitment in the context of 
+multinational corporations: a critical review and directions for future research. Int J Hum Resour 
+Manag 30:188–218. https://​doi.​org/​10.​1080/​09585​192.​2018.​15116​14
+Price JL (2004) The development of a causal model of voluntary turnover. In: Griffeth RW, Hom PW 
+(eds) Innovative theory and empirical research on employee turnover. Information Age Publishing, 
+Charlotte, pp 3–32
+Ramesh A, Gelfand MJ (2010) Will they stay or will they go? The role of job embeddedness in predicting 
+turnover in individualistic and collectivistic cultures. J Appl Psychol 95:807–823. https://​doi.​org/​
+10.​1037/​a0019​464
+Randall DM, Cote JA (1991) Interrelationships of work commitment constructs. Work Occup 18:194–
+211.https://​doi.​org/​10.​1177/​07308​88491​01800​2004
+*Redman T, Snape E (2016) The consequences of dual and unilateral commitment to the organisation 
+and union. Hum Resour Manag J 26:63–83. https://​doi.​org/​10.​1111/​1748-​8583.​12093
+*Reichers AE (1985) A review and reconceptualization of organizational commitment. Acad Manag 
+Rev 10:465–476. https://​doi.​org/​10.​2307/​258128
+Reichers AE (1986) Conflict and organizational commitments. J Appl Psychol 71:508–514. https://​
+doi.​org/​10.​1037/​0021-​9010.​71.3.​508
+Riketta M (2002) Attitudinal organizational commitment and job performance: a meta-analysis. J 
+Organ Behav 23:257–266. https://​doi.​org/​10.​1002/​job.​141
+*Riketta M, van Dick R (2005) Foci of attachment in organizations: a meta-analytic comparison of 
+the strength and correlates of workgroup versus organizational identification and commitment. J 
+Vocat Behav 67:490–510. https://​doi.​org/​10.​1016/j.​jvb.​2004.​06.​001
+*Robinson SD, Griffeth RW, Allen DG, Lee MB (2012) Comparing operationalizations of dual com-
+mitment and their relationships with turnover intentions. Int J Hum Resour Manag 23:1342–
+1359. https://​doi.​org/​10.​1080/​09585​192.​2011.​579917
+
+
+--- Page 44 ---
+1036
+	
+M. Kellerer, S. Süß 
+*Rošková E, Schraggeová M, Jakubek M (2024) Transformational leadership and turnover intention: 
+mediating effect of commitment to the organization and commitment to the job. Appl Psychol 
+Bull 299:2–17
+Rubenstein AL, Eberly MB, Lee T, Mitchell TR (2015) Looking beyond the trees: a meta-analysis and 
+integration of voluntary turnover research. Acad Manag Proc 2015:12779. https://​doi.​org/​10.​
+5465/​ambpp.​2015.​20
+*Saboe KN, Taing MU, Way JD, Johnson RE (2015) Examining the unique mediators that under-
+lie the effects of different dimensions of transformational leadership. J Leadersh Organ Stud 
+22:175–186. https://​doi.​org/​10.​1177/​15480​51814​561028
+Sahoo MB, Janardhanan NS, Ekkirala S (2024) Team ties, embeddedness, and turnover intentions: 
+integrating social networks and field theory. Small Group Res 55:417–456. https://​doi.​org/​10.​
+1177/​10464​96423​11951​01
+Schaffer BS, Manegold JG (2018) Investigating antecedents of task commitment and task attraction in 
+servicelearning team projects. J Educ Bus 93:222–232. https://​doi.​org/​10.​1080/​08832​323.​2018.​
+14576​20
+*Schoemmel K, Jønsson TS (2014) Multiple affective commitments: quitting intentions and job per-
+formance. Employ Relat 36:516–534. https://​doi.​org/​10.​1108/​ER-​08-​2013-​0116
+*Schoemmel K, Jønsson TS, Jeppesen H (2015) The development and validation of a multitarget 
+affective commitment scale. Pers Rev 44:286–307. https://​doi.​org/​10.​1108/​pr-​06-​2013-​0099
+Selden SC, Moynihan DP (2000) A model of voluntary turnover in state government. Rev Public Pers 
+Adm 20:63–74. https://​doi.​org/​10.​1177/​07343​71x00​02000​206
+Sheeran P, Webb TL (2016) The intention–behavior gap. Soc Pers Psychol Compass 10:503–518. 
+https://​doi.​org/​10.​1111/​spc3.​12265
+Sherer PD, Morishima M (1989) Roads and roadblocks to dual commitment: Similar and dissimilar 
+antecedents ofunion and company commitment. J Labor Res 10:311–330. https://​doi.​org/​10.​1007/​
+bf026​85274
+*Shim DC, Rohrbaugh J (2011) Government career commitment and the shaping of work environment 
+perceptions. Am Rev Public Adm 41:263–284. https://​doi.​org/​10.​1177/​02750​74010​374504
+Snape E, Chan AW (2000) Commitment to company and union: evidence from Hong Kong. Ind Relat 
+J Econ Soc 39:445–459. https://​doi.​org/​10.​1111/​0019-​8676.​00175
+*Snape E, Chan AW, Redman T (2006) Multiple commitments in the Chinese context: testing com-
+patibility, cultural, and moderating hypotheses. J Vocat Behav 69:302–314. https://​doi.​org/​10.​
+1016/j.​jvb.​2006.​04.​003
+Snyder H (2019) Literature review as a research methodology: an overview and guidelines. J Bus Res 
+104:333–339. https://​doi.​org/​10.​1016/j.​jbusr​es.​2019.​07.​039
+*Somers M, Birnbaum D (2000) Exploring the relationship between commitment profiles and work 
+attitudes, employee withdrawal, and job performance. Public Pers Manag 29:353–366. https://​
+doi.​org/​10.​1177/​00910​26000​02900​305
+Somers M, Birnbaum D, Casal J (2020) An empirical test of conceptual arguments to retire the 
+three-component model of work commitment. Pers Rev 49:887–902. https://​doi.​org/​10.​1108/​
+PR-​05-​2019-​0246
+Steel RP (2002) Turnover theory at the empirical interface: problems of fit and function. Acad Manag 
+Rev 27:346–360. https://​doi.​org/​10.​2307/​41343​83
+Steel RP, Ovalle NK (1984) A review and meta-analysis of research on the relationship between 
+behavioral intentions and employee turnover. J Appl Psychol. https://​doi.​org/​10.​1037/​0021-​
+9010.​69.4.​673
+Steers RM, Mowday RT (1981) Employee turnover and post decision accomodation process. In: Cum-
+mings LL, Staw BM (eds) Research in organizational behavior, 3rd edn. JAI Press, Connecticut, 
+pp 235–281
+*Stinglhamber F, Vandenberghe C (2003) Organizations and supervisors as sources of support and 
+targets of commitment: a longitudinal study. J Organ Behav 24:251–270. https://​doi.​org/​10.​
+1002/​job.​192
+*Stinglhamber F, Bentein K, Vandenberghe C (2002) Extension of the three-component model of commit-
+ment to five foci. Eur J Psychol Assess 18:123–138. https://​doi.​org/​10.​1027/​1015-​5759.​18.2.​123
+Swart J, Kinnie N, van Rossenberg Y, Yalabik ZY (2014) Why should I share my knowledge? A multiple foci 
+of commitment perspective. Hum Res Manag J 24:269–289. https://​doi.​org/​10.​1111/​1748-​8583.​12037
+
+
+--- Page 45 ---
+1037
+Implications of multiple commitment targets for turnover…
+Tett RP, Meyer JP (1993) Job satisfaction, organizational commitment, turnover intention, and turnover: path 
+analyses based on meta-analytic findings. Pers Psychol 46:259–293. https://​doi.​org/​10.​1111/j.​1744-​
+6570.​1993.​tb008​74.x
+*Tetteh S, Wu C, Opata CN, Asirifua Agyapong GNY, Amoako R, Osei-Kusi F (2020) Perceived organisa-
+tional support, job stress, and turnover intention: the moderation of affective commitments. J Psychol 
+Afr 30:9–16. https://​doi.​org/​10.​1080/​14330​237.​2020.​17223​65
+Thin SM, Chongmelaxme B, Watcharadamrongkun S, Kanjanarach T, Sorofman BA, Kittisopee T (2022) 
+A systematic review on pharmacists’ turnover and turnover intention. Res Soc Adm Pharm 18:3884–
+3894. https://​doi.​org/​10.​1016/j.​sapha​rm.​2022.​05.​014
+Tolksdorf KH, Tischler U, Heinrichs K (2022) Correlates of turnover intention among nursing staff in the 
+COVID-19 pandemic: a systematic review. BMC Nurs 21:174. https://​doi.​org/​10.​21203/​rs.3.​rs-​14031​
+96/​v1
+*Tsaousoglou K, Koutoulas D, Stavrinoudis T (2022) Personality and commitment as predictors of turnover 
+intentions among Greek employees in the lodging industry. Eur J Tour Res 31:3111. https://​doi.​org/​10.​
+54055/​ejtr.​v31i.​2296
+*Tsoumbris P, Xenikou A (2010) Commitment profiles: the configural effect of the forms and foci of com-
+mitment on work outcomes. J Vocat Behav 77:401–411. https://​doi.​org/​10.​1016/j.​jvb.​2010.​07.​006
+*Turner BA, Chelladurai P (2005) Organizational and occupational commitment, intention to leave, and per-
+ceived performance of intercollegiate coaches. J Sport Manag 19:193–211. https://​doi.​org/​10.​1123/​
+jsm.​19.2.​193
+*Valéau P, Mignonac K, Vandenberghe C, Gatignon Turnau A-L (2013) A study of the relationships between 
+volunteers’ commitments to organizations and beneficiaries and turnover intentions. Can J Behav Sci 
+45:85–95. https://​doi.​org/​10.​1037/​a0027​620
+*Valéau P, Paillé P, Dubrulle C (2021a) Auditors’ client commitment: a reason to stay when organizational 
+and professional commitment are low. Comptab Controle Audit 27:75–110. https://​doi.​org/​10.​2308/​
+AJPT-​17-​102
+*Valéau P, Paillé P, Dubrulle C, Guenin H (2021b) The mediating effects of professional and organizational 
+commitment on the relationship between HRM practices and professional employees’ intention to stay. 
+Int J Hum Res Manag 32:1828–1864. https://​doi.​org/​10.​1080/​09585​192.​2018.​15598​70
+van Dick R (2016) Organizational identification. In: Meyer JP (ed) Handbook of employee commitment. 
+Edward Elgar Pub, Northampton, pp 106–118. https://​doi.​org/​10.​4337/​97817​84711​740
+van Dick R, Becker TE, Meyer JP (2006) Commitment and identification: forms, foci, and future. J Organ 
+Behav 27:545–548. https://​doi.​org/​10.​1002/​job.​384
+van Rossenberg YGT, Klein HJ, Asplund K, Bentein K, Breitsohl H, Cohen A, Cross D, de AguiarRodrigues 
+AC, Duflot V, Kilroy S, Ali N, Rapti A, Ruhle S, Solinger O, Swart J, Yalabik ZY (2018) The future of 
+workplace commitment: key questions and directions. Eur J Work Organ Psychol 27:153–167. https://​
+doi.​org/​10.​1080/​13594​32X.​2018.​14439​14
+van Rossenberg YGT, Cross D, Swart J (2022) An HRM perspective on workplace commitment: reconnect-
+ing in concept, measurement and methodology. Hum Res Manag Rev 32:100891. https://​doi.​org/​10.​
+1016/j.​hrmr.​2021.​100891
+*van Rossenberg YGT, Swart JA, Yalabik ZY, Cross D, Kinnie N (2023) Commitment systems in cross-
+boundary work. Br J Manag 34:746–766. https://​doi.​org/​10.​1111/​1467-​8551.​12610
+*Van Steenbergen EF, Ellemers N (2009) Feeling committed to work: how specific forms of work-commit-
+ment predict work behavior and performance over time. Hum Perform 22:410–431. https://​doi.​org/​10.​
+1080/​08959​28090​32483​85
+*Vance RJ, Jaros S, Becker TE, McKay AS (2020) Alternative measures of employee commitment: assess-
+ment of predictive validity for performance and turnover. Hum Perform 33:164–190. https://​doi.​org/​
+10.​1080/​08959​285.​2020.​17590​71
+Vandenberghe C (2009) Organizational commitments. In: Klein HJ, Becker TE, Meyer JP (eds) Commitment 
+in organizations: accumulated wisdom and new directions. Routledge/ Psychology Press, New York, 
+pp 120–156. https://​doi.​org/​10.​4324/​97802​03882​122
+Vandenberghe C (2015) Le rôle des interactions entre engagements multiples dans la prédiction du risque de 
+démission. Ind Relat 70:62–85. https://​doi.​org/​10.​7202/​10292​80ar
+Vandenberghe C (2016) Social commitments. In: Meyer JP (ed) Handbook of employee commitment. 
+Edward Elgar Pub, Northampton, pp 150–164. https://​doi.​org/​10.​4337/​97817​84711​740
+*Vandenberghe C, Bentein K (2009) A closer look at the relationship between affective commitment to 
+supervisors and organizations and turnover. J Occup Organ Psychol 82:331–348. https://​doi.​org/​10.​
+1348/​09631​7908X​312641
+
+
+--- Page 46 ---
+1038
+	
+M. Kellerer, S. Süß 
+*Vandenberghe C, Stinglhamber F, Bentein K, Delhaise T (2001) An examination of the cross-cultural valid-
+ity of a multidimensional model of commitment in Europe. J Cross-Cult Psychol 32:322–347. https://​
+doi.​org/​10.​1177/​00220​22101​03200​3005
+*Vandenberghe C, Bentein K, Stinglhamber F (2004) Affective commitment to the organization, supervisor, 
+and work group: antecedents and outcomes. J Vocat Behav 64:47–71. https://​doi.​org/​10.​1016/​S0001-​
+8791(03)​00029-0
+*Vandenberghe C, Bentein K, Panaccio A (2017) Affective commitment to organizations and supervisors 
+and turnover: a role theory perspective. J Manag 43:2090–2117. https://​doi.​org/​10.​1177/​01492​06314​
+559779
+Van Knippenberg D, Sleebos E (2006) Organizational identification versus organizational commitment: 
+Self-definition,social exchange, and job attitudes. J Organ Behav 27:571–584. https://​doi.​org/​10.​
+1002/​job.​359
+Vassar M, Yerokhin V, Sinnett PM, Weiher M, Muckelrath H, Carr B, Varney L, Cook G (2017) Database 
+selection in systematic reviews: an insight through clinical neurology. Health Inf Libr J 34:156–164. 
+https://​doi.​org/​10.​1111/​hir.​12176
+*Veurink SA, Fischer R (2011) A refocus on foci: A multidimensional and multi-foci examination of com-
+mitment in work contexts. N Z J Psychol 40:160–167
+Wagner CM (2007) Organizational commitment as a predictor variable in nursing turnover research: litera-
+ture review. J Adv Nurs 60:235–247. https://​doi.​org/​10.​1111/j.​1365-​2648.​2007.​04421.x
+*Wasti SA, Can Ö (2008) Affective and normative commitment to organization, supervisor, and coworkers: 
+Do collectivist values matter? J Vocat Behav 73:404–413. https://​doi.​org/​10.​1016/j.​jvb.​2008.​08.​003
+Wasti SA, Peterson MF, Breitsohl H, Cohen A, Jørgensen F, De Aguiar Rodrigues AC, Weng Q, Xu X 
+(2016) Location, location, location: contextualizing workplace commitment. J Organ Behav 37:613–
+632. https://​doi.​org/​10.​1002/​job.​2094
+Webster J, Watson RT (2002) Analyzing the past to prepare for the future: writing a literature review. MIS Q 
+26:13–23
+*Wombacher JC, Felfe J (2017) Dual commitment in the organization: effects of the interplay of team and 
+organizational commitment on employee citizenship behavior, efficacy beliefs, and turnover inten-
+tions. J Vocat Behav 102:1–14. https://​doi.​org/​10.​1016/j.​jvb.​2017.​05.​004
+*Wong Y-T, Wong Y-W (2013) Workplace guanxi and employee commitment to supervisor in Chi-
+nese international joint ventures. J Chin Hum Resour Manag 4:39–57. https://​doi.​org/​10.​1108/​
+JCHRM-​01-​2013-​0003
+Woo SE, Hofmans J, Wille B, Tay L (2024) Person-centered modeling: techniques for studying associations 
+between people rather than variables. Annu Rev Organ Psychol Organ Behav 11:453–480. https://​doi.​
+org/​10.​1146/​annur​ev-​orgps​ych-​110721-​045646
+Xu X, Hu E (2018) Dual commitment to company and union: a latent profile analysis. Int J Serv Technol 
+Manag 24:81. https://​doi.​org/​10.​1504/​IJSTM.​2018.​090344
+Xu X, Payne SC (2018) Predicting retention duration from organizational commitment profile transitions. J 
+Manag 44:2142–2168. https://​doi.​org/​10.​1177/​01492​06316​643166
+*Yalabik ZY, Swart J, Kinnie N, van Rossenberg Y (2017) Multiple foci of commitment and intention to 
+quit in knowledge-intensive organizations (KIOs): what makes professionals leave? Int J Hum Resour 
+Manag 28:417–447. https://​doi.​org/​10.​1080/​09585​192.​2016.​12449​18
+*Yousaf A, Sanders K, Abbas Q (2015) Organizational/occupational commitment and organizational/occu-
+pational turnover intentions. Pers Rev 44:470–491. https://​doi.​org/​10.​1108/​PR-​12-​2012-​0203
+*Yousaf A, Sanders K, Yustantio J (2018) High commitment HRM and organizational and occupational 
+turnover intentions: the role of organizational and occupational commitment. Int J Hum Resour Manag 
+29:1661–1682. https://​doi.​org/​10.​1080/​09585​192.​2016.​12569​05
+Publisher’s Note  Springer Nature remains neutral with regard to jurisdictional claims in published maps and 
+institutional affiliations.
