@@ -1,0 +1,15 @@
+# Python version: 3.11
+# Recommended environment: Conda environment named employee_attrition
+# Install with: python -m pip install -r requirements.txt
+
+# PDF text extraction 
+PyMuPDF==1.26.7
+
+# RAG text splitting and tokenizer support
+langchain-text-splitters==1.0.0
+transformers==4.57.3
+tokenizers==0.22.1
+
+# Tokenization/model dependencies
+huggingface-hub
+safetensors
