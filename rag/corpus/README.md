@@ -42,9 +42,13 @@ corpus/
 ├── extracted_text/
 │   ├── 01_century_of_labour_turnover_research.txt
 │   ├── 02_organizational_incomes_and_outcomes.txt
-│   ├── 03_turnover_intention_antecedents.txt
 │   ├── ...
 │   └── 14_oecd_workforce_insights.txt
+├── chunks/
+│   └── chunks.json
+├── embeddings/
+│   ├── embeddings.npy
+│   └── embedding_metadata.json
 ├── documents_metadata.json
 ├── sources.xlsx
 └── README.md
@@ -64,13 +68,35 @@ Text extraction was performed using PyMuPDF. The extracted files preserve the or
 
 These text files are intended to facilitate subsequent text processing and retrieval workflows.
 
+## Text Chunks
+
+The `chunks/` directory contains the processed text segments generated from the extracted documents.
+
+- Text was split using a word-boundary sliding-window approach.
+- Chunk size is limited to 800 tokens.
+- Overlapping segments are used to preserve contextual continuity between adjacent chunks.
+- Each chunk stores its ID, source document, chunk index, text, and token count.
+
+The resulting dataset contains **461 text chunks** stored in `chunks.json`.
+
+## Embeddings
+
+The `embeddings/` directory contains vector representations of the text chunks.
+
+- Embeddings were generated using `BAAI/bge-small-en-v1.5` through FastEmbed.
+- Each embedding has **384 dimensions**.
+- Embeddings are stored as a NumPy array in `embeddings.npy`.
+- `embedding_metadata.json` stores the model name, embedding dimensions, total embedding count, and corresponding chunk IDs.
+
+A total of **461 embeddings** were generated and validated successfully.
+
 ## Intended Use
 
 This corpus is intended for:
 
 - Research and reference on employee attrition and retention
 - Building a document-grounded HR question-answering assistant
-- Supporting future retrieval-augmented generation (RAG) experiments
+- Supporting retrieval-augmented generation (RAG) experiments
 - Providing HR-related context alongside, but distinct from, ML-based attrition prediction
 
 ## Sources
