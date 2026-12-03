@@ -21,7 +21,7 @@ The collection is intended to serve as the **source-document corpus** for an HR 
 ## Directory Structure
 
 ```text
-hr_retention_corpus/
+corpus/
 ├── documents/
 │   ├── research_papers/
 │   │   ├── 01_century_of_labour_turnover_research.pdf
@@ -44,7 +44,6 @@ hr_retention_corpus/
 └── README.md
 ```
 
-> The tree shows the intended organization. Place downloaded files in the corresponding folders and use the filenames listed above, or update the metadata if filenames differ.
 
 ## Source Index
 
