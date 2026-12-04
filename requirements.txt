@@ -26,3 +26,6 @@ langchain-ollama
 
 # Environment variables management
 python-dotenv
+
+# OpenAI API integration
+langchain-openai
