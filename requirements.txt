@@ -23,3 +23,6 @@ chromadb
 # Agent orchestration and LLM integration
 langgraph
 langchain-ollama
+
+# Environment variables management
+python-dotenv
