@@ -19,3 +19,7 @@ fastembed
 
 # Vector database
 chromadb
+
+# Agent orchestration and LLM integration
+langgraph
+langchain-ollama
