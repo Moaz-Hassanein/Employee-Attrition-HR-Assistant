@@ -1,0 +1,7 @@
+# Binary artifacts: never diff or convert line endings
+*.joblib binary
+*.npy binary
+*.bin binary
+*.sqlite3 binary
+*.pdf binary
+*.xlsx binary
