@@ -28,9 +28,13 @@ def load_model():
     return joblib.load(MODEL_PATH)
 
 
+def is_missing(value):
+    return value is None or (isinstance(value, str) and not value.strip())
+
+
 def validate(features, bundle):
     """Return (clean_row, missing_fields, errors)."""
-    missing = [f for f in FEATURES if features.get(f) in (None, "")]
+    missing = [f for f in FEATURES if is_missing(features.get(f))]
     errors = []
     row = {}
 
@@ -51,7 +55,7 @@ def validate(features, bundle):
         low, high = bundle["numeric_ranges"][name]
         try:
             value = float(features[name])
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             errors.append(f"{name}: '{features[name]}' is not a number")
             continue
         if not low <= value <= high:
@@ -71,8 +75,11 @@ def predict_attrition(features):
     except Exception as exc:  # missing or unreadable model file
         return {"status": "error", "message": f"Could not load the model: {exc}"}
 
-    row, missing, errors = validate(features, bundle)
-    ignored = sorted(set(features) - set(FEATURES))
+    try:
+        row, missing, errors = validate(features, bundle)
+        ignored = sorted(str(key) for key in features if key not in FEATURES)
+    except Exception as exc:  # anything odd inside the input itself
+        return {"status": "invalid_input", "errors": [f"Could not read the input: {exc}"]}
 
     if errors:
         return {"status": "invalid_input", "errors": errors, "ignored_fields": ignored}
