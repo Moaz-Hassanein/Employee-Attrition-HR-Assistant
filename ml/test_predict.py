@@ -44,6 +44,25 @@ def test_non_dict_input_is_rejected():
     assert predict_attrition("Age 30")["status"] == "invalid_input"
 
 
+def test_blank_text_counts_as_missing():
+    result = predict_attrition({**EMPLOYEE, "Department": "   "})
+    assert result["status"] == "missing_information"
+    assert result["missing_fields"] == ["Department"]
+
+
+def test_odd_inputs_never_raise():
+    odd_inputs = [
+        {**EMPLOYEE, "Age": 10**400},
+        {**EMPLOYEE, 1: 2, None: 3, "a": 4},
+        {**EMPLOYEE, "Age": float("nan")},
+        {**EMPLOYEE, "Age": "45"},
+        {},
+        None,
+    ]
+    for features in odd_inputs:
+        assert "status" in predict_attrition(features)
+
+
 def test_extra_fields_are_ignored():
     result = predict_attrition({**EMPLOYEE, "Name": "x"})
     assert result["status"] == "ok"
