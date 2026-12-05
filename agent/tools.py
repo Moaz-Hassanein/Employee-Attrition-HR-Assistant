@@ -4,6 +4,7 @@ from langchain_core.tools import tool
 
 from ml.predict import predict_attrition
 from rag.retriever import retrieve_documents
+from graph_database.queries import search_nodes, get_relationships
 
 
 @tool
@@ -46,3 +47,35 @@ def hr_retention_search(query: str) -> str:
             {"status": "error", "message": str(exc)},
             ensure_ascii=False
         )
+
+
+@tool
+def hr_graph_search(name: str, label: str = None) -> str:
+    """
+    Search the HR knowledge graph for a department, job role, benefit, policy, or training.
+    Returns matching nodes and their relationships.
+    """
+
+    try:
+        nodes = search_nodes(name, label)
+
+        if not nodes:
+            return json.dumps({
+                "status": "not_found",
+                "message": f"No graph nodes found for: {name}",
+                "results": []
+            }, ensure_ascii=False)
+
+        relationships = get_relationships(name, label)
+
+        return json.dumps({
+            "status": "success",
+            "nodes": nodes,
+            "relationships": relationships
+        }, ensure_ascii=False, default=str)
+
+    except Exception as e:
+        return json.dumps({
+            "status": "error",
+            "message": str(e)
+        }, ensure_ascii=False)
