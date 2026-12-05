@@ -24,7 +24,9 @@ def employee_attrition_prediction(features: dict) -> str:
 
 @tool
 def hr_retention_search(query: str) -> str:
-    """Search HR retention documents for relevant information about employee attrition, job satisfaction, engagement, work-life balance, and retention strategies."""
+    """Search HR retention documents for relevant information about employee attrition,
+    job satisfaction, engagement, work-life balance, and retention strategies.
+    """
     try:
         results = retrieve_documents(query)
 
