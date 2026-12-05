@@ -37,3 +37,6 @@ python-dotenv
 
 # OpenAI API integration
 langchain-openai
+
+# Graph Database
+neo4j
