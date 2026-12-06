@@ -12,13 +12,24 @@ llm_with_tools = llm.bind_tools(TOOLS)
 def agent_node(state: AgentState):
     response = llm_with_tools.invoke(state["messages"])
 
+    return {"messages": [response]}
+
+
+def tool_node_with_limit(state: AgentState):
+    tool_node = ToolNode(TOOLS)
+
+    if state.get("iteration_count", 0) >= 5:
+        return {
+            "messages": [],
+            "iteration_count": state.get("iteration_count", 0)
+        }
+
+    result = tool_node.invoke(state)
+
     return {
-        "messages": [response],
+        **result,
         "iteration_count": state.get("iteration_count", 0) + 1
     }
-
-
-tool_node = ToolNode(TOOLS)
 
 
 def route_after_agent(state: AgentState):
@@ -31,7 +42,7 @@ def route_after_agent(state: AgentState):
 builder = StateGraph(AgentState)
 
 builder.add_node("agent", agent_node)
-builder.add_node("tools", tool_node)
+builder.add_node("tools", tool_node_with_limit)
 
 builder.add_edge(START, "agent")
 builder.add_conditional_edges(
@@ -39,7 +50,8 @@ builder.add_conditional_edges(
     route_after_agent,
     {
         "tools": "tools",
-        END: END
+        END: END,
+        "__end__": END
     }
 )
 builder.add_edge("tools", "agent")
