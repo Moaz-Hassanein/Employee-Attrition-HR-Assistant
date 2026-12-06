@@ -80,9 +80,21 @@ def hr_graph_search(name: str, label: str = None) -> str:
             "message": str(e)
         }, ensure_ascii=False)
 
+@tool
+def ask_user(question: str) -> str:
+    """Ask the user for missing information required to answer their request."""
+    return json.dumps(
+        {
+            "status": "waiting_for_user",
+            "question": question
+        },
+        ensure_ascii=False
+    )
+
 
 TOOLS = [
     employee_attrition_prediction,
     hr_retention_search,
-    hr_graph_search
+    hr_graph_search,
+    ask_user
 ]
