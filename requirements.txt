@@ -32,6 +32,9 @@ pytest
 langgraph
 langchain-ollama
 
+# Graph visualization
+grandalf
+
 # Environment variables management
 python-dotenv
 
