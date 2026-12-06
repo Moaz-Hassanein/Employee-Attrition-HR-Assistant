@@ -79,3 +79,10 @@ def hr_graph_search(name: str, label: str = None) -> str:
             "status": "error",
             "message": str(e)
         }, ensure_ascii=False)
+
+
+TOOLS = [
+    employee_attrition_prediction,
+    hr_retention_search,
+    hr_graph_search
+]
