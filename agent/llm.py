@@ -14,10 +14,12 @@ def get_llm():
 
     if provider == "ollama":
         return ChatOllama(
-            model=os.getenv("OLLAMA_MODEL"),
-            base_url=os.getenv("OLLAMA_BASE_URL"),
-            temperature=0
-        )
+        model=os.getenv("OLLAMA_MODEL"),
+        base_url=os.getenv("OLLAMA_BASE_URL"),
+        temperature=0,
+        num_ctx=14000,
+        num_predict=4096
+    )
 
     elif provider == "openai":
         api_key = os.getenv("OPENAI_API_KEY")
