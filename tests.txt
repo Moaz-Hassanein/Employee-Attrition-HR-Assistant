@@ -1,0 +1,6 @@
+Analyze an employee's attrition risk by examining their job satisfaction,
+ work-life balance, organizational commitment, and relevant HR retention research.
+  Then identify the most important risk factors, predict the likelihood of attrition, 
+  and recommend evidence-based retention strategies.
+
+
