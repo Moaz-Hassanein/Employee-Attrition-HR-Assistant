@@ -43,15 +43,29 @@ def get_relationships(name, label=None):
     return execute_query(query, name=name, label=label)
 
 
-def get_nodes(label):
-    if label not in LABELS:
-        raise ValueError(f"Invalid label: {label}")
+def get_graph_schema():
+    query = """
+        MATCH (n)
+        UNWIND labels(n) AS label
+        WITH label, count(n) AS node_count
+        ORDER BY label
+        WITH collect({
+            label: label,
+            count: node_count
+        }) AS node_labels
 
-    query = f"""
-        MATCH (n:{label})
-        RETURN labels(n)[0] AS type,
-            properties(n) AS node
-        ORDER BY n.name
+        MATCH ()-[r]->()
+        WITH node_labels,
+            type(r) AS relationship,
+            count(r) AS relationship_count
+        ORDER BY relationship
+        WITH node_labels,
+            collect({
+                relationship: relationship,
+                count: relationship_count
+            }) AS relationships
+
+        RETURN node_labels, relationships
     """
 
     return execute_query(query)
