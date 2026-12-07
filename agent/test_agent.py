@@ -57,5 +57,5 @@ def run_test(question: str):
 
 if __name__ == "__main__":
     run_test(
-    "What HR concepts and relationships are stored in the knowledge graph?"
+    "What policies apply to the Research Scientist job role?"
     )
