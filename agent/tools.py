@@ -72,6 +72,15 @@ def hr_graph_search(
     - Relationships between HR concepts.
     - General graph structure and contents.
 
+    Usage rules:
+    - For benefits, always provide target_label="Benefit".
+    - For policies, always provide target_label="Policy".
+    - For training programs, always provide target_label="Training".
+    - For departments, always provide target_label="Department".
+    - When target_label is provided, do not omit it.
+    - Use relationship_type when the relationship is explicitly known.
+    - Do not perform a general node search when the user asks about a specific relationship category.
+
     Parameters:
     - name: Exact name of a node.
     - label: Label of the node to search for.
@@ -142,6 +151,8 @@ def hr_graph_search(
             "status": "error",
             "message": str(e)
         }, ensure_ascii=False)
+
+
 @tool
 def ask_user(question: str) -> str:
     """Ask the user for missing information required to answer their request."""
