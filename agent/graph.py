@@ -101,16 +101,10 @@ def build_graph(llm):
                 "reason": "Maximum iteration limit reached. Tool execution prevented."
             }
 
-        print(f"\n{'=' * 50}")
-        print(f"ITERATION {iteration}")
-
         logger.info("Iteration %s started", iteration)
         logger.info("Iteration %s | Selected action: %s", iteration, action)
 
         if tool_input and action == "tools":
-            tool_names = ", ".join(item["tool"] for item in tool_input)
-            print(f"Selected action: tools ({tool_names})")
-
             logger.info(
                 "Iteration %s | Tool input:\n%s",
                 iteration,
@@ -122,9 +116,7 @@ def build_graph(llm):
                 )
             )
         else:
-            print(f"Selected action: {action}")
-            print(f"Tool input: {tool_input}")
-            print(f"{'=' * 50}")
+            logger.info("Iteration %s | Tool input: %s", iteration, tool_input)
 
         return {
             "messages": [response],
@@ -275,16 +267,18 @@ def build_graph(llm):
 
         selected_action = "ask_user" if pending_question else "tools"
 
-        print("\nTool outputs:")
-        print(json.dumps(
-            collected_results,
-            ensure_ascii=False,
-            indent=2,
-            default=str
-        ))
+        logger.info(
+            "Collected tool outputs:\n%s",
+            json.dumps(
+                collected_results,
+                ensure_ascii=False,
+                indent=2,
+                default=str
+            )
+        )
 
         if pending_question:
-            print(f"\nQuestion for user: {pending_question}")
+            logger.info("Question for user: %s", pending_question)
 
         return {
             "messages": tool_messages,
