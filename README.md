@@ -96,9 +96,14 @@ The repository contains the `langchain-openai` package in `requirements.txt`, bu
 Employee-Attrition-HR-Assistant/
 |-- README.md
 |-- requirements.txt
+|-- tests.txt                   # repository test notes/file
+|-- LICENSE
+|-- .gitattributes
+|-- .gitignore
 |-- .env.example
 |-- .env                         # local configuration; ignored by Git
 |-- agent/
+|   |-- __init__.py
 |   |-- graph.py                # LangGraph nodes and routing
 |   |-- llm.py                  # Ollama/Gemini model factory
 |   |-- state.py                # AgentState definition
@@ -107,38 +112,60 @@ Employee-Attrition-HR-Assistant/
 |   |-- test_tool.py            # direct RAG tool example
 |   `-- agent_graph.png         # pre-generated graph image
 |-- interface/
-|   |-- cli/main.py             # interactive terminal interface
-|   `-- gui/app.py              # Streamlit interface
+|   |-- __init__.py
+|   |-- cli/
+|   |   |-- __init__.py
+|   |   `-- main.py             # interactive terminal interface
+|   `-- gui/
+|       |-- __init__.py
+|       `-- app.py              # Streamlit interface
 |-- ml/
+|   |-- __init__.py
+|   |-- README.md               # ML-specific documentation
 |   |-- data/                   # IBM HR dataset and source metadata
 |   |-- model/                  # saved attrition model bundle
 |   |-- features.py             # feature lists, target, and file paths
 |   |-- train_model.py          # classifier training pipeline
 |   |-- predict.py              # validation and prediction function
-|   |-- test_predict.py         # pytest unit tests
-|   `-- README.md               # ML-specific documentation
+|   `-- test_predict.py         # pytest unit tests
 |-- rag/
+|   |-- __init__.py
 |   |-- corpus/
+|   |   |-- README.md
 |   |   |-- documents/          # source PDFs
 |   |   |-- extracted_text/     # page-marked plain text
 |   |   |-- chunks/chunks.json  # generated text chunks
-|   |   `-- embeddings/         # NumPy embeddings and metadata
+|   |   |-- embeddings/         # NumPy embeddings and metadata
+|   |   |-- documents_metadata.json
+|   |   `-- sources.xlsx
 |   |-- chroma_db/              # persistent ChromaDB data
+|   |-- analyze_structure.py
+|   |-- check_overlap.py
+|   |-- check_text_quality.py
 |   |-- extract_text.py
 |   |-- chunk_documents.py
 |   |-- embed_chunks.py
 |   |-- store_in_chroma.py
 |   |-- retriever.py
-|   `-- validate_*.py           # corpus, embedding, and database validators
+|   |-- evaluate_retrieval.py
+|   `-- validate_*.py           # chunk, metadata, embedding, and database validators
 |-- graph_database/
+|   |-- __init__.py
 |   |-- data/raw/               # source HR attrition CSV
-|   |-- data/graph/             # roles.csv and resource markdown files
+|   |-- data/graph/
+|   |   |-- roles.csv
+|   |   `-- documents/          # benefit, policy, and training Markdown files
 |   |-- preprocess_roles.py     # generates graph roles.csv
 |   |-- build_graph.py          # constraints, role nodes, and resources
 |   |-- connection.py           # Neo4j connectivity
+|   |-- config.py               # Neo4j and graph data configuration
 |   `-- queries.py              # graph query helpers
-|-- utils/logger.py             # file logger configuration
-`-- logs/agent.log              # agent execution log
+|-- utils/
+|   |-- __init__.py
+|   `-- logger.py               # file logger configuration
+`-- logs/
+    |-- .gitkeep
+    `-- agent.log               # agent execution log
 ```
 
 ## Installation and Setup
@@ -549,7 +576,3 @@ The logger creates the `logs/` directory if it does not exist and uses UTF-8 fil
 - Logs do not redact employee values or rotate by size/date.
 - Graph database initialization is database-write operation and can merge resources into an existing graph.
 - The corpus scripts need to be run from `rag/` because `extract_text.py` and related scripts use relative paths.
-
-## Contributors
-
-Contributor information is not available in the checked-in documentation. Add names or GitHub handles here when maintainer information is confirmed.
