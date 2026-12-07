@@ -4,7 +4,12 @@ from langchain_core.tools import tool
 
 from ml.predict import predict_attrition
 from rag.retriever import retrieve_documents
-from graph_database.queries import search_nodes, get_relationships
+from graph_database.queries import (
+    search_nodes,
+    get_relationships,
+    get_nodes,
+    get_graph_schema
+)
 
 
 @tool
