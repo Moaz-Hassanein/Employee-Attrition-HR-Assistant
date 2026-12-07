@@ -57,5 +57,5 @@ def run_test(question: str):
 
 if __name__ == "__main__":
     run_test(
-    "What policies apply to the Research Scientist job role?"
+    "What training programs are available for the Sales Representative job role?"
     )
