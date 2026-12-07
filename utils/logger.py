@@ -30,11 +30,6 @@ def get_logger(name: str = "employee_attrition"):
     file_handler.setLevel(logging.INFO)
     file_handler.setFormatter(formatter)
 
-    console_handler = logging.StreamHandler()
-    console_handler.setLevel(logging.INFO)
-    console_handler.setFormatter(formatter)
-
     logger.addHandler(file_handler)
-    logger.addHandler(console_handler)
 
     return logger
