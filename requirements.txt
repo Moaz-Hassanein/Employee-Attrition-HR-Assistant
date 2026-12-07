@@ -43,3 +43,6 @@ langchain-openai
 
 # Graph Database
 neo4j
+
+# Google Gemini API integration
+langchain-google-genai
