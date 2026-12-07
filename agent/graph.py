@@ -28,9 +28,14 @@ def decision_node(state: AgentState):
             "- Do not call tools unnecessarily.\n"
             "- Use previous tool results before selecting another action.\n"
             "- Never invent tool results or employee information.\n"
-            "- If required information is missing, call the ask_user tool.\n"
-            "- Use ask_user only when information from the user is necessary.\n"
+            "- If required information is missing, call the ask_user tool only when necessary.\n"
+            "- Use ask_user to request missing information from the user.\n"
             "- Do not return ask_user instructions as JSON.\n"
+            "- You must never exceed 5 iterations in total.\n"
+            "- Before starting another iteration, check whether the iteration limit has been reached.\n"
+            "- If the iteration limit is reached and the required information is still incomplete, stop and provide a final answer explaining that the information is insufficient for a prediction.\n"
+            "- If the iteration limit is reached, do not call any more tools.\n"
+            "- Never make an attrition prediction without all required employee features.\n"
             "- Otherwise, use available tools or finish the task."
         )
     )
@@ -101,6 +106,9 @@ def decision_node(state: AgentState):
 
 
 def route_decision(state: AgentState):
+    if state.get("iteration_count", 0) >= 5:
+        return "generate"
+
     action = state.get("selected_action")
 
     if action == "tools":
@@ -176,11 +184,11 @@ def tools_node(state: AgentState):
 
 
 def route_after_tools(state: AgentState):
-    if state.get("selected_action") == "ask_user":
-        return "ask_user"
-
     if state.get("iteration_count", 0) >= 5:
         return "generate"
+
+    if state.get("selected_action") == "ask_user":
+        return "ask_user"
 
     return "decision"
 
