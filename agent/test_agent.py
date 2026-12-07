@@ -57,5 +57,5 @@ def run_test(question: str):
 
 if __name__ == "__main__":
     run_test(
-    "What are the main factors that influence employee attrition, according to the HR research documents?"
+    "What HR concepts and relationships are stored in the knowledge graph?"
     )
