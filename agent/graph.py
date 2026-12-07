@@ -5,291 +5,345 @@ from langgraph.graph import StateGraph, START, END
 from langgraph.prebuilt import ToolNode
 
 from agent.state import AgentState
-from agent.llm import llm
 from agent.tools import TOOLS
 
+from utils.logger import get_logger
 
-decision_llm = llm.bind_tools(TOOLS)
-tool_executor = ToolNode(TOOLS)
+logger = get_logger("agent")
 
+def build_graph(llm):
+    decision_llm = llm.bind_tools(TOOLS)
+    tool_executor = ToolNode(TOOLS)
 
-def decision_node(state: AgentState):
-    iteration = state.get("iteration_count", 0) + 1
+    def decision_node(state: AgentState):
+        iteration = state.get("iteration_count", 0) + 1
 
-    system_prompt = SystemMessage(
-        content=(
-            "You are an HR assistant decision-making agent.\n"
-            "Analyze the user's request and all previous tool results.\n\n"
-            "Choose exactly one action:\n"
-            "1. Call one or more available tools when information is needed.\n"
-            "2. Ask the user for missing information.\n"
-            "3. Finish when enough information is available.\n\n"
-            "Rules:\n"
-            "- Do not call tools unnecessarily.\n"
-            "- Use previous tool results before selecting another action.\n"
-            "- Never invent tool results or employee information.\n"
-            "- If required information is missing, call the ask_user tool only when necessary.\n"
-            "- Use ask_user to request missing information from the user.\n"
-            "- Do not return ask_user instructions as JSON.\n"
-            "- You must never exceed 5 iterations in total.\n"
-            "- Before starting another iteration, check whether the iteration limit has been reached.\n"
-            "- If the iteration limit is reached and the required information is still incomplete, stop and provide a final answer explaining that the information is insufficient for a prediction.\n"
-            "- If the iteration limit is reached, do not call any more tools.\n"
-            "- Never make an attrition prediction without all required employee features.\n"
-            "- Otherwise, use available tools or finish the task."
-        )
-    )
-
-    results_context = SystemMessage(
-        content=(
-            "Previous tool results in JSON format:\n"
-            + json.dumps(
-                state.get("tool_results", []),
-                ensure_ascii=False,
-                default=str
+        system_prompt = SystemMessage(
+            content=(
+                "You are an HR assistant decision-making agent.\n"
+                "Analyze the user's request and all previous tool results.\n\n"
+                "Choose exactly one action:\n"
+                "1. Call one or more available tools when information is needed.\n"
+                "2. Ask the user for missing information.\n"
+                "3. Finish when enough information is available.\n\n"
+                "Rules:\n"
+                "- Do not call tools unnecessarily.\n"
+                "- Use previous tool results before selecting another action.\n"
+                "- Never invent tool results or employee information.\n"
+                "- If required information is missing, call the ask_user tool only when necessary.\n"
+                "- Use ask_user to request missing information from the user.\n"
+                "- Do not return ask_user instructions as JSON.\n"
+                "- You must never exceed 5 iterations in total.\n"
+                "- Before starting another iteration, check whether the iteration limit has been reached.\n"
+                "- If the iteration limit is reached and the required information is still incomplete, stop and provide a final answer explaining that the information is insufficient for a prediction.\n"
+                "- If the iteration limit is reached, do not call any more tools.\n"
+                "- Never make an attrition prediction without all required employee features.\n"
+                "- Otherwise, use available tools or finish the task."
             )
         )
-    )
 
-    response = decision_llm.invoke(
-        [system_prompt, results_context] + state["messages"]
-    )
+        results_context = SystemMessage(
+            content=(
+                "Previous tool results in JSON format:\n"
+                + json.dumps(
+                    state.get("tool_results", []),
+                    ensure_ascii=False,
+                    default=str
+                )
+            )
+        )
 
-    tool_calls = getattr(response, "tool_calls", [])
+        response = decision_llm.invoke(
+            [system_prompt, results_context] + state["messages"]
+        )
 
-    if tool_calls:
-        action = "tools"
-        pending_question = None
-        tool_input = [
-            {
-                "tool": call["name"],
-                "input": call["args"]
-            }
-            for call in tool_calls
-        ]
+        tool_calls = getattr(response, "tool_calls", [])
 
-    else:
-        action = "generate"
-        pending_question = None
-        tool_input = None
+        if tool_calls:
+            action = "tools"
+            pending_question = None
+            tool_input = [
+                {
+                    "tool": call["name"],
+                    "input": call["args"]
+                }
+                for call in tool_calls
+            ]
 
-        try:
-            decision = json.loads(response.content)
+        else:
+            action = "generate"
+            pending_question = None
+            tool_input = None
 
-            if decision.get("action") == "ask_user":
-                action = "ask_user"
-                pending_question = decision.get("question", "")
+            try:
+                decision = json.loads(response.content)
 
-        except (json.JSONDecodeError, TypeError, AttributeError):
-            pass
+                if decision.get("action") == "ask_user":
+                    action = "ask_user"
+                    pending_question = decision.get("question", "")
 
-    log_entry = {
-        "iteration": iteration,
-        "action": action,
-        "tool_input": tool_input,
-        "tool_output": None
-    }
+            except (json.JSONDecodeError, TypeError, AttributeError):
+                pass
 
-    if iteration >= 5 and action == "tools":
-        log_entry["action"] = "generate"
-        log_entry["tool_input"] = None
-        log_entry["tool_output"] = {
-            "status": "skipped",
-            "reason": "Maximum iteration limit reached. Tool execution prevented."
+        log_entry = {
+            "iteration": iteration,
+            "action": action,
+            "tool_input": tool_input,
+            "tool_output": None
         }
 
-    print(f"\n{'=' * 50}")
-    print(f"ITERATION {iteration}")
-    if action == "tools" and tool_input:
-        tool_names = ", ".join(item["tool"] for item in tool_input)
-        print(f"Selected action: tools ({tool_names})")
-    else:
-        print(f"Selected action: {action}")
-    print(f"Tool input: {tool_input}")
-    print(f"{'=' * 50}")
-
-    return {
-        "messages": [response],
-        "iteration_count": iteration,
-        "selected_action": action,
-        "pending_question": pending_question,
-        "iteration_logs": state.get("iteration_logs", []) + [log_entry]
-    }
-
-
-def route_decision(state: AgentState):
-    if state.get("iteration_count", 0) >= 5:
-        return "generate"
-
-    action = state.get("selected_action")
-
-    if action == "tools":
-        return "tools"
-
-    if action == "ask_user":
-        return "end"
-
-    return "generate"
-
-
-def tools_node(state: AgentState):
-    result = tool_executor.invoke({
-        "messages": state["messages"]
-    })
-
-    tool_messages = result.get("messages", [])
-    collected_results = []
-    pending_question = None
-
-    for message in tool_messages:
-        try:
-            parsed = json.loads(message.content)
-        except (json.JSONDecodeError, TypeError):
-            parsed = {
-                "status": "error",
-                "message": str(message.content)
+        if iteration >= 5 and action == "tools":
+            action = "generate"
+            log_entry["action"] = "generate"
+            log_entry["tool_input"] = None
+            log_entry["tool_output"] = {
+                "status": "skipped",
+                "reason": "Maximum iteration limit reached. Tool execution prevented."
             }
 
-        collected_results.append({
-            "tool": message.name,
-            "tool_call_id": message.tool_call_id,
-            "result": parsed
-        })
+        print(f"\n{'=' * 50}")
+        print(f"ITERATION {iteration}")
 
-        if (
-            message.name == "ask_user"
-            and parsed.get("status") == "waiting_for_user"
-        ):
-            pending_question = parsed.get("question")
+        logger.info("Iteration %s started", iteration)
+        logger.info("Iteration %s | Selected action: %s", iteration, action)
 
-    tool_results = (
-        state.get("tool_results", []) + collected_results
-    )
+        if tool_input and action == "tools":
+            tool_names = ", ".join(item["tool"] for item in tool_input)
+            print(f"Selected action: tools ({tool_names})")
 
-    logs = list(state.get("iteration_logs", []))
+            logger.info(
+                "Iteration %s | Tool input:\n%s",
+                iteration,
+                json.dumps(
+                    tool_input,
+                    ensure_ascii=False,
+                    indent=2,
+                    default=str
+                )
+            )
+        else:
+            print(f"Selected action: {action}")
+            print(f"Tool input: {tool_input}")
+            print(f"{'=' * 50}")
 
-    if logs:
-        latest_log = dict(logs[-1])
-        latest_log["tool_output"] = collected_results
-        logs[-1] = latest_log
+        return {
+            "messages": [response],
+            "iteration_count": iteration,
+            "selected_action": action,
+            "pending_question": pending_question,
+            "iteration_logs": state.get("iteration_logs", []) + [log_entry]
+        }
 
-    selected_action = "ask_user" if pending_question else "tools"
+    def route_decision(state: AgentState):
+        if state.get("iteration_count", 0) >= 5:
+            return "generate"
 
-    print("\nTool outputs:")
-    print(json.dumps(
-        collected_results,
-        ensure_ascii=False,
-        indent=2,
-        default=str
-    ))
+        action = state.get("selected_action")
 
-    if pending_question:
-        print(f"\nQuestion for user: {pending_question}")
+        if action == "tools":
+            return "tools"
 
-    return {
-        "messages": tool_messages,
-        "tool_results": tool_results,
-        "iteration_logs": logs,
-        "selected_action": selected_action,
-        "pending_question": pending_question
-    }
+        if action == "ask_user":
+            return "end"
 
-
-def route_after_tools(state: AgentState):
-    if state.get("iteration_count", 0) >= 5:
         return "generate"
 
-    if state.get("selected_action") == "ask_user":
-        return "ask_user"
+    def tools_node(state: AgentState):
+        result = tool_executor.invoke({
+            "messages": state["messages"]
+        })
 
-    return "decision"
+        tool_messages = result.get("messages", [])
 
-
-def generation_node(state: AgentState):
-    system_prompt = SystemMessage(
-        content=(
-            "You are an HR assistant.\n"
-            "Generate a clear and helpful final answer.\n"
-            "Review ALL user messages, not only the initial question.\n"
-            "Identify employee features explicitly provided by the user "
-            "throughout the conversation.\n"
-            "Distinguish known features from missing features.\n"
-            "Base factual claims on user messages and tool results.\n"
-            "- Answer the user's actual question directly.\n"
-            "- Do not introduce employee prediction requirements unless the user explicitly requests an individual attrition prediction.\n"
-            "- Do not mention missing employee features or prediction status for general HR research questions.\n"
-            "- Only discuss employee-specific prediction when the user's request requires it.\n"
-            "Never invent employee values or predictions.\n"
-            "Never generate an attrition prediction without all required features.\n"
-            "If information is incomplete, list known and missing features "
-            "and clearly state that no prediction was performed.\n"
-            "Never recommend using attrition predictions for employment decisions."
+        logger.info(
+            "Tools execution completed | Number of tools: %s",
+            len(tool_messages)
         )
-    )
 
-    conversation = "\n\n".join(
-        f"{message.type}: {message.content}"
-        for message in state["messages"]
-        if message.type in ("human", "tool")
-    )
+        for message in tool_messages:
+            logger.info(
+                "Tool executed | Name: %s | Status: %s",
+                message.name,
+                "success" if message.status != "error" else "error"
+            )
+        collected_results = []
+        pending_question = None
 
-    tool_context = json.dumps(
-        state.get("tool_results", []),
-        ensure_ascii=False,
-        indent=2,
-        default=str
-    )
+        for message in tool_messages:
+            try:
+                parsed = json.loads(message.content)
+            except (json.JSONDecodeError, TypeError):
+                parsed = {
+                    "status": "error",
+                    "message": str(message.content)
+                }
 
-    generation_input = HumanMessage(
-        content=(
-            f"Complete conversation:\n{conversation}\n\n"
-            f"Iteration count: {state.get('iteration_count', 0)}\n\n"
-            f"Tool results:\n{tool_context}\n\n"
-            "Provide the final answer. Accurately distinguish known "
-            "employee information from missing information."
+            collected_results.append({
+                "tool": message.name,
+                "tool_call_id": message.tool_call_id,
+                "result": parsed
+            })
+
+            logger.info(
+                "Tool output | Name: %s\n%s",
+                message.name,
+                json.dumps(
+                    parsed,
+                    ensure_ascii=False,
+                    indent=2,
+                    default=str
+                )
+            )
+
+            if (
+                message.name == "ask_user"
+                and parsed.get("status") == "waiting_for_user"
+            ):
+                pending_question = parsed.get("question")
+
+        tool_results = (
+            state.get("tool_results", []) + collected_results
         )
+
+        logs = list(state.get("iteration_logs", []))
+
+        if logs:
+            latest_log = dict(logs[-1])
+            latest_log["tool_output"] = collected_results
+            logs[-1] = latest_log
+
+        selected_action = "ask_user" if pending_question else "tools"
+
+        print("\nTool outputs:")
+        print(json.dumps(
+            collected_results,
+            ensure_ascii=False,
+            indent=2,
+            default=str
+        ))
+
+        if pending_question:
+            print(f"\nQuestion for user: {pending_question}")
+
+        return {
+            "messages": tool_messages,
+            "tool_results": tool_results,
+            "iteration_logs": logs,
+            "selected_action": selected_action,
+            "pending_question": pending_question
+        }
+
+    def route_after_tools(state: AgentState):
+        if state.get("iteration_count", 0) >= 5:
+            return "generate"
+
+        if state.get("selected_action") == "ask_user":
+            return "ask_user"
+
+        return "decision"
+
+    def generation_node(state: AgentState):
+        system_prompt = SystemMessage(
+            content=(
+                "You are an HR assistant.\n"
+                "Generate a clear and helpful final answer.\n"
+                "Review ALL user messages, not only the initial question.\n"
+                "Identify employee features explicitly provided by the user "
+                "throughout the conversation.\n"
+                "Distinguish known features from missing features.\n"
+                "Base factual claims on user messages and tool results.\n"
+                "- Answer the user's actual question directly.\n"
+                "- Do not introduce employee prediction requirements unless the user explicitly requests an individual attrition prediction.\n"
+                "- Do not mention missing employee features or prediction status for general HR research questions.\n"
+                "- Only discuss employee-specific prediction when the user's request requires it.\n"
+                "Never invent employee values or predictions.\n"
+                "Never generate an attrition prediction without all required features.\n"
+                "If information is incomplete, list known and missing features "
+                "and clearly state that no prediction was performed.\n"
+                "Never recommend using attrition predictions for employment decisions."
+            )
+        )
+
+        conversation = "\n\n".join(
+            f"{message.type}: {message.content}"
+            for message in state["messages"]
+            if message.type in ("human", "tool")
+        )
+
+        tool_context = json.dumps(
+            state.get("tool_results", []),
+            ensure_ascii=False,
+            indent=2,
+            default=str
+        )
+
+        generation_input = HumanMessage(
+            content=(
+                f"Complete conversation:\n{conversation}\n\n"
+                f"Iteration count: {state.get('iteration_count', 0)}\n\n"
+                f"Tool results:\n{tool_context}\n\n"
+                "Provide the final answer. Accurately distinguish known "
+                "employee information from missing information."
+            )
+        )
+
+        logger.info(
+            "Final answer generation started | Iterations: %s",
+            state.get("iteration_count", 0)
+        )
+
+        response = llm.invoke([
+            system_prompt,
+            generation_input
+        ])
+
+        final_answer = response.content
+
+        if isinstance(final_answer, list):
+            final_answer = "\n".join(
+                block["text"]
+                for block in final_answer
+                if isinstance(block, dict) and block.get("type") == "text"
+            )
+
+        logger.info(
+            "Final answer generated successfully | Characters: %s",
+            len(final_answer)
+        )
+
+        return {
+            "messages": [response],
+            "final_answer": final_answer
+        }
+
+    builder = StateGraph(AgentState)
+
+    builder.add_node("decision", decision_node)
+    builder.add_node("tools", tools_node)
+    builder.add_node("generate", generation_node)
+
+    builder.add_edge(START, "decision")
+
+    builder.add_conditional_edges(
+        "decision",
+        route_decision,
+        {
+            "tools": "tools",
+            "generate": "generate",
+            "end": END
+        }
     )
 
-    response = llm.invoke([
-        system_prompt,
-        generation_input
-    ])
+    builder.add_conditional_edges(
+        "tools",
+        route_after_tools,
+        {
+            "decision": "decision",
+            "generate": "generate",
+            "ask_user": END
+        }
+    )
 
-    return {
-        "messages": [response],
-        "final_answer": response.content
-    }
+    builder.add_edge("generate", END)
 
-
-
-builder = StateGraph(AgentState)
-
-builder.add_node("decision", decision_node)
-builder.add_node("tools", tools_node)
-builder.add_node("generate", generation_node)
-
-builder.add_edge(START, "decision")
-
-builder.add_conditional_edges(
-    "decision",
-    route_decision,
-    {
-        "tools": "tools",
-        "generate": "generate",
-        "end": END
-    }
-)
-
-builder.add_conditional_edges(
-    "tools",
-    route_after_tools,
-    {
-        "decision": "decision",
-        "generate": "generate",
-        "ask_user": END
-    }
-)
-
-builder.add_edge("generate", END)
-
-graph = builder.compile()
+    return builder.compile()
