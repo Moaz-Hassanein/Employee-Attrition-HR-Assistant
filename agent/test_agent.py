@@ -63,7 +63,16 @@ def run_test(question: str, provider: str, model_name: str):
 
 if __name__ == "__main__":
     run_test(
-        question="What training programs are available for the Sales Representative job role?",
-        provider="gemini",
-        model_name="gemini-3.5-flash-lite"
+        question = """
+        I want to understand the attrition risk for an employee working as a
+        Sales Representative in the Sales department.
+
+        Identify the benefits available for this job role, and explain what
+        HR research says about the factors influencing employee retention.
+
+        Also, assess this employee's attrition risk using the ML prediction tool.
+        Ask me for any missing employee information needed to make the prediction.
+        """,
+        provider="ollama",
+        model_name="qwen3.5:4b"
     )
