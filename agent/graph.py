@@ -134,8 +134,59 @@ def build_graph(llm):
             "iteration_logs": state.get("iteration_logs", []) + [log_entry]
         }
 
+    def prediction_required(state: AgentState):
+        user_messages = [
+            message.content.lower()
+            for message in state.get("messages", [])
+            if message.type == "human"
+        ]
+
+        prediction_keywords = [
+            "attrition risk",
+            "attrition prediction",
+            "predict attrition",
+            "predict employee attrition",
+            "assess attrition risk",
+            "turnover prediction"
+        ]
+
+        return any(
+            keyword in message
+            for message in user_messages
+            for keyword in prediction_keywords
+        )
+
+    def ml_prediction_succeeded(state: AgentState):
+        for item in state.get("tool_results", []):
+            if item.get("tool") != "employee_attrition_prediction":
+                continue
+
+            result = item.get("result", {})
+            status = result.get("status", "")
+
+            if status in {"error", "missing_information", "failed"}:
+                continue
+
+            if status in {"success", "completed", "ok"}:
+                return True
+
+            if any(
+                key in result
+                for key in [
+                    "prediction",
+                    "risk",
+                    "risk_score",
+                    "attrition_probability"
+                ]
+            ):
+                return True
+
+        return False
+
     def route_decision(state: AgentState):
-        if state.get("iteration_count", 0) >= 5:
+        iteration = state.get("iteration_count", 0)
+
+        if iteration >= 5:
             return "generate"
 
         action = state.get("selected_action")
@@ -145,6 +196,16 @@ def build_graph(llm):
 
         if action == "ask_user":
             return "end"
+
+        if (
+            prediction_required(state)
+            and not ml_prediction_succeeded(state)
+        ):
+            logger.warning(
+                "Prediction requested but ML has not succeeded. "
+                "Preventing premature finalization."
+            )
+            return "decision"
 
         return "generate"
 
