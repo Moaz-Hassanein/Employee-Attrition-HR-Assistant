@@ -8,7 +8,8 @@ from graph_database.queries import (
     search_nodes,
     get_relationships,
     get_nodes,
-    get_graph_schema
+    get_graph_schema,
+    get_related_nodes
 )
 
 
@@ -55,12 +56,50 @@ def hr_retention_search(query: str) -> str:
 
 
 @tool
-def hr_graph_search(name: str = None, label: str = None) -> str:
-    """
-    Search the HR knowledge graph by node name, list nodes by label,
-    or retrieve a general graph overview.
+def hr_graph_search(
+    name: str = None,
+    label: str = None,
+    relationship_type: str = None,
+    target_label: str = None
+) -> str:
+    """Search the HR knowledge graph for structured HR information.
+
+    Use this tool for:
+    - Benefits available for specific job roles.
+    - Policies applicable to specific job roles.
+    - Training programs offered to specific job roles.
+    - Departments and their job roles.
+    - Relationships between HR concepts.
+    - General graph structure and contents.
+
+    Parameters:
+    - name: Exact name of a node.
+    - label: Label of the node to search for.
+    - relationship_type: Relationship to search through.
+      Allowed values: AVAILABLE_FOR, APPLIES_TO, BELONGS_TO, OFFERED_TO.
+    - target_label: Optional label of the related node.
+
+    Leave all parameters empty to retrieve the graph overview.
+    Prefer this tool over hr_retention_search for questions
+    about specific HR entities and their stored relationships.
     """
     try:
+        if relationship_type is not None:
+            if name is None:
+                raise ValueError("A node name is required for relationship search.")
+
+            results = get_related_nodes(
+                name,
+                relationship_type,
+                target_label
+            )
+
+            return json.dumps({
+                "status": "success" if results else "not_found",
+                "type": "relationship_search",
+                "results": results
+            }, ensure_ascii=False, default=str)
+
         if name is None and label is None:
             result = get_graph_schema()
 
@@ -103,7 +142,6 @@ def hr_graph_search(name: str = None, label: str = None) -> str:
             "status": "error",
             "message": str(e)
         }, ensure_ascii=False)
-
 @tool
 def ask_user(question: str) -> str:
     """Ask the user for missing information required to answer their request."""
