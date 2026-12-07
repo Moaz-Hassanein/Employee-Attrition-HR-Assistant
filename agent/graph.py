@@ -90,9 +90,21 @@ def decision_node(state: AgentState):
         "tool_output": None
     }
 
+    if iteration >= 5 and action == "tools":
+        log_entry["action"] = "generate"
+        log_entry["tool_input"] = None
+        log_entry["tool_output"] = {
+            "status": "skipped",
+            "reason": "Maximum iteration limit reached. Tool execution prevented."
+        }
+
     print(f"\n{'=' * 50}")
     print(f"ITERATION {iteration}")
-    print(f"Selected action: {action}")
+    if action == "tools" and tool_input:
+        tool_names = ", ".join(item["tool"] for item in tool_input)
+        print(f"Selected action: tools ({tool_names})")
+    else:
+        print(f"Selected action: {action}")
     print(f"Tool input: {tool_input}")
     print(f"{'=' * 50}")
 
@@ -192,28 +204,34 @@ def route_after_tools(state: AgentState):
 
     return "decision"
 
+
 def generation_node(state: AgentState):
     system_prompt = SystemMessage(
         content=(
             "You are an HR assistant.\n"
             "Generate a clear and helpful final answer.\n"
-            "Base factual claims on the user's question and tool results.\n"
-            "Do not invent values, sources, policies, or predictions.\n"
-            "Mention what remains unresolved if information is insufficient.\n"
-            "If five iterations were used, summarize what was found "
-            "and what is still unresolved.\n"
-            "Never recommend using attrition predictions for "
-            "employment decisions."
+            "Review ALL user messages, not only the initial question.\n"
+            "Identify employee features explicitly provided by the user "
+            "throughout the conversation.\n"
+            "Distinguish known features from missing features.\n"
+            "Base factual claims on user messages and tool results.\n"
+            "- Answer the user's actual question directly.\n"
+            "- Do not introduce employee prediction requirements unless the user explicitly requests an individual attrition prediction.\n"
+            "- Do not mention missing employee features or prediction status for general HR research questions.\n"
+            "- Only discuss employee-specific prediction when the user's request requires it.\n"
+            "Never invent employee values or predictions.\n"
+            "Never generate an attrition prediction without all required features.\n"
+            "If information is incomplete, list known and missing features "
+            "and clearly state that no prediction was performed.\n"
+            "Never recommend using attrition predictions for employment decisions."
         )
     )
 
-    user_messages = [
-        message.content
+    conversation = "\n\n".join(
+        f"{message.type}: {message.content}"
         for message in state["messages"]
-        if isinstance(message, HumanMessage)
-    ]
-
-    user_question = user_messages[0] if user_messages else ""
+        if message.type in ("human", "tool")
+    )
 
     tool_context = json.dumps(
         state.get("tool_results", []),
@@ -224,10 +242,11 @@ def generation_node(state: AgentState):
 
     generation_input = HumanMessage(
         content=(
-            f"User question:\n{user_question}\n\n"
-            f"Number of iterations: {state.get('iteration_count', 0)}\n\n"
+            f"Complete conversation:\n{conversation}\n\n"
+            f"Iteration count: {state.get('iteration_count', 0)}\n\n"
             f"Tool results:\n{tool_context}\n\n"
-            "Provide the final answer."
+            "Provide the final answer. Accurately distinguish known "
+            "employee information from missing information."
         )
     )
 
@@ -236,21 +255,11 @@ def generation_node(state: AgentState):
         generation_input
     ])
 
-    print("\n=== GENERATION DEBUG ===")
-    print("Content:", repr(response.content))
-    print("Additional kwargs keys:", list(response.additional_kwargs.keys()))
-    print(
-        "Reasoning content length:",
-        len(response.additional_kwargs.get("reasoning_content", "") or "")
-    )
-    print("Response metadata:", response.response_metadata)
-    print("Usage metadata:", response.usage_metadata)
-    print("========================\n")
-
     return {
         "messages": [response],
         "final_answer": response.content
     }
+
 
 
 builder = StateGraph(AgentState)
