@@ -57,5 +57,5 @@ def run_test(question: str):
 
 if __name__ == "__main__":
     run_test(
-    "Predict the attrition risk for an employee."
+    "What are the main factors that influence employee attrition, according to the HR research documents?"
     )
