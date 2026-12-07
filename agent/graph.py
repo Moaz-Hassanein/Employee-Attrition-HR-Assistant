@@ -53,8 +53,17 @@ def build_graph(llm):
             )
         )
 
+        conversation_messages = list(state["messages"])
+
+        if conversation_messages and conversation_messages[-1].type == "ai":
+            conversation_messages.append(
+                HumanMessage(
+                    content="Continue analyzing the request and decide the next action."
+                )
+            )
+
         response = decision_llm.invoke(
-            [system_prompt, results_context] + state["messages"]
+            [system_prompt, results_context] + conversation_messages
         )
 
         tool_calls = getattr(response, "tool_calls", [])
@@ -417,6 +426,7 @@ def build_graph(llm):
         "decision",
         route_decision,
         {
+            "decision": "decision",
             "tools": "tools",
             "generate": "generate",
             "end": END
