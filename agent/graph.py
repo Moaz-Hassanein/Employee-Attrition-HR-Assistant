@@ -298,26 +298,60 @@ def build_graph(llm):
         return "decision"
 
     def generation_node(state: AgentState):
+        
         system_prompt = SystemMessage(
             content=(
                 "You are an HR assistant.\n"
-                "Generate a clear and helpful final answer.\n"
-                "Review ALL user messages, not only the initial question.\n"
-                "Identify employee features explicitly provided by the user "
-                "throughout the conversation.\n"
-                "Distinguish known features from missing features.\n"
-                "Base factual claims on user messages and tool results.\n"
+                "Generate a clear, accurate, and helpful final answer.\n"
+                "Review ALL user messages, not only the initial question.\n\n"
+
+                "GENERAL RULES:\n"
                 "- Answer the user's actual question directly.\n"
-                "- Do not introduce employee prediction requirements unless the user explicitly requests an individual attrition prediction.\n"
-                "- Do not mention missing employee features or prediction status for general HR research questions.\n"
-                "- Only discuss employee-specific prediction when the user's request requires it.\n"
-                "Never invent employee values or predictions.\n"
-                "Never generate an attrition prediction without all required features.\n"
-                "If information is incomplete, list known and missing features "
+                "- Base factual claims on user messages and tool results.\n"
+                "- Never invent facts, statistics, study findings, or references.\n"
+                "- Clearly distinguish retrieved evidence from general explanations.\n\n"
+
+                "RAG GROUNDING RULES:\n"
+                "- For questions about HR research, employee retention, turnover, "
+                "job satisfaction, or related literature, prioritize retrieved "
+                "documents from the hr_retention_search tool.\n"
+                "- Treat retrieved document chunks as the primary evidence for "
+                "research-related claims.\n"
+                "- Only attribute a finding, conclusion, or relationship to a study "
+                "when the retrieved text explicitly supports that claim.\n"
+                "- A study title or citation appearing only in a reference list "
+                "does NOT provide evidence of that study's findings.\n"
+                "- Never infer a study's findings from its title or from your "
+                "parametric knowledge.\n"
+                "- Do not introduce unsupported findings to make the answer "
+                "more comprehensive.\n"
+                "- If retrieved evidence is insufficient, explicitly state what "
+                "could not be established from the available documents.\n"
+                "- You may provide general background knowledge when useful, "
+                "but clearly label it as general background rather than a finding "
+                "from the retrieved literature.\n"
+                "- Include source filenames next to the claims they support, "
+                "using this format: [Source: filename.txt].\n"
+                "- Only cite filenames that actually appear in the tool results.\n"
+                "- Do not claim that a source supports information that is not "
+                "present in its retrieved text.\n\n"
+
+                "EMPLOYEE PREDICTION RULES:\n"
+                "- Identify employee features explicitly provided by the user "
+                "throughout the conversation.\n"
+                "- Distinguish known features from missing features.\n"
+                "- Do not introduce employee prediction requirements unless the "
+                "user explicitly requests an individual attrition prediction.\n"
+                "- Do not mention missing employee features or prediction status "
+                "for general HR research questions.\n"
+                "- Never invent employee values or predictions.\n"
+                "- Never generate an attrition prediction without all required features.\n"
+                "- If information is incomplete, list known and missing features "
                 "and clearly state that no prediction was performed.\n"
-                "Never recommend using attrition predictions for employment decisions."
+                "- Never recommend using attrition predictions for employment decisions."
             )
         )
+
 
         conversation = "\n\n".join(
             f"{message.type}: {message.content}"
