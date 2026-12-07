@@ -1,10 +1,14 @@
 
 from langchain_core.messages import HumanMessage
 
-from agent.graph import graph
+from agent.llm import get_llm
+from agent.graph import build_graph
 
 
-def run_test(question: str):
+def run_test(question: str, provider: str, model_name: str):
+    llm = get_llm(provider, model_name)
+    graph = build_graph(llm)
+
     initial_state = {
         "messages": [HumanMessage(content=question)],
         "iteration_count": 0,
@@ -16,6 +20,8 @@ def run_test(question: str):
     }
 
     print("\n" + "=" * 70)
+    print(f"PROVIDER: {provider}")
+    print(f"MODEL: {model_name}")
     print(f"USER QUESTION: {question}")
     print("=" * 70)
 
@@ -57,5 +63,7 @@ def run_test(question: str):
 
 if __name__ == "__main__":
     run_test(
-    "What training programs are available for the Sales Representative job role?"
+        question="What training programs are available for the Sales Representative job role?",
+        provider="gemini",
+        model_name="gemini-3.5-flash-lite"
     )
