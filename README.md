@@ -4,8 +4,8 @@
 
 Employee Attrition HR Assistant is an agentic, LLM-powered HR support application built with LangGraph. It dynamically decides which of three specialized tools can answer an HR request:
 
-- predict employee attrition risk with a trained machine-learning classifier;
-- retrieve evidence from a corpus of HR retention research through ChromaDB;
+- predict employee attrition risk with a trained machine-learning classifier.
+- retrieve evidence from a corpus of HR retention research through ChromaDB.
 - query employee roles, departments, benefits, policies, training programs, and their relationships in Neo4j.
 
 The application is intended for HR research and decision support. The agent is grounded in tool outputs and explicitly avoids inventing employee data or unsupported research findings. Individual predictions are statistical estimates and must not be used to make employment decisions.
