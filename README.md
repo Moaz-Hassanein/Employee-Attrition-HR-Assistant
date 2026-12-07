@@ -96,7 +96,7 @@ The repository contains the `langchain-openai` package in `requirements.txt`, bu
 Employee-Attrition-HR-Assistant/
 |-- README.md
 |-- requirements.txt
-|-- tests.txt                   # repository test notes/file
+|-- tests.txt                   # Ready-to-use test questions for testing the agent.
 |-- LICENSE
 |-- .gitattributes
 |-- .gitignore
