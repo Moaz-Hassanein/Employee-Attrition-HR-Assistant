@@ -50,13 +50,31 @@ def hr_retention_search(query: str) -> str:
 
 
 @tool
-def hr_graph_search(name: str, label: str = None) -> str:
+def hr_graph_search(name: str = None, label: str = None) -> str:
     """
-    Search the HR knowledge graph for a department, job role, benefit, policy, or training.
-    Returns matching nodes and their relationships.
+    Search the HR knowledge graph by node name, list nodes by label,
+    or retrieve a general graph overview.
     """
-
     try:
+        if name is None and label is None:
+            result = get_graph_schema()
+
+            return json.dumps({
+                "status": "success",
+                "type": "graph_overview",
+                "data": result
+            }, ensure_ascii=False, default=str)
+
+        if label is not None and name is None:
+            nodes = get_nodes(label)
+
+            return json.dumps({
+                "status": "success",
+                "type": "label_search",
+                "label": label,
+                "nodes": nodes
+            }, ensure_ascii=False, default=str)
+
         nodes = search_nodes(name, label)
 
         if not nodes:
@@ -70,6 +88,7 @@ def hr_graph_search(name: str, label: str = None) -> str:
 
         return json.dumps({
             "status": "success",
+            "type": "node_search",
             "nodes": nodes,
             "relationships": relationships
         }, ensure_ascii=False, default=str)
