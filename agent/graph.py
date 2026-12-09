@@ -11,6 +11,9 @@ from utils.logger import get_logger
 
 logger = get_logger("agent")
 
+MAX_ITERATIONS = 5
+
+
 def build_graph(llm):
     decision_llm = llm.bind_tools(TOOLS)
     tool_executor = ToolNode(TOOLS)
@@ -33,7 +36,7 @@ def build_graph(llm):
                 "- If required information is missing, call the ask_user tool only when necessary.\n"
                 "- Use ask_user to request missing information from the user.\n"
                 "- Do not return ask_user instructions as JSON.\n"
-                "- You must never exceed 5 iterations in total.\n"
+                f"- You must never exceed {MAX_ITERATIONS} iterations in total.\n"
                 "- Before starting another iteration, check whether the iteration limit has been reached.\n"
                 "- If the iteration limit is reached and the required information is still incomplete, stop and provide a final answer explaining that the information is insufficient for a prediction.\n"
                 "- If the iteration limit is reached, do not call any more tools.\n"
@@ -101,7 +104,7 @@ def build_graph(llm):
             "tool_output": None
         }
 
-        if iteration >= 5 and action == "tools":
+        if iteration >= MAX_ITERATIONS and action == "tools":
             action = "generate"
             log_entry["action"] = "generate"
             log_entry["tool_input"] = None
@@ -187,7 +190,7 @@ def build_graph(llm):
     def route_decision(state: AgentState):
         iteration = state.get("iteration_count", 0)
 
-        if iteration >= 5:
+        if iteration >= MAX_ITERATIONS:
             return "generate"
 
         action = state.get("selected_action")
@@ -298,7 +301,7 @@ def build_graph(llm):
         }
 
     def route_after_tools(state: AgentState):
-        if state.get("iteration_count", 0) >= 5:
+        if state.get("iteration_count", 0) >= MAX_ITERATIONS:
             return "generate"
 
         if state.get("selected_action") == "ask_user":
@@ -307,7 +310,19 @@ def build_graph(llm):
         return "decision"
 
     def generation_node(state: AgentState):
-        
+        iteration = state.get("iteration_count", 0)
+        limit_instructions = ""
+        if iteration >= MAX_ITERATIONS:
+            limit_instructions = (
+                "\n\nITERATION LIMIT REACHED:\n"
+                "- State that the iteration limit was reached.\n"
+                "- Under 'What was found', summarize the findings supported by the "
+                "available tool results. If nothing was verified, say so.\n"
+                "- Under 'What remains unresolved', list the parts of the user's "
+                "request that could not be answered and any known missing information "
+                "or tool errors that prevented an answer. If nothing remains unresolved, say so."
+            )
+
         system_prompt = SystemMessage(
             content=(
                 "You are an HR assistant.\n"
@@ -358,7 +373,7 @@ def build_graph(llm):
                 "- If information is incomplete, list known and missing features "
                 "and clearly state that no prediction was performed.\n"
                 "- Never recommend using attrition predictions for employment decisions."
-            )
+            ) + limit_instructions
         )
 
 
@@ -378,7 +393,7 @@ def build_graph(llm):
         generation_input = HumanMessage(
             content=(
                 f"Complete conversation:\n{conversation}\n\n"
-                f"Iteration count: {state.get('iteration_count', 0)}\n\n"
+                f"Iteration count: {iteration}\n\n"
                 f"Tool results:\n{tool_context}\n\n"
                 "Provide the final answer. Accurately distinguish known "
                 "employee information from missing information."
@@ -387,7 +402,7 @@ def build_graph(llm):
 
         logger.info(
             "Final answer generation started | Iterations: %s",
-            state.get("iteration_count", 0)
+            iteration
         )
 
         response = llm.invoke([
