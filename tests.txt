@@ -1,16 +1,53 @@
+##########################################################################
+
+# Exceeds the limit 
+
 Analyze an employee's attrition risk by examining their job satisfaction,
  work-life balance, organizational commitment, and relevant HR retention research.
   Then identify the most important risk factors, predict the likelihood of attrition, 
   and recommend evidence-based retention strategies.
 
+##########################################################################
+
+# RAG
+
+What strategies can HR use to improve employee retention and job satisfaction?
+
+##########################################################################
+
+#  Graph_DB
+
+What benefits are available for Sales Representative, and explain the eligibility and conditions for each?
 
 
-How does work-life balance mediate the relationship between employee-related factors and turnover intention, and how does job opportunity moderate this relationship?
+##########################################################################
 
+# Graph_DB
 
+What policies apply to employees who have low job satisfaction or haven't received a promotion for several years?
 
-What are the main factors associated with employee turnover, and how do job satisfaction, organizational commitment, and work-life balance interact in influencing employees' intention to leave?
+##########################################################################
 
+# ML
 
-What benefits are available for Sales Representative?
+Predict the attrition risk for an employee with the following profile: Age 29, Department Research & Development, DistanceFromHome 12, JobRole Research Scientist, JobSatisfaction 2, MonthlyIncome 4800, OverTime Yes, WorkLifeBalance 2, YearsAtCompany 3, YearsSinceLastPromotion 2.
 
+##########################################################################
+
+# RAG, Graph_DB, and ML
+
+Predict this employee's attrition risk: Age 35, Department Sales, DistanceFromHome 8, JobRole Sales Representative, JobSatisfaction 2, MonthlyIncome 5000, OverTime Yes, WorkLifeBalance 2, YearsAtCompany 6, YearsSinceLastPromotion 4. Then explain which retention policies and benefits could help address the employee's risk factors, using the available HR knowledge base.
+
+##########################################################################
+
+# RAG
+
+What is employee attrition, and why is it important for HR teams to understand it?
+
+##########################################################################
+
+# Graph_DB (Data is not available)
+
+What is the company's maternity leave policy?
+
+##########################################################################
