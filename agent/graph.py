@@ -321,6 +321,11 @@ def build_graph(llm):
                 "- Under 'What remains unresolved', list the parts of the user's "
                 "request that could not be answered and any known missing information "
                 "or tool errors that prevented an answer. If nothing remains unresolved, say so."
+                "- Never add disclaimers, notes, or statements about predictions "
+                "not being requested or performed for general HR questions.\n"
+                "- Do not mention irrelevant limitations, internal agent actions, "
+                "or unnecessary explanations.\n"
+                "- Keep the final answer focused only on what the user asked.\n"
             )
 
         system_prompt = SystemMessage(
